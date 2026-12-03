@@ -1,0 +1,47 @@
+{
+  "checked_at": "2026-12-03T20:26:37.584298+00:00",
+  "endpoint": "https://codex.sidereus-ai.com/v1/models",
+  "gpt62_ids": [
+    "gpt-6.2-astra",
+    "gpt-6.2-sol"
+  ],
+  "http_status": 200,
+  "inference_calls": 0,
+  "mini_ids": [
+    "gpt-5.4-mini"
+  ],
+  "model_ids": [
+    "codex-auto-review",
+    "gpt-4o-audio-preview",
+    "gpt-4o-realtime-preview",
+    "gpt-5.2",
+    "gpt-5.2-2025-12-11",
+    "gpt-5.2-chat-latest",
+    "gpt-5.2-pro",
+    "gpt-5.2-pro-2025-12-11",
+    "gpt-5.3-codex-spark",
+    "gpt-5.4",
+    "gpt-5.4-2026-03-05",
+    "gpt-5.4-mini",
+    "gpt-5.6",
+    "gpt-5.6-luna",
+    "gpt-5.6-sol",
+    "gpt-5.6-terra",
+    "gpt-6",
+    "gpt-6-astra",
+    "gpt-6-luna",
+    "gpt-6-sol",
+    "gpt-6.1-sol",
+    "gpt-6.1-terra",
+    "gpt-6.2-astra",
+    "gpt-6.2-sol",
+    "gpt-image-1",
+    "gpt-image-1.5",
+    "gpt-image-2",
+    "gpt-image-2.5-flare",
+    "gpt-image-2.5-sunburst",
+    "gpt-image-2.6-flare",
+    "gpt-image-2.6-sunburst"
+  ],
+  "prior_mini_failure": "gpt-5.4-mini HTTP400 on actual Responses route; no new generation retry."
+}

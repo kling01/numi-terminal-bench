@@ -1,0 +1,263 @@
+{
+  "checked_date": "2026-12-04",
+  "task_version": "0.2",
+  "current_version": "0.2.1",
+  "physical_specimen_count": 23,
+  "native_oracle_trials": 23,
+  "passed": 23,
+  "exceptions": 0,
+  "model_calls": 0,
+  "claim_eligible": false,
+  "model_performance": false,
+  "network_profile": "offline",
+  "profile_difference_from_active_tasks": "Adds environment/docker-compose.yaml to disable agent networking; verifier already static offline. Task instruction, image, scorer, answer and expected values match frozen v0.2.",
+  "results": [
+    {
+      "task": "coin-id-001",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "cde6b93a32f126d219fc43ddb7f1c053587aa31da5fadce97985f7d4946b75ce",
+      "result_sha256": "0f3e0a5be066f6e20d4a29da837e038dbf10e7828be0c9f05f57f4733d1e9ae5",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:30:20.464197Z",
+      "finished_at": "2026-12-03T20:32:33.094380Z"
+    },
+    {
+      "task": "coin-id-002",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "561c0ab4cecc86c1a6d4b5545e8e1d2f64bf41b7bb07943de00945be4aa91d42",
+      "result_sha256": "9f5eb02050a758955a3ddccea66790259d459ff38237585d8b732c1734354a56",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:30:20.501926Z",
+      "finished_at": "2026-12-03T20:32:33.663613Z"
+    },
+    {
+      "task": "coin-id-003",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "2582eae1b7e580b4fa905c9e918db8d782106d944e48665799cccec5aca8c2eb",
+      "result_sha256": "5be448b3ab07faade79c6a8748566760e45b101bdbd239a7c8646a2dff47ba0b",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:32:33.119742Z",
+      "finished_at": "2026-12-03T20:34:52.536825Z"
+    },
+    {
+      "task": "coin-id-004",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "4049fc2de65d0ce7b30276dce3eb3d26f05f9f6944a371e996e4c61addd14add",
+      "result_sha256": "1895dbd999af1c42b2add843d8a1ae02cba768e6956052b5adcb4590d72caace",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:32:33.681397Z",
+      "finished_at": "2026-12-03T20:34:52.530168Z"
+    },
+    {
+      "task": "coin-id-005",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "03625ca301d57c1048f6d3299ca9bdcfd172c08ded1e7b95fd5564908322e06c",
+      "result_sha256": "af893d3d097d05413f4ce154c47e92b6f4e37f2e7ed0d17fcb32946bc7e518d3",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:34:52.572546Z",
+      "finished_at": "2026-12-03T20:37:07.210119Z"
+    },
+    {
+      "task": "coin-id-006",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "b2e44c47fe71adc0dcb17c26b0491e630f30c48bf46bc8b110d4e40f870157da",
+      "result_sha256": "8c9ebfd246c9d32d861308ffd75da9fb2c4ae366802f7c50323c6e42266b9b65",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:34:52.596955Z",
+      "finished_at": "2026-12-03T20:37:07.201399Z"
+    },
+    {
+      "task": "coin-id-007",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "a133afb827df464f2c94be2484c4e6de4f03541ce7e50bf103ff62e262de7044",
+      "result_sha256": "efcdffc5f42ff1780f7e84f98e4c444dc17cdca5c8f2b56b98dd3136193650a2",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:37:07.239007Z",
+      "finished_at": "2026-12-03T20:39:19.382449Z"
+    },
+    {
+      "task": "coin-id-008",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "d7c3790b81deadf72947229dec1fbc918d86029d9b8013af71b66a3dc304d0a2",
+      "result_sha256": "f0a2e8a76e0e21b85a2a72eee41c1c40654946a587a5219156fd01038bf22da0",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:37:07.263209Z",
+      "finished_at": "2026-12-03T20:39:19.385130Z"
+    },
+    {
+      "task": "coin-id-009",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "0e2e17dd4828a1de48d3587cbef68ed5ae9ede93ab7a72bc21b25942f84d6223",
+      "result_sha256": "27b6e4234aee3e64d327271040cf89c48cd62fe499e54d505afe92d7b1de00b4",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:39:19.403542Z",
+      "finished_at": "2026-12-03T20:41:59.785120Z"
+    },
+    {
+      "task": "coin-id-010",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "eb6bc1cda26afc63fd728f94094324cf3c70e60b07dd2b348693988a7807e9c3",
+      "result_sha256": "5c26aebb1e6ade267e21a011478ffb65f24efaabe8b279b9fc5278b1f37dc45a",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:39:19.423565Z",
+      "finished_at": "2026-12-03T20:41:59.793849Z"
+    },
+    {
+      "task": "coin-id-011",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "3331d743348bf2d40b7b5691f1b38451786b56ca1f7234d0c3c7fcf5c7aaef03",
+      "result_sha256": "205e2ff895fd98190ce405aa6e69a9a6874d8a936cd7e0b51b672bc09ec677e9",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:41:59.823546Z",
+      "finished_at": "2026-12-03T20:44:36.572074Z"
+    },
+    {
+      "task": "coin-id-012",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "30b063db207afdd8781dc0588172241dbab2e86913e9e49c001c34cb7c7c5933",
+      "result_sha256": "9ed61b6c1be6c355aacef97194fb7b820d137f7915ae2295c7431a724a2c7357",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:41:59.847551Z",
+      "finished_at": "2026-12-03T20:44:36.577997Z"
+    },
+    {
+      "task": "coin-id-013",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "38fb54653ad04c1d0bde704a0af77c8b6bce587676cffb4ffefec67e413b446a",
+      "result_sha256": "9fed848087c67485b12735806ee643f4217ac8ba33ca4ca6a49af124872a0d6d",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:44:36.607607Z",
+      "finished_at": "2026-12-03T20:46:48.438661Z"
+    },
+    {
+      "task": "coin-id-014",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "d9fdc88fd55ca8c2d9a823d8d4d861f0c5dba88471e3e2d882f3a20717ec94b8",
+      "result_sha256": "654800162347b4d218cabd58ca3a3de1403f916abd34c4e2aeb114e7f91e5c10",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:44:36.630680Z",
+      "finished_at": "2026-12-03T20:46:48.431387Z"
+    },
+    {
+      "task": "coin-id-015",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "2e1239c0bba2b5a0f617ccb9c08ea5440b98668b867fd5a00aa22c78628fdf76",
+      "result_sha256": "3de3814449825d17c0f4ea75b8255c2961be8cd5e77536073b8960077dc05809",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:46:48.468904Z",
+      "finished_at": "2026-12-03T20:49:19.306737Z"
+    },
+    {
+      "task": "coin-id-016",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "9e71b62ffb36fcd1615c14182a22c0e3f92a834f84e60e67b39dd9eec81a5fa3",
+      "result_sha256": "a0375f45d95d84cdc19d5fd4af459eb1d13d7e93a8d88c78f3b19dd797dbfd96",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:46:48.493964Z",
+      "finished_at": "2026-12-03T20:49:19.304557Z"
+    },
+    {
+      "task": "coin-id-017",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "e6780b11757e776b92e4781fd33f407bc32081b321d991b02141241d7b1fd01c",
+      "result_sha256": "7e6322a3b0a9d83ccaf1a7af33418a8e208b885ea4472a435b8a6695655ca6c2",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:49:19.323776Z",
+      "finished_at": "2026-12-03T20:51:31.805615Z"
+    },
+    {
+      "task": "coin-id-018",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "023a571e869dfc62bd28d735056c259c9ef57dcd8aa21ab8567d12607feb2dbf",
+      "result_sha256": "bba18429dc1617361a4a2ac3d0328007e0c9f27a2942dd4c702286851e3c86f6",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:49:19.341353Z",
+      "finished_at": "2026-12-03T20:51:31.804254Z"
+    },
+    {
+      "task": "coin-id-019",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "9a03eea445645175644f50cfac0d80dd3bc7d8ef89722b43303ac43e630f9cf9",
+      "result_sha256": "77ca535eb82b91d333903df26c3686ca2a9f122aff46d66c45e165400b62a75f",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:51:31.823353Z",
+      "finished_at": "2026-12-03T20:53:44.098175Z"
+    },
+    {
+      "task": "coin-id-020",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "2869a8b4ac8d1f0dab83c1117cb6b497f91ef28516046dd8bb5ca73c46c06e46",
+      "result_sha256": "6e8f284e91e7f2ef255e09860fe9ccc1d13f6420c9c1ba4c186fac565ca8d094",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:51:31.839832Z",
+      "finished_at": "2026-12-03T20:53:44.103120Z"
+    },
+    {
+      "task": "coin-id-021",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "6b1e4d7a5f1f1993e2c40f75dcb5ade9d77e7ee933a9915c84441f10e4968ca8",
+      "result_sha256": "ad448f81341e2bb3a6e00d67650d91ad4391b25e2abe8682daffe7881b79b26b",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:53:44.132746Z",
+      "finished_at": "2026-12-03T20:55:56.587799Z"
+    },
+    {
+      "task": "coin-id-022",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "84fa8c862984efc8ca46ad16e746ae63f34b1f03dd1afa92a6baadf098515289",
+      "result_sha256": "b6d4a40a9e1eddfba6d6d3ec468be9486d9d0edc2eeaa62c8c0aff9e7e4f5c0c",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:53:44.165436Z",
+      "finished_at": "2026-12-03T20:55:56.591116Z"
+    },
+    {
+      "task": "coin-id-023",
+      "reward": 1.0,
+      "exception": null,
+      "harbor_task_checksum": "b38c834b407d026495e5b7e5a48edf5d8c97fa8870f9ec01371b352bbeab0373",
+      "result_sha256": "b60ca765665166915c34f994e497b16e7463c1dbe18949cadcc008ee1945359c",
+      "verifier_sha256": "0ded7fa3a688ec5580ca619f8ea700ac8fd78be17929c77ffbcb1deb83cc02b8",
+      "started_at": "2026-12-03T20:55:56.622392Z",
+      "finished_at": "2026-12-03T20:57:35.343053Z"
+    }
+  ],
+  "v021_changed_tasks_native_recheck": [
+    {
+      "task": "coin-id-004",
+      "reward": 1,
+      "exception": null,
+      "result_sha256": "8d912415aab9419b619f831ba5223d5419b699e2790d75cd3e019b65f1eea786"
+    },
+    {
+      "task": "coin-id-005",
+      "reward": 1,
+      "exception": null,
+      "result_sha256": "4ce0b9213fe7b537b8985c3a83c700db8fef62cd268040d7ed2232a1f0f6a1b9"
+    }
+  ],
+  "v021_alias_cli_before_after_cases": 7,
+  "v021_payload_difference": "Only004/005tests/expected.json changed; other21task package bytes unchanged.",
+  "interpretation": "Reference execution and packaging consistency only. No expert label qualification, model score, or closed-book model-network claim."
+}

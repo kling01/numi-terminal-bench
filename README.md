@@ -2,56 +2,56 @@
 
 **Evaluating Coin Identification and Evidence-Grounded Authenticity Assessment**
 
-Harbor-compatible development prototype for **artifact identification** and **authenticity assessment with evidence**. The first tasks focus on Chinese coins; the source registry also tracks modern forgeries of Chinese antiquities.
+Harbor-compatible development benchmark for ancient coin identification and supported diagnostic observations. The primary question is **what coin is this?** The secondary question is **which visible details support concern, and what remains uncertain?** A binary genuine/forged verdict is not required for evidence-point credit.
 
-Status: **v0.1 development prototype, 2026-12-04**. Eight executable task definitions, seven locally materialized research images, and a traceable source registry. These counts describe engineering artifacts, not an expert-validated benchmark or a model leaderboard. Third-party photographs are excluded from Git.
+**v0.2.1 development prototype · 2026-12-04.** The active pack contains **23 source-linked specimens, 25 original image files, and 23 identity tasks**: 20 Chinese specimens before Qing and three Central Asian specimens. Images remain in a private research cache. These are development examples, with expert review and image-release permissions pending; they are not 23 scientifically qualified test items.
 
-[Validation and independent review](docs/VALIDATION.md) · [Source directory](docs/SOURCES.md) · [Protocol manuscript](paper/main.pdf) · [Research overview](https://chatgpt.com/space/page_c7a028a415f48191904ff9ab9d972a07)
+[Model pilot results](docs/MODEL_PILOT.md) · [Evidence-point rubric](docs/EVIDENCE_SCORING.md) · [Sources](docs/SOURCES.md) · [Validation](docs/VALIDATION.md) · [Research Page](https://chatgpt.com/space/page_c7a028a415f48191904ff9ab9d972a07)
 
-## What the tasks measure
+## Current scope
 
-| Track | Tasks | Output |
+The collection prioritizes regional issues, small polities, short-lived dynasties and cross-script coins, alongside common-type controls. Examples include Dali Yuanbao, Jianzhong Tongbao, Khotan bilingual cash, Chu, Min/Yin, Former/Later Shu, Southern Han, Türgesh, a Qarakhanid dirham and a Termez Shah drachm. “Rare” requires a documented measure; surviving rarity does not establish historical mintage.
+
+Chinese Qing, Republican and modern collectible types are excluded from the active pack. Modern forgeries of eligible ancient types remain relevant. The original eight v0.1 tasks are preserved under `tasks/` as historical engineering fixtures; they are **not** the current evaluation set.
+
+| Track | Current implementation | Status |
 |---|---|---|
-| Identity | Coin inscriptions, reading order, matching an image to reference cards | Structured identification |
-| Catalog evidence | Conflicting date fields; specimen versus type-level measurements | A record that preserves the evidence |
-| Authenticity | An institution-labeled genuine/counterfeit image pair; interpretation of reported measurements | Genuine / counterfeit / insufficient evidence, or a supported evidence conclusion |
-| Auction due diligence | Description versus metadata, certificate verification, sale evidence | What is and is not established by the available records |
+| Identification | One `coin_type` field per specimen; frozen accepted aliases; score 0 or 1 | 23 development tasks |
+| Diagnostic evidence | Visible observation, proportionate inference, discriminating follow-up evidence | Source cases and rubric drafts; no reported model score |
+| Authenticity verdict | Separate identity, manufacturing period, copy/alteration and certainty | No ancient-coin binary test set established |
 
-The visual authenticity task currently uses **one pair of modern collectible coins** from an NGC educational article. It is a pipeline control, not evidence of general antique authentication performance. Museum collection status alone is not used to create a genuine/forged binary label.
+A museum or auction attribution can support identity without establishing a genuine label. Color, patina, casting marks or rough surfaces are not universal forgery rules. Some Chinese ancient coins were cast originally. See the [protocol](docs/PROTOCOL.md).
 
-Independent review identified instruction/reference shortcuts in `coin-reference-003` and `auction-evidence-006`. These two tasks are retained for debugging and **excluded from performance aggregation**. The other tasks still need scientific validation; see [evaluation status](data/EVALUATION_STATUS.json). Executable does not mean benchmark-qualified.
+## Run the active pack
 
-## Run locally
-
-Requirements: Python 3.9+, Docker, and Harbor 0.27.0. The Python container base is pinned by digest. No model weights are required.
+Requirements: Python 3.9+, Docker, Harbor 0.27.0. No model weights are required. Read [image rights](docs/DATA_RIGHTS.md) and source terms before retrieving third-party images.
 
 ```sh
 python3 -m unittest discover -s tests -v
-# Read source terms and docs/DATA_RIGHTS.md before retrieving images.
-python3 tools/fetch_assets.py
-python3 tools/build_tasks.py --spec data/task_specs.json --out tasks
+python3 tools/fetch_assets.py --manifest data/active_image_manifest.json
+python3 tools/build_tasks.py --spec data/active_task_specs.json --out tasks_identity
 ```
 
-See [Harbor execution notes](docs/harbor_engine.md) for the tested network profile and oracle/nop commands. Every task writes `/app/output/answer.json`; its verifier runs in a separate environment and emits `/logs/verifier/reward.txt` plus field-level diagnostics. The agent image contains neither the expected answers nor the reference solution.
+For an offline engineering check:
 
-For Claude Code, begin with [CLAUDE.md](CLAUDE.md). The user-provided Sidereus service lists no Claude model. Its `gpt-6.2-sol` short Responses call succeeded; `gpt-5.4-mini` was listed but rejected by the actual route. [Full API inventory](docs/API_MODELS.md).
+```sh
+python3 tools/build_tasks.py --spec data/active_task_specs.json --out reports/oracle-tasks --network-profile offline
+harbor run --path reports/oracle-tasks --agent oracle --env docker --n-concurrent 2 --max-retries 0 --jobs-dir reports/oracle
+```
 
-## Repository contents
+The agent writes `/app/output/answer.json`; a separate verifier emits reward and field diagnostics. Gold and solutions are excluded from the agent image. The model-client network profile allows general internet access, so closed-book behavior is not firewall-enforced. Full evidence is in [Harbor notes](docs/harbor_engine.md) and [validation](docs/VALIDATION.md).
 
-- `data/candidates.json`: candidate records, source URLs, observed facts, limitations, image and authentication status. A multi-object article is a source record, not one independently verified specimen.
-- `data/forgery_museum_candidates.json`: museum-labeled forgery candidates, where available.
-- `data/image_manifest.json`: exact source-image URLs and hashes; image bytes stay local.
-- `data/task_specs.json`: public development specifications, including scoring definitions and oracle answers. **This is not a sealed test split.**
-- `tasks/`: Harbor task packages built from the specifications.
-- `tools/`: builder, strict verifier, pinned-image fetcher, and bounded API connectivity client.
-- `docs/PROTOCOL.md`: capability definitions, scoring, leakage controls, and expansion plan.
-- `docs/SOURCES.md`: primary source directory and the most useful starting points.
-- `paper/`: protocol manuscript draft; author information and empirical validation remain to be supplied.
+The authoritative pilot uses the provider-reported **`gpt-6.2-sol` through native Harbor/Codex**. Direct image requests are separately labeled diagnostics, never terminal-agent scores. Mini was advertised but its actual route rejected it. No Claude model was advertised; see [API inventory](docs/API_MODELS.md) and [Claude handoff](CLAUDE.md). Paid sampling must retain its explicit request budget and all failures.
 
-## Research and commercial scope
+## Data and research use
 
-The proposed product is a reproducible evaluation workflow: identify an object, retrieve the right references, examine conflicting evidence, and issue a conclusion at the level the available evidence supports. It can support cataloging and authentication triage after domain validation. It currently cannot certify an object, estimate market value, or substantiate commercial reliability.
+- `data/active_task_specs.json`, `tasks_identity/`: current development tasks, including gold. **Not a sealed split.**
+- `data/active_image_manifest.json`, `data/IDENTITY_ANNOTATIONS.json`: exact media hashes, source mapping and review status.
+- `data/regional_expansion_candidates.json`: 49 regional source/object candidates; not 49 independent validated tasks.
+- `data/authenticity_evidence_candidates.json`: ancient-type forgery, alteration and replica cases with evidential limits.
+- `data/MODEL_PILOT_RESULTS.json`, `docs/MODEL_PILOT.md`: observed model results and their limits.
+- `docs/RELATED_WORK.md`, `paper/`: related work and a protocol manuscript; not a submission-ready benchmark paper.
 
-Image access, redistribution, training use, and commercial use are tracked separately. An auction listing or a visible certificate number does not establish a completed sale, a matched certificate, or ground-truth authenticity. Open-access policies are checked **per object and per image**.
+The research target is evidence-grounded identification and diagnosis under controlled evidence conditions. Adding obscure types or a terminal interface alone does not establish novelty, and current single-image tasks do not demonstrate long-horizon agent ability. A publishable study needs independent numismatic review, matched controls, source/object/family-separated splits and meaningful baselines.
 
-No public license is granted for this prototype. Repository ownership and distribution are kept separate from third-party content rights; see [data rights](docs/DATA_RIGHTS.md). The current intended GitHub owner is `kling01`.
+The private repository is maintained for `kling01`. No public code/data license has been granted. Image redistribution, training and commercial use are tracked separately; local availability is not a commercial license. No arXiv submission has occurred.

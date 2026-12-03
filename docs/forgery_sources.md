@@ -1,3 +1,5 @@
+> Historical v0.1 source note, including noncoin antiquities. Current ancient-coin diagnostic cases and scope are in [EVIDENCE_SCORING.md](EVIDENCE_SCORING.md). These historical candidates are not counted as active tasks.
+
 # 中国馆藏伪作来源核验
 
 本轮核验了 **10 件具体藏品**：9 件有馆方伪作证据，另 1 件为同馆对照候选。其中 6 件由题名、年代字段或说明正文直接认定为伪作；另外 3 件仅在馆方关键词中标为 forgery，真实制造年代仍需核对。图片层面，4 件伪作候选和 1 件对照有具体图片的开放许可证据。**这不是 5 件可立即盲测的现代假古董数据集。**

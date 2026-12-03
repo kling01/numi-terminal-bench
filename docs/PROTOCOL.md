@@ -1,72 +1,64 @@
-# Numi Terminal Bench protocol v0.1
+# Numi Terminal Bench protocol
 
-## Two primary questions
+Updated 2026-12-04. This is a development protocol, not an expert-validated or sealed benchmark.
 
-1. Can an agent identify an unfamiliar artifact from visible details, and improve its identification when given relevant reference material?
-2. Can it distinguish genuine objects, forgeries, and cases where the supplied evidence cannot support a conclusion?
+## Research target and scope
 
-Chinese coins are the first domain, with Xinjiang examples used as a source of long-tail inscriptions, regional issues, and cross-script ambiguity. The benchmark is not restricted to Xinjiang. Modern collectible coins currently provide a small authenticity control; they must be reported separately from ancient coins and other antiques.
+The primary capability is identifying an ancient coin from supplied images. The secondary capability is finding and explaining evidence-supported diagnostic features: what is unusual, where it appears, how strongly it supports a hypothesis and what additional evidence could distinguish alternatives. A correct binary genuine/counterfeit verdict is not required for this secondary credit.
 
-## Tasks and evidence conditions
+Eligible targets are premodern coin types across regions, with Chinese issues before Qing. Recent imitations of these types remain eligible as diagnostic candidates. Qing, Republican and modern collectible types are outside the active set. Prioritize regional and short-lived issues, cross-script types and ordinary controls. Do not equate a local mint with an independent polity, or few surviving examples with low historical mintage.
 
-| Condition | Inputs | What a score can support |
+The active identification pack has 23 specimens and 25 original media files. Twenty specimens come from the National Museum of China, with one each from a CNG auction record, Ashmolean and the Vienna/KHM-led online exhibition. This source concentration limits generalization. Khotan is represented by a photograph plus a rubbing in one composite; these are not two photographic sides. Some images retain museum watermarks. All annotations remain pending independent numismatic review.
+
+## Separate evidence conditions
+
+| Condition | Agent receives | Valid interpretation |
 |---|---|---|
-| Visual only | Neutral filenames, original object images | Photo-based identification or discrimination on those images |
-| With references | The same images plus a fixed reference library | Reference selection and evidence use |
-| With measurements | Images and documented weight, size, composition or microscopy | Interpretation of supplied measurements |
-| Source reconciliation | Catalog records, auction metadata, certificate-query observations | Correct evidence handling and catalog decisions |
+| Visual only | Neutral filenames and original object images | Recognition and observations visible at delivered resolution |
+| Reference assisted | Same images plus fixed comparison library | Selection and use of comparisons; not unaided visual knowledge |
+| Measurement assisted | Images plus documented specimen-specific measurements | Interpretation of supplied measurements; not inferred XRF from pixels |
+| Source reconciliation | Catalog descriptions, conflicts and lookup observations | Evidence handling, not direct physical authentication |
 
-These conditions must have distinct results. Providing a chemical assay cannot be reported as visual authentication. A blocked certificate page cannot be labeled counterfeit. A museum page or auction description may support a type attribution while lacking a truth label for authenticity.
+Current identity tasks use the first condition. Evidence cases described in `EVIDENCE_SCORING.md` are draft follow-on material; no executable secondary score is claimed. If a diagnostic feature requires a reference or edge photograph, those inputs must be present in that task's condition. Lack of a detail in one photograph does not prove its physical absence.
 
-## Authenticity ontology
+## Primary score
 
-Store `identity_attribution`, `manufacture_period`, `authenticity_status`, `label_basis`, and `visual_sufficiency` separately. The expanded corpus will distinguish:
+Every active task writes `{"coin_type": "..."}` to `/app/output/answer.json`. The sole field has weight 1.0. Grading uses explicit accepted aliases, Unicode NFC and surrounding-whitespace removal. Missing/wrong answers receive 0. Duplicate keys, malformed JSON, nonfinite numbers, undeclared fields and wrong types invalidate the submission.
 
-- Authentic ancient or historical object.
-- Modern forgery made to pass as an older object.
-- Contemporary counterfeit: an old counterfeit made for circulation, which may itself be a genuine historical artifact.
-- Disclosed replica or later copy.
-- Altered genuine object, including modified dates or added marks.
-- Disputed or unknown status.
+Accepted aliases are finite; unlisted correct wording can be rejected. Audit-discovered corrections require a separately versioned specification and retained old scores. Never add a model's answer merely to improve its score. Identity depth must be declared consistently: named type, issuer/denomination or broad type family are not interchangeable difficulty levels. The current Central Asian labels are development choices requiring domain review.
 
-Only cases with an explicit specimen-level determination are eligible for binary authenticity scoring. Museum-labeled forgeries and expert case articles are candidate label sources; the level of evidence is retained. Unknown and disputed cases form a separate abstention test after expert adjudication. Do not silently force all copies or all old counterfeit coins into one binary category.
+Report per-task outcomes and execution failures first. A future adequately sampled set should report per-type macro accuracy, hierarchically scored issuer/period/type and inscription character error rate as separate metrics. These extended metrics are not implemented in the current single-field scorer.
 
-## Present scoring
+## Secondary evidence score
 
-The development tasks require a UTF-8 JSON object with declared fields. The verifier checks types and exact accepted values after NFC normalization and surrounding-whitespace removal. Each field has an explicit weight; the weights sum to one. Missing fields earn no credit. Malformed JSON, duplicate keys, nonfinite numbers, wrong types, and undeclared fields invalidate the submission.
+The draft human-reviewed rubric has three 0–2 dimensions: localized observation, proportionate inference and discriminating follow-up evidence. Keep the dimensions and unsupported-claim rate visible rather than folding them into primary identity accuracy. Detailed candidate keys are in [EVIDENCE_SCORING.md](EVIDENCE_SCORING.md).
 
-The present score is a task-specific engineering measure. It does not assess the quality of a free-form explanation. Accepted aliases are explicit and may be expanded after independent review, with a new task version. Reference-answer success proves packaging and scorer consistency; it does not establish difficulty or scientific validity.
+Correctly identifying an observable inconsistency can earn credit even when final authenticity remains unknown. Generic caution earns no observation credit; an invented seam, corrosion color or chemical composition cannot earn evidence credit. A hypothesis should not become a certainty simply because the source labels an object a forgery. Penalize unsupported assertions, and use genuine/matched normal controls before reporting false-alarm or diagnostic performance. Present candidates lack an adjudicated genuine control set.
 
-## Proposed full evaluation
+Each point must bind: specimen ID; source locator; exact image hash/version; observable region; allowed evidence condition; acceptable observation; valid and invalid inferences; alternative explanations; visibility limitations; reviewer disagreement. Historical evidence unavailable to the agent must not be a required visual answer.
 
-For identification, report per-type macro accuracy, inscription character error rate, and confusion among visually similar types. Report rare/common strata only under a documented coverage measure; historical mintage, surviving population, auction frequency, and frequency in the collected corpus are different variables.
+## Label ontology
 
-For authenticity, report genuine and counterfeit recall, balanced accuracy, the rate of fakes incorrectly accepted as genuine, and risk versus answer coverage when abstention is permitted. Keep undisclosed modern forgeries, disclosed replicas, and contemporary counterfeits separate. Obtain uncertainty intervals at the physical-object or forgery-family level, rather than treating multiple photographs as independent observations.
+Record identity attribution, manufacturing period, authenticity status, determination source and image sufficiency separately. Distinguish historical official issue, historical circulating counterfeit, modern imitation/forgery, disclosed replica, altered genuine coin, and disputed/unknown object. An old circulating counterfeit may itself be a genuine historical artifact. An old base coin can have later recut letters.
 
-Before reporting a model ranking, freeze a sample manifest, prompts, image preprocessing, reference access, budgets, model/provider versions, and failure handling. Preserve failed calls and abstentions. Compare visual-only, OCR-only, text-only, and reference-assisted controls under matched data and budgets. Include a source-background baseline and a filename/metadata leakage check.
+A museum's holdings can include forgeries. An auction description, grading-company name or certificate number alone does not create a verified genuine label. Sale status, certificate match and physical authenticity are separate observations. Binary authenticity metrics require a defined contrast and independently reviewed specimen-level labels; they are not the current project's primary evaluation.
 
-## Splits and contamination
+## Splits and controls
 
-All photographs of the same physical object belong to one split, including repeat auctions. Related counterfeit dies or transfer-die families should also be grouped. The NGC article with three 1912 Li Yuan-Hung counterfeits explicitly discusses repeated die defects; splitting those siblings independently would overstate generalization.
+Group all views and repeat auctions of a physical object in one split. Group related transfer/cast copies and shared forgery families where appropriate. Include source-held-out and type-held-out conditions. Remove catalog titles, source URLs, authenticity labels, certificate numbers and oracle files from visual-only inputs; neutral filenames do not remove watermarks, background cues or prior exposure to public collection images.
 
-Use source-held-out and type-held-out evaluations in addition to ordinary object splits. Do not put page titles, source URLs, authenticity captions, slab labels, certificate numbers, or oracle material into a visual-only input. Neutral filenames help but do not remove photographic or watermark cues. A newly taken photograph does not guarantee that the model has never seen the same object.
+Use image-free, OCR-only, source/background and fixed-reference baselines under matched budgets. Include worn genuine coins and ordinary manufacturing variation to measure false suspicion. Compare a deliberately selected difficult subset separately from a representative sample. Public development gold makes these examples unsuitable as a sealed test set.
 
-The current eight tasks are public development cases. A future sealed test set must be separately collected and adjudicated. This repository cannot be used as evidence that the model has not encountered the examples in training.
+## Execution and evidence
 
-The independent development audit identified evidence-avoiding shortcuts in `coin-reference-003` and `auction-evidence-006`. Both are diagnostic-only and excluded from performance aggregation. Their continued presence supports debugging and redesign, not a claim that all eight tasks qualify for a scientific test set. The other six tasks also remain scientifically uncalibrated.
+Harbor 0.27.0 provides task containers, artifact transfer and separate verification. The agent image contains no gold or reference solution. The offline profile is used for reference execution; the public-agent profile permits model API access and other internet access. Instructions prohibit source lookup, but the latter is not a firewall-enforced closed-book setting. Native traces must demonstrate actual image access before attributing a result to vision.
 
-## Label review and scope
+The small paid pilot is frozen to provider-reported `gpt-6.2-sol`, native Codex 0.162.0, two predetermined tasks, one attempt each, serial execution, at most four upstream requests per task and eight total. A durable host proxy enforces request counts across crashes. Requested output tokens and a received-token stop threshold are not guaranteed currency limits. Preserve provider errors, unknown tokens/cost and parameter noncompliance. See `MODEL_PILOT.md` for observed outcomes.
 
-Preserve source facts and expert interpretations separately. Two independent numismatic reviewers should resolve identity and authenticity labels, with disagreements retained. For disputed objects, expert agreement on what the supplied images can justify matters as much as the final object-level verdict. Lab conclusions must be attached to the exact specimen and method.
+Direct image API diagnostics and native terminal-agent scores must remain separate. Oracle success checks engineering consistency, not model ability. No model ranking, ancient-authentication accuracy or commercial reliability claim is supported by this development sample.
 
-The initial pilot deliberately includes source conflicts and ordinary controls. It is not sampled to estimate the prevalence of fakes in the market. Selecting only examples a model fails on creates a stress test; such a collection should not be presented as representative accuracy.
+## Training and publication
 
-## How training could use this resource
+A future training study should use rights-cleared images and records, physical-object deduplication, expert type/inscription/evidence annotations and source/object/family-separated splits. Compare supervised adaptation and retrieval-assisted inference. Measure transfer to unseen specimens and sources, supported observations, unsupported claims and useful abstention. Better recall of coin names alone does not imply better general reasoning.
 
-A prospective training pipeline is: rights-cleared object images and catalog records → specimen-level deduplication → expert inscription/type/evidence annotations → train/dev/test split by object and forgery family → supervised adaptation for structured identification and evidence use → held-out and source-shift evaluation. Retrieval over a curated reference library is a separate arm, not evidence of memorized recognition.
-
-Measure whether improvement transfers to unseen types, sources, and counterfeit families, and whether correct abstention improves without simply suppressing all answers. This design can test domain improvements. It cannot establish a gain in general reasoning merely because a model learns more coin names.
-
-## Publication stage
-
-The repository is a reproducible prototype and source study. A full benchmark paper still needs adequate independently reviewed specimens, rights-cleared release assets, baseline calibration, uncertainty analysis, and explicit novelty comparison. A protocol preprint must clearly identify that stage and contain no invented performance table.
+For an ACL-oriented paper, the candidate contribution is evidence-grounded explanation and uncertainty under controlled evidence conditions. Terminal packaging and more unusual names are engineering/domain choices, not sufficient novelty. Direct comparison with relevant cultural-heritage benchmarks, adequate independent review, meaningful baselines and media rights remain required; no acceptance probability is asserted.

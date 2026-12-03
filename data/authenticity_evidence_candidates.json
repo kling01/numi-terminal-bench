@@ -1,0 +1,1749 @@
+{
+  "schema_version": "authenticity-evidence-candidates-draft-1",
+  "task_id": "TSK-20261204-322",
+  "evidence_id": "EVD-20261204-322",
+  "decision_id": "DEC-20261204-322",
+  "ai_use_id": "AIU-20261204-322",
+  "id_reservation_id": "RSV-20261204-2822ac3d1640",
+  "as_of": "2026-12-04",
+  "status": "publication_candidate_for_review_only",
+  "claim_eligible": false,
+  "validated_benchmark_items": 0,
+  "executable": false,
+  "purpose": "身份识别为主；可选评分针对具体问题证据、推论与补证，不强迫二元真伪。",
+  "scope": "Premodern coin TYPES worldwide. Later fabrication of an ancient type is in scope. No Qing, Republican or modern circulating coin types.",
+  "lineage": {
+    "source_file": "reports/regional_scout/TSK-20261204-322/ancient_forgery/candidates.json",
+    "source_file_sha256": "83a43470a0272eaa8562643d0ebf71697506ce59a7cd02d96d458fbba7162ee3",
+    "source_file_modified": false,
+    "reserved_task_reused": true
+  },
+  "category_definitions": {
+    "modern_forgery": "后世制作并冒充古代类型；具体诈骗意图须有独立依据，不从馆方词语自动推出。",
+    "contemporary_counterfeit": "古代流通时期的非合法仿币；本身可能是古物，不等于现代伪造。",
+    "disclosed_replica": "公开说明的复制品，非原版不等于骗售。",
+    "altered_authentic_coin": "古代原币后来改刻、补刻或改变身份；底材年代与现有身份分开。",
+    "disputed_alteration": "改动或原始身份仅被提出，存在来源冲突或未解决证据；保留争议。"
+  },
+  "source_grade_definitions": {
+    "A": "Source supports the stated dimension at specimen or explicitly identified figure level; this is not image, rights or benchmark validation.",
+    "B": "Conditional: partial identity, missing image inspection, uncertainty, or conflict must be resolved.",
+    "C": "Insufficient evidence for this dimension in the retrieved source.",
+    "identity": "Core ruler/polity, denomination/type; exact date/mint only when independently supplied.",
+    "state": "Visible condition/manufacture observations, separated from an authenticity conclusion.",
+    "authenticity": "Whether a credible source supplies a non-original/contemporary/replica/altered label, with its actual certainty. Never implies a gold label."
+  },
+  "sources": {
+    "SRC-SPURLOCK-1900.63.0022": {
+      "url": "https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=1900.63.0022",
+      "kind": "institutional_object_record",
+      "locator": "Basic Information; Artifact History/Reproduction; Detailed Images 1–2"
+    },
+    "SRC-GETTY-82.NK.110.6": {
+      "url": "https://www.getty.edu/art/collection/object/105Z3B",
+      "kind": "institutional_object_record",
+      "locator": "Full Artwork Details; APIs; content/usage notice"
+    },
+    "SRC-GETTY-LINKED-DATA": {
+      "url": "https://data.getty.edu/museum/collection/object/63502293-5d1e-47eb-8cfe-59433e96263b",
+      "kind": "institutional_public_metadata",
+      "locator": "identified_by; dimension; subject_to (metadata license)"
+    },
+    "SRC-FITZ-276323": {
+      "url": "https://data.fitzmuseum.cam.ac.uk/id/object/276323",
+      "kind": "institutional_object_record_index",
+      "locator": "Description; Identification numbers; Components"
+    },
+    "SRC-FITZ-276324": {
+      "url": "https://data.fitzmuseum.cam.ac.uk/id/object/276324",
+      "kind": "institutional_object_record_index",
+      "locator": "Description; Identification numbers; Components"
+    },
+    "SRC-SI-1842335": {
+      "url": "https://americanhistory.si.edu/collections/object/nmah_1842335",
+      "kind": "institutional_object_record_index",
+      "locator": "Description; Related Dates; ID Numbers"
+    },
+    "SRC-SI-1842335-MEDIA": {
+      "url": "https://www.si.edu/es/object/counterfeit-knife-money-china-7-22%3Anmah_1842335",
+      "kind": "institutional_object_record_index",
+      "locator": "Image entries; Usage Conditions Apply; Metadata Usage"
+    },
+    "SRC-FITZ-256222": {
+      "url": "https://data.fitzmuseum.cam.ac.uk/id/object/256222",
+      "kind": "institutional_object_record",
+      "locator": "Description; Identification numbers; footer licenses"
+    },
+    "SRC-BHANDARE-2022": {
+      "url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf",
+      "kind": "institutionally_hosted_research_chapter",
+      "title": "The art of deception: perspectives on the problem of fakery in Gandhāran numismatics",
+      "author": "Shailendra Bhandare",
+      "year": 2022,
+      "locator": "Printed pp.172–188; individual figure/page anchors below",
+      "access_basis": "Institutional indexed text and author-posted text previously read; complete institutional PDF/figures not inspected. Links in this candidate package use the institutional original."
+    },
+    "SRC-AWIANOWICZ": {
+      "url": "https://mnk.pl/wp-content/uploads/2026/05/NN-XIX-11-Awianowicz.pdf",
+      "kind": "museum_published_research_article",
+      "title": "How to Make a Rare Coin out of a Common One? Early Modern Forgeries Using Original Ancient Coins",
+      "author": "Bartosz Awianowicz",
+      "journal_volume_year": 2024,
+      "url_directory_year_is_not_publication_year": true,
+      "locator": "Printed pp.215–225 and Plates 1–2; PDF physical pp.11–24",
+      "access_basis": "Relevant PDF text and physical pages 23–24 visually inspected in memory; no immutable byte snapshot retained."
+    }
+  },
+  "candidates": [
+    {
+      "candidate_id": "AF322-01",
+      "name": "Philip II gold stater — museum-labelled modern forgery",
+      "institution": "Spurlock Museum, University of Illinois Urbana-Champaign",
+      "source_url": "https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=1900.63.0022",
+      "object_id": "1900.63.0022",
+      "polity": "Macedon; Philip II prototype",
+      "period": "Prototype dated 359–336 BCE by catalogue; manufacture modern, exact date absent",
+      "source_kind": "institutional_object_catalogue",
+      "verification_status": "official_full_page_read",
+      "identity_evidence": "馆方给出 Philip II 金斯塔特类型、马其顿、8.58 g、直径 1.80 cm。",
+      "authenticity_status": "modern_forgery_catalogue_label; original_deceptive_intent_not_independently_proven",
+      "authenticity_evidence": "馆名明确 Modern Forgery；再制说明记录 Margaret Thompson 将其识别为巴黎 BnF 藏币的精确复制品，J. Dengate 于 2013-10-15 记录。",
+      "image_status": "Official two detailed image links retrieved; tool rendered both. No local image files saved. No independent diagnostic image assessment performed.",
+      "image_urls": [
+        "https://www.spurlock.illinois.edu/img-DB/orig-digi/1900/1900.63/1900.63.0022.1.JPG",
+        "https://www.spurlock.illinois.edu/img-DB/orig-digi/1900/1900.63/1900.63.0022.2.JPG"
+      ],
+      "rights_status": "Image reuse license not checked; no open-license claim.",
+      "usability": {
+        "identity": "A",
+        "state": "B",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "BnF original accession not supplied; exact original/copy pair remains unresolved.",
+        "Catalogue label is strong for non-original status, but does not by itself establish deceptive intent or production technique."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "modern_forgery",
+      "evidence_types": [
+        "institutional_label",
+        "documented_replica_relationship"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-SPURLOCK-1900.63.0022",
+          "locator": "Basic Information and Reproduction note"
+        }
+      ],
+      "missing_evidence": [
+        "BnF prototype accession and primary comparison image",
+        "Image reuse permission and byte hashes",
+        "Specific visual diagnostic checked against prototype"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "rendered_links_only_not_diagnostically_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://www.spurlock.illinois.edu/collections/search-collection/details.php?a=1900.63.0022",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-01-META",
+          "source_anchor": {
+            "source_id": "SRC-SPURLOCK-1900.63.0022",
+            "locator": "Basic Information and Reproduction note"
+          },
+          "evidence_type": "catalogue_or_historical_reference",
+          "region": {
+            "description": "Object metadata; not a photographed coin region",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "馆方给出 Philip II 金斯塔特类型、马其顿、8.58 g、直径 1.80 cm。",
+          "supported_inference": "馆名明确 Modern Forgery；再制说明记录 Margaret Thompson 将其识别为巴黎 BnF 藏币的精确复制品，J. Dengate 于 2013-10-15 记录。",
+          "unsupported_claims": [
+            "Catalogue label is a visible surface defect.",
+            "A museum holding automatically authenticates a coin."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-02",
+      "name": "Modern forgery of a tetradrachm",
+      "institution": "J. Paul Getty Museum",
+      "source_url": "https://www.getty.edu/art/collection/object/105Z3B",
+      "object_id": "82.NK.110.6; TMS 12209; UUID 63502293-5d1e-47eb-8cfe-59433e96263b",
+      "polity": "Ancient Greek tetradrachm prototype; precise polity not stated in retrieved catalogue",
+      "period": "Manufacture: 20th century; ancient prototype date unresolved",
+      "source_kind": "institutional_object_catalogue_and_public_linked_data",
+      "verification_status": "official_HTML_JSON_LD_and_public_API_read",
+      "identity_evidence": "馆方记为银质 tetradrachm 仿品，15.5 g，背面有希腊 Athena 相关铭文；不可据此擅填具体城邦和发行年。",
+      "authenticity_status": "modern_forgery_explicit_catalogue_label",
+      "authenticity_evidence": "标题与年代明确为现代伪造、20 世纪。",
+      "api_url": "https://data.getty.edu/museum/collection/object/63502293-5d1e-47eb-8cfe-59433e96263b",
+      "image_status": "Current official API has no object representation field; primary image availability unresolved. Third-party mirrors not adopted.",
+      "rights_status": "API subject_to explicitly licenses collection metadata CC0; this is not an image license. Official page text license excludes media.",
+      "usability": {
+        "identity": "B",
+        "state": "C",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "Precise ancient prototype and primary image must be resolved before an image identification item.",
+        "No published diagnostic reason in inspected record."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "modern_forgery",
+      "evidence_types": [
+        "institutional_label"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-GETTY-82.NK.110.6",
+          "locator": "Title, date, inscription"
+        },
+        {
+          "source_id": "SRC-GETTY-LINKED-DATA",
+          "locator": "Accession, weight and metadata licensing"
+        }
+      ],
+      "missing_evidence": [
+        "Exact ancient prototype identity/date",
+        "Current primary specimen images",
+        "Image-specific rights and hashes"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "not_visually_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://www.getty.edu/art/collection/object/105Z3B",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-02-META",
+          "source_anchor": {
+            "source_id": "SRC-GETTY-82.NK.110.6",
+            "locator": "Title, date, inscription"
+          },
+          "evidence_type": "catalogue_or_historical_reference",
+          "region": {
+            "description": "Object metadata; not a photographed coin region",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "馆方记为银质 tetradrachm 仿品，15.5 g，背面有希腊 Athena 相关铭文；不可据此擅填具体城邦和发行年。",
+          "supported_inference": "标题与年代明确为现代伪造、20 世纪。",
+          "unsupported_claims": [
+            "Catalogue label is a visible surface defect.",
+            "A museum holding automatically authenticates a coin."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-03",
+      "name": "Wang Mang 600 cash modern forgery",
+      "institution": "Fitzwilliam Museum, University of Cambridge",
+      "source_url": "https://data.fitzmuseum.cam.ac.uk/id/object/276323",
+      "object_id": "CM.203-1992; 276323",
+      "polity": "China; Wang Mang / Xin prototype",
+      "period": "Prototype: Wang Mang, catalogue 7–23 CE; modern fabrication date absent",
+      "source_kind": "institutional_object_catalogue",
+      "verification_status": "official_search_index_text_read; live_page_TLS_hostname_mismatch",
+      "identity_evidence": "馆录 600 cash，铜合金，11.10 g；参照 BMC 302.106。",
+      "authenticity_status": "modern_forgery_explicit_catalogue_label",
+      "authenticity_evidence": "馆录明称现代仿造王莽钱；复制对象列有 BMC 编目定位。",
+      "image_status": "No primary specimen image verified.",
+      "rights_status": "Object-specific rights not inspected. Do not inherit metadata license as an image license.",
+      "usability": {
+        "identity": "A",
+        "state": "C",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "Record's generic group title mentions shell/ant-nose money; use object description, not group title, for identity.",
+        "BMC reference not yet resolved to a photographed original.",
+        "Index-backed label only; live page and image access remain incomplete."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "modern_forgery",
+      "evidence_types": [
+        "institutional_label",
+        "bibliographic_prototype_reference"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-FITZ-276323",
+          "locator": "Description: Wang Mang 600 cash; BMC 302.106"
+        }
+      ],
+      "missing_evidence": [
+        "Live record access",
+        "Primary specimen images",
+        "BMC prototype resolution",
+        "Image rights and hashes"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "not_visually_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://data.fitzmuseum.cam.ac.uk/id/object/276323",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-03-META",
+          "source_anchor": {
+            "source_id": "SRC-FITZ-276323",
+            "locator": "Description: Wang Mang 600 cash; BMC 302.106"
+          },
+          "evidence_type": "catalogue_or_historical_reference",
+          "region": {
+            "description": "Object metadata; not a photographed coin region",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "馆录 600 cash，铜合金，11.10 g；参照 BMC 302.106。",
+          "supported_inference": "馆录明称现代仿造王莽钱；复制对象列有 BMC 编目定位。",
+          "unsupported_claims": [
+            "Catalogue label is a visible surface defect.",
+            "A museum holding automatically authenticates a coin."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-04",
+      "name": "Wang Mang 100 cash modern forgery",
+      "institution": "Fitzwilliam Museum, University of Cambridge",
+      "source_url": "https://data.fitzmuseum.cam.ac.uk/id/object/276324",
+      "object_id": "CM.204-1992; 276324",
+      "polity": "China; Wang Mang / Xin prototype",
+      "period": "Prototype: Wang Mang, catalogue 7–23 CE; modern fabrication date absent",
+      "source_kind": "institutional_object_catalogue",
+      "verification_status": "official_search_index_text_read; site_TLS_hostname_failure_observed",
+      "identity_evidence": "馆录 100 cash，铜合金，7.22 g；参照 BMC 303.1580。",
+      "authenticity_status": "modern_forgery_explicit_catalogue_label",
+      "authenticity_evidence": "馆录明称现代仿造王莽钱。",
+      "image_status": "No primary specimen image verified.",
+      "rights_status": "Object-specific rights not inspected.",
+      "usability": {
+        "identity": "A",
+        "state": "C",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "Generic group title is not an individual type label.",
+        "Reference original and specimen image unresolved."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "modern_forgery",
+      "evidence_types": [
+        "institutional_label",
+        "bibliographic_prototype_reference"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-FITZ-276324",
+          "locator": "Description: Wang Mang 100 cash; BMC 303.1580"
+        }
+      ],
+      "missing_evidence": [
+        "Live record access",
+        "Primary specimen images",
+        "BMC prototype resolution",
+        "Image rights and hashes"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "not_visually_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://data.fitzmuseum.cam.ac.uk/id/object/276324",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-04-META",
+          "source_anchor": {
+            "source_id": "SRC-FITZ-276324",
+            "locator": "Description: Wang Mang 100 cash; BMC 303.1580"
+          },
+          "evidence_type": "catalogue_or_historical_reference",
+          "region": {
+            "description": "Object metadata; not a photographed coin region",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "馆录 100 cash，铜合金，7.22 g；参照 BMC 303.1580。",
+          "supported_inference": "馆录明称现代仿造王莽钱。",
+          "unsupported_claims": [
+            "Catalogue label is a visible surface defect.",
+            "A museum holding automatically authenticates a coin."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-05",
+      "name": "19th-century counterfeit of Wang Mang knife money, value 5000 cash",
+      "institution": "Smithsonian National Museum of American History",
+      "source_url": "https://americanhistory.si.edu/collections/object/nmah_1842335",
+      "object_id": "nmah_1842335; NU.32055.151; catalog 32055.151",
+      "polity": "China; Wang Mang / Xin prototype",
+      "period": "Manufactured 19th century; imitated coin dated 7–22 CE in catalogue",
+      "source_kind": "institutional_object_catalogue",
+      "verification_status": "official_search_index_text_read; direct_page_HTTP_403",
+      "identity_evidence": "馆录一刀平五千刀币类型、铜合金、75 × 28 × 24 mm；来自 George B. Glover 遗赠。尺寸照录，未独立核验。",
+      "authenticity_status": "modern_counterfeit_of_ancient_type; specific_intent_unproven",
+      "authenticity_evidence": "标题明确 counterfeit，并明确把制造年代 19 世纪与钱上时代 7–22 CE 分开。",
+      "supporting_source_url": "https://www.si.edu/es/object/counterfeit-knife-money-china-7-22%3Anmah_1842335",
+      "image_status": "Official indexed page lists three image entries and IIIF viewer/manifest; image files and manifest not retrieved.",
+      "rights_status": "Official indexed page: Metadata Usage CC0; image Usage Conditions Apply. Image reuse restricted/needs terms review.",
+      "usability": {
+        "identity": "A",
+        "state": "B",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "No microscopic/chemical diagnosis supplied.",
+        "Direct object page blocked; do not infer image quality from image count."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "modern_forgery",
+      "evidence_types": [
+        "institutional_label",
+        "manufacture_vs_prototype_date"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-SI-1842335",
+          "locator": "Description and Related Dates"
+        },
+        {
+          "source_id": "SRC-SI-1842335-MEDIA",
+          "locator": "Media entries and restrictions"
+        }
+      ],
+      "missing_evidence": [
+        "Direct page/IIIF access",
+        "Actual image quality review",
+        "Image reuse rights and hashes",
+        "Published visual diagnosis"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "not_visually_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://americanhistory.si.edu/collections/object/nmah_1842335",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-05-META",
+          "source_anchor": {
+            "source_id": "SRC-SI-1842335",
+            "locator": "Description and Related Dates"
+          },
+          "evidence_type": "catalogue_or_historical_reference",
+          "region": {
+            "description": "Object metadata; not a photographed coin region",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "馆录一刀平五千刀币类型、铜合金、75 × 28 × 24 mm；来自 George B. Glover 遗赠。尺寸照录，未独立核验。",
+          "supported_inference": "标题明确 counterfeit，并明确把制造年代 19 世纪与钱上时代 7–22 CE 分开。",
+          "unsupported_claims": [
+            "Catalogue label is a visible surface defect.",
+            "A museum holding automatically authenticates a coin."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-06",
+      "name": "Istros bronze coin of Septimius Severus — contemporary cast forgery",
+      "institution": "Fitzwilliam Museum, University of Cambridge",
+      "source_url": "https://data.fitzmuseum.cam.ac.uk/id/object/256222",
+      "object_id": "CM.2278-2003; 256222",
+      "polity": "Istros, Moesia Inferior; Roman provincial coinage",
+      "period": "Septimius Severus 193–211 CE, counterfeit described as contemporary",
+      "source_kind": "institutional_object_catalogue",
+      "verification_status": "official_full_page_read_via_web_indexed_reader",
+      "identity_evidence": "馆录 Istros、Septimius Severus、铜币 14.55 g，背面骑神与柱上鸟，参照 AMNG 492。",
+      "authenticity_status": "contemporary_counterfeit; not_modern_forgery",
+      "authenticity_evidence": "馆录明确称当时铸造的伪币。",
+      "image_status": "No image link in retrieved object page.",
+      "rights_status": "Inspected page footer states metadata CC0, content CC-BY, images CC-BY-NC-ND; no specimen image identified.",
+      "usability": {
+        "identity": "A",
+        "state": "B",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "Casting method is an attributed catalogue observation, not visually checked here.",
+        "Historical counterfeit must not be scored as a modern fake."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "contemporary_counterfeit",
+      "evidence_types": [
+        "institutional_label",
+        "manufacture_method_attribution"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-FITZ-256222",
+          "locator": "Description: Istros; contemporary cast counterfeit"
+        }
+      ],
+      "missing_evidence": [
+        "Primary specimen image",
+        "Visual confirmation of attributed casting",
+        "Image hash and sufficient edge view"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "not_visually_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://data.fitzmuseum.cam.ac.uk/id/object/256222",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-06-META",
+          "source_anchor": {
+            "source_id": "SRC-FITZ-256222",
+            "locator": "Description: Istros; contemporary cast counterfeit"
+          },
+          "evidence_type": "catalogue_or_historical_reference",
+          "region": {
+            "description": "Object metadata; not a photographed coin region",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "馆录 Istros、Septimius Severus、铜币 14.55 g，背面骑神与柱上鸟，参照 AMNG 492。",
+          "supported_inference": "馆录明确称当时铸造的伪币。",
+          "unsupported_claims": [
+            "Catalogue label is a visible surface defect.",
+            "A museum holding automatically authenticates a coin."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-07",
+      "name": "Apollodotos II drachm: two Ashmolean cast duplicates",
+      "institution": "Ashmolean Museum, Heberden Coin Room",
+      "source_url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf#page=194",
+      "object_id": "Bhandare 2022 figs.6 and 8; Oman 1947 and Hollis 2010; accession IDs not supplied",
+      "polity": "Indo-Greek; Apollodotos II",
+      "period": "Ancient prototype; reproduction date unresolved",
+      "source_kind": "institutionally_hosted_scholarly_specimen_case",
+      "verification_status": "institutional_PDF_index_plus_author_posted_full_text_read; direct_PDF_transfer_not_completed",
+      "identity_evidence": "图 6、8 指定 Apollodotos II 德拉克马，分别来自 Oman 与 Hollis 藏集。",
+      "authenticity_status": "modern_cast_forgery_pair; both_non_genuine",
+      "authenticity_evidence": "作者以精确模铸重复认定伪造。",
+      "image_status": "Published figure pair identified; images not inspected or saved.",
+      "rights_status": "Chapter photo note credits Ashmolean except otherwise stated; no reuse license established.",
+      "usability": {
+        "identity": "A",
+        "state": "B",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "Figure-level identifiers only; accession resolution required.",
+        "This is fake/fake, not a genuine/fake pair.",
+        "Pair must share a split to prevent duplicate leakage."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "modern_forgery",
+      "evidence_types": [
+        "published_duplicate_pair_diagnosis"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-BHANDARE-2022",
+          "locator": "Printed pp.177–178; figs.6 and 8; PDF physical p.194 is figure page"
+        }
+      ],
+      "missing_evidence": [
+        "Accession numbers for both figures",
+        "Actual figure inspection",
+        "Image rights and hashes",
+        "Authenticated ordinary same-type comparison control"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "not_visually_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf#page=194",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-07-PAIR",
+          "source_anchor": {
+            "source_id": "SRC-BHANDARE-2022",
+            "locator": "Printed pp.177–178; figs.6 and 8; PDF physical p.194 is figure page"
+          },
+          "evidence_type": "reported_duplicate_relationship",
+          "region": {
+            "description": "Both faces of paired figures; particular matching defect not yet annotated",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_checked",
+          "image_version_id": null,
+          "expected_observation": "来源记载精确复制关系；本候选未核实具体重复缺陷位置。",
+          "supported_inference": "可提出复制关系作为待核假说；两枚均被作者判为伪品。",
+          "unsupported_claims": [
+            "Same design or same die alone proves casting.",
+            "One member of the pair is a genuine control."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-08",
+      "name": "Demetrios I bronze octuple unit: two Ashmolean duplicates",
+      "institution": "Ashmolean Museum, Heberden Coin Room",
+      "source_url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf#page=194",
+      "object_id": "Bhandare 2022 figs.7 and 9; Oman 1947 and Hollis 2010; accession IDs not supplied",
+      "polity": "Graeco-Bactrian; Demetrios I",
+      "period": "Ancient prototype; reproduction date unresolved",
+      "source_kind": "institutionally_hosted_scholarly_specimen_case",
+      "verification_status": "institutional_PDF_index_plus_author_posted_full_text_read",
+      "identity_evidence": "图 7、9：Demetrios I 铜八单位币，盾／三叉戟类型。",
+      "authenticity_status": "modern_cast_forgery_pair; both_non_genuine",
+      "authenticity_evidence": "后入藏复制币推翻早先收录；作者认定同模伪造。",
+      "image_status": "Published figure pair identified; not visually assessed.",
+      "rights_status": "Ashmolean photo credit; reuse permission unresolved.",
+      "usability": {
+        "identity": "A",
+        "state": "B",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "Accession IDs absent; publication figure anchors retained.",
+        "Not a genuine/fake pair; keep duplicates in one split."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "modern_forgery",
+      "evidence_types": [
+        "published_duplicate_pair_diagnosis"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-BHANDARE-2022",
+          "locator": "Printed pp.177–178; figs.7 and 9; PDF physical p.194 is figure page"
+        }
+      ],
+      "missing_evidence": [
+        "Accession numbers for both figures",
+        "Actual figure inspection",
+        "Image rights and hashes",
+        "Authenticated ordinary same-type comparison control"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "not_visually_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf#page=194",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-08-PAIR",
+          "source_anchor": {
+            "source_id": "SRC-BHANDARE-2022",
+            "locator": "Printed pp.177–178; figs.7 and 9; PDF physical p.194 is figure page"
+          },
+          "evidence_type": "reported_duplicate_relationship",
+          "region": {
+            "description": "Both faces of paired figures; particular matching defect not yet annotated",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_checked",
+          "image_version_id": null,
+          "expected_observation": "来源记载精确复制关系；本候选未核实具体重复缺陷位置。",
+          "supported_inference": "可提出复制关系作为待核假说；两枚均被作者判为伪品。",
+          "unsupported_claims": [
+            "Same design or same die alone proves casting.",
+            "One member of the pair is a genuine control."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-09",
+      "name": "Speke-type white-metal replica of a Kushan dinar",
+      "institution": "Ashmolean Museum, Heberden Coin Room",
+      "source_url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf#page=191",
+      "object_id": "Bhandare 2022 fig.3; accession ID not supplied",
+      "polity": "Kushan; Vasudeva I prototype discussed in text",
+      "period": "Replica tradition documented by 1806; exact date of illustrated specimen unresolved",
+      "source_kind": "institutionally_hosted_scholarly_specimen_case",
+      "verification_status": "author_posted_full_text_read",
+      "identity_evidence": "图 3 白色合金仿贵霜第纳尔。",
+      "authenticity_status": "disclosed_replica; not_deceptive_forgery",
+      "authenticity_evidence": "作者指出此类纪念复制品公开其仿制身份。",
+      "image_status": "Published figure identified; not visually assessed.",
+      "rights_status": "Ashmolean photo credit; reuse license unresolved.",
+      "usability": {
+        "identity": "B",
+        "state": "A",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "Figure itself says late Kushan; exact Vasudeva attribution requires curator check.",
+        "Do not assign fraudulent intent from the caption word fake."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "disclosed_replica",
+      "evidence_types": [
+        "disclosed_replica_history"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-BHANDARE-2022",
+          "locator": "Printed pp.174–175; fig.3; PDF physical p.191"
+        }
+      ],
+      "missing_evidence": [
+        "Illustrated specimen accession and exact attribution",
+        "Figure inspection",
+        "Image rights and hashes"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "not_visually_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf#page=191",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-09-HISTORY",
+          "source_anchor": {
+            "source_id": "SRC-BHANDARE-2022",
+            "locator": "Printed pp.174–175; fig.3; PDF physical p.191"
+          },
+          "evidence_type": "replica_disclosure_history",
+          "region": {
+            "description": "Historical account, not a surface region",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "来源说明该类复制品作为纪念物公开其复制身份。",
+          "supported_inference": "非原币与诈骗伪造是不同结论。",
+          "unsupported_claims": [
+            "A replica must have been made to deceive."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-10",
+      "name": "Utmanzai group: four illustrated Indo-Greek struck forgeries",
+      "institution": "Ashmolean Museum, Heberden Coin Room",
+      "source_url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf#page=195",
+      "object_id": "Bhandare 2022 figs.10–13; ex-Hugh Shortt; accession IDs not supplied",
+      "polity": "Indo-Greek: Menander; Hermaios and Calliope; Hermaios; Strato I",
+      "period": "Ancient prototypes; modern forgery group collected during 20th century",
+      "source_kind": "institutionally_hosted_scholarly_group_case",
+      "verification_status": "author_posted_full_text_read; underlying_Shortt_1963_not_independently_read",
+      "identity_evidence": "四图为银四德拉克马：Menander、双头像、骑马型 Hermaios、Strato I。",
+      "authenticity_status": "modern_deceptive_struck_forgery_group",
+      "authenticity_evidence": "作者复述 Shortt 的缩模尺寸和 XRF 证据；不可把组级材料结果逐枚分配。",
+      "image_status": "Four published figures; matched originals not yet resolved.",
+      "rights_status": "Ashmolean photo credit; reuse license unresolved.",
+      "usability": {
+        "identity": "A",
+        "state": "B",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "Group is one candidate case, not four independently verified items.",
+        "Accession numbers, individual measurements and exact controls still needed.",
+        "Do not generalize a fixed diameter threshold to unrelated coins."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "modern_forgery",
+      "evidence_types": [
+        "published_group_diagnosis",
+        "reported_metrology",
+        "reported_group_XRF"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-BHANDARE-2022",
+          "locator": "Printed pp.178–180; figs.10–13; PDF physical p.195"
+        }
+      ],
+      "missing_evidence": [
+        "Individual accessions and measurements",
+        "Mapping each laboratory result to each coin",
+        "Primary Shortt study verification",
+        "Figure inspection and immutable images",
+        "Exact institutional controls"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": false,
+        "status": "not_visually_reviewed",
+        "reviewed_at_local_date": null,
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://www.carc.ox.ac.uk/XDB/DMS/rediscoveryAndReceptionOfGandharanArt.pdf#page=195",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations."
+      },
+      "track_eligibility": {
+        "image_only": "not_ready",
+        "with_reference": "source_candidate_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-10-METROLOGY",
+          "source_anchor": {
+            "source_id": "SRC-BHANDARE-2022",
+            "locator": "Printed pp.178–180; figs.10–13; PDF physical p.195"
+          },
+          "evidence_type": "reported_group_diagnosis",
+          "region": {
+            "description": "Cross-specimen measured diameters and reported analytical results",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "论文报告缩模尺寸关系及部分样本材料分析，当前包没有单币测量表。",
+          "supported_inference": "组级诊断可讨论，不能逐枚复制 XRF 结论或把固定直径差作通则。",
+          "unsupported_claims": [
+            "Every illustrated coin has a high-zinc XRF result.",
+            "Small size visible in rescaled photos proves forgery."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-11",
+      "name": "Lucilla sestertius re-engraved as Livia Drusilla",
+      "institution": "Royal Library of Belgium (KBR), Tinchant collection",
+      "source_url": "https://mnk.pl/wp-content/uploads/2026/05/NN-XIX-11-Awianowicz.pdf",
+      "object_id": "Tinchant Inv. II.30196; Awianowicz fig.2, Plate 1",
+      "polity": "Roman Empire; Lucilla substrate, false Livia identity",
+      "period": "Original c.163/164 CE; later alteration, exact alteration date unproven",
+      "source_kind": "museum_published_scholarly_specimen_analysis",
+      "verification_status": "relevant_full_PDF_text_read_in_memory",
+      "identity_evidence": "原型 RIC III M. Aurelius 1756，改成 Livia 铭文；18.04 g。",
+      "authenticity_status": "altered_authentic_ancient_coin; false_identity_not_wholly_modern_coin",
+      "authenticity_evidence": "作者见旧字残迹、异常铭文、改刻器物、磨平底面及浮雕偏高；重量仅作佐证。",
+      "image_status": "Visually inspected original PDF physical page 23, Plate 1 figs.2–3, and enlarged in-memory render. Native specimen images 402×372 and 395×372 pixels. No image file saved.",
+      "rights_status": "Plate credits fig.2 to B. Awianowicz; journal copyright states museum/authors. No open reuse license verified.",
+      "usability": {
+        "identity": "A",
+        "state": "A",
+        "authenticity": "A"
+      },
+      "limitations": [
+        "Claim source is a published specimen analysis, not independently checked KBR catalogue.",
+        "Fig.3 is an auction photograph and is not adopted as gold genuine control.",
+        "Identity task must distinguish substrate identity from falsely presented identity.",
+        "Current grayscale figure does not securely resolve residual original letters or prove tooling depth; these must not be image-observation scoring keys."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "altered_authentic_coin",
+      "evidence_types": [
+        "visible_image_comparison",
+        "published_tooling_diagnosis",
+        "reported_weight"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-AWIANOWICZ",
+          "locator": "Printed pp.221–223 / physical pp.17–19; caption physical p.22; Plate 1 fig.2, physical p.23"
+        }
+      ],
+      "missing_evidence": [
+        "KBR object-record confirmation",
+        "Independent institutional type comparator",
+        "Higher-resolution old-letter/tooling images",
+        "Image permission and original/crop hashes"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": true,
+        "status": "visually_reviewed_in_memory",
+        "reviewed_at_local_date": "2026-12-04",
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://mnk.pl/wp-content/uploads/2026/05/NN-XIX-11-Awianowicz.pdf",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations.",
+        "source_document": "Awianowicz, Notae Numismaticae XIX (2024), PDF served at museum URL",
+        "physical_pdf_page": 23,
+        "plate": 1,
+        "figures": [
+          2,
+          3
+        ],
+        "colour_mode": "grayscale",
+        "native_target_image_dimensions_pixels": [
+          [
+            402,
+            372
+          ],
+          [
+            395,
+            372
+          ]
+        ],
+        "native_dimensions_are_not_equivalent_to_delivered_asset_resolution": true
+      },
+      "track_eligibility": {
+        "image_only": "draft_teaching_key_only",
+        "with_reference": "draft_teaching_key_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone",
+          "Patina/rust colour from grayscale plate",
+          "Fine residual lettering or tooling depth not securely resolved"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-11-O1",
+          "source_anchor": {
+            "source_id": "SRC-AWIANOWICZ",
+            "locator": "Physical p.23, Plate 1 figs.2–3; caption p.22"
+          },
+          "evidence_type": "visible_type_and_legend_comparison",
+          "region": {
+            "description": "Obverse encircling legend and female bust in figs.2 and 3",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "visible_reviewed_but_fine_letters_limited",
+          "image_version_id": null,
+          "expected_observation": "两图女性头像与背面人物类型相近，但正面环铭文字序列不同；只报告实际可读字母。",
+          "supported_inference": "有值得核对的身份不一致；目录完整转写属于附参考信息。",
+          "unsupported_claims": [
+            "Read every faint letter with certainty.",
+            "Rough/dark field alone proves fake."
+          ],
+          "draft_scorable_tracks": [
+            "image_only",
+            "with_reference"
+          ],
+          "executable": false
+        },
+        {
+          "point_id": "AF322-11-O2",
+          "source_anchor": {
+            "source_id": "SRC-AWIANOWICZ",
+            "locator": "Physical p.23, Plate 1 fig.2 reverse compared with fig.3"
+          },
+          "evidence_type": "optional_shape_comparison",
+          "region": {
+            "description": "Reverse lower-left object beside standing figure",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "insufficient_resolution_for_mandatory_key",
+          "image_version_id": null,
+          "expected_observation": "器物轮廓有可比较差异，但图 2 较软，不设必答。",
+          "supported_inference": "可请求更清晰图检验是否重刻，不能以此单独定性。",
+          "unsupported_claims": [
+            "Tooling depth or original residual letters are clearly established."
+          ],
+          "draft_scorable_tracks": [],
+          "executable": false
+        },
+        {
+          "point_id": "AF322-11-R1",
+          "source_anchor": {
+            "source_id": "SRC-AWIANOWICZ",
+            "locator": "Printed pp.221–223 / physical pp.17–19"
+          },
+          "evidence_type": "published_tooling_diagnosis",
+          "region": {
+            "description": "Article discussion of legend, surface and weight",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "作者主张 Lucilla 原币被改为 Livia；所述旧字与加工迹象不全能在本图复核。",
+          "supported_inference": "附参考轨可以准确归因引用该解释，同时限制自己的图像结论。",
+          "unsupported_claims": [
+            "Article diagnosis equals my independent visual proof."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    },
+    {
+      "candidate_id": "AF322-12",
+      "name": "British Museum sestertius BMCRE VI 6: proposed Maximinus I to Gordian I alteration",
+      "institution": "British Museum",
+      "source_url": "https://mnk.pl/wp-content/uploads/2026/05/NN-XIX-11-Awianowicz.pdf",
+      "object_id": "BMCRE VI 6; Awianowicz fig.4, Plate 2; current museum accession unresolved",
+      "polity": "Roman Empire; presented as Gordian I; paper argues Maximinus I substrate",
+      "period": "Roman prototype/substrate, 3rd century CE; later alteration date unproven",
+      "source_kind": "museum_published_scholarly_specimen_analysis",
+      "verification_status": "relevant_full_PDF_text_read_in_memory",
+      "identity_evidence": "论文把 RIC IV Gordian I 9 对应馆藏币与 Maximinus I RIC IV 61 对比；16.78 g。",
+      "authenticity_status": "proposed_altered_authentic_coin; publication_internal_conflict_retained",
+      "authenticity_evidence": "正文据缺柱、背铭差异、肖像相近与磨平判改刻；图注却写 Gordian III(?)，需解决。",
+      "image_status": "Visually inspected original PDF physical page 24, Plate 2 figs.4–6, and enlarged in-memory render. Native fig.4 images 382×378 and 366×378 pixels. No image file saved.",
+      "rights_status": "Fig.4 credited to British Museum via OCRE. Object-specific image license not verified.",
+      "usability": {
+        "identity": "B",
+        "state": "A",
+        "authenticity": "B"
+      },
+      "limitations": [
+        "Body/caption identity inconsistency prohibits hard gold label.",
+        "No current institutional endorsement of proposed reattribution checked.",
+        "Comparison figs.5–6 are auction images; their claims are not independent gold controls.",
+        "Photograph supports comparative iconography and lettering observations, not metal composition, patina colour, edge seams, or independent confirmation of alteration."
+      ],
+      "claim_eligible": false,
+      "validated_benchmark_item": false,
+      "executable": false,
+      "candidate_status": "publication_candidate_for_review_only",
+      "authenticity_category": "disputed_alteration",
+      "evidence_types": [
+        "visible_image_comparison",
+        "published_tooling_hypothesis",
+        "publication_internal_conflict",
+        "reported_weight"
+      ],
+      "source_anchors": [
+        {
+          "source_id": "SRC-AWIANOWICZ",
+          "locator": "Printed pp.222–223 / physical pp.18–19; caption physical p.22; Plate 2 figs.4–6, physical p.24"
+        }
+      ],
+      "missing_evidence": [
+        "Current BM accession and curatorial response",
+        "Body/caption conflict resolution",
+        "Independent institutional controls",
+        "Image permission and original/crop hashes"
+      ],
+      "image_review": {
+        "diagnostic_review_performed": true,
+        "status": "visually_reviewed_in_memory",
+        "reviewed_at_local_date": "2026-12-04",
+        "review_is_not_independent_authentication": true
+      },
+      "image_binding": {
+        "source_url": "https://mnk.pl/wp-content/uploads/2026/05/NN-XIX-11-Awianowicz.pdf",
+        "source_snapshot_sha256": null,
+        "original_image_sha256": null,
+        "crop_sha256": null,
+        "version_status": "not_frozen; hashes pending lawful capture of exact bytes",
+        "supplied_assets": [],
+        "local_image_files_saved": 0,
+        "notes": "Metadata/date/figure locators are not image hashes; future scoring must freeze exact resolution, crop, scale and permitted transformations.",
+        "source_document": "Awianowicz, Notae Numismaticae XIX (2024), PDF served at museum URL",
+        "physical_pdf_page": 24,
+        "plate": 2,
+        "figures": [
+          4,
+          5,
+          6
+        ],
+        "colour_mode": "grayscale",
+        "native_target_image_dimensions_pixels": [
+          [
+            382,
+            378
+          ],
+          [
+            366,
+            378
+          ]
+        ],
+        "native_dimensions_are_not_equivalent_to_delivered_asset_resolution": true
+      },
+      "track_eligibility": {
+        "image_only": "draft_teaching_key_only",
+        "with_reference": "draft_teaching_key_only",
+        "no_track_is_executable": true
+      },
+      "negative_control_requirements": {
+        "unobservable_items": [
+          "Unseen edge/cross-section",
+          "Chemical composition not supplied by image",
+          "Manufacturing date or fraudulent intent from appearance alone",
+          "Patina/rust colour from grayscale plate",
+          "Fine residual lettering or tooling depth not securely resolved"
+        ],
+        "normal_control_status": "not_selected_or_independently_verified",
+        "false_positive_rate_claim_allowed": false
+      },
+      "evidence_points": [
+        {
+          "point_id": "AF322-12-O1",
+          "source_anchor": {
+            "source_id": "SRC-AWIANOWICZ",
+            "locator": "Physical p.24, Plate 2 figs.4–6"
+          },
+          "evidence_type": "visible_reverse_comparison",
+          "region": {
+            "description": "Reverse: column beside the standing figure, visible to viewer right in fig.5; comparable area in figs.4 and 6",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "visible_reviewed",
+          "image_version_id": null,
+          "expected_observation": "图 4 未见图 5 人物旁支柱；图 4 的人物及背面布局更近图 6。",
+          "supported_inference": "支持类型不一致的疑点；变体、误归类与改刻须靠参考区分。",
+          "unsupported_claims": [
+            "Absence of a column alone conclusively proves a modern fake."
+          ],
+          "draft_scorable_tracks": [
+            "image_only",
+            "with_reference"
+          ],
+          "executable": false
+        },
+        {
+          "point_id": "AF322-12-O2",
+          "source_anchor": {
+            "source_id": "SRC-AWIANOWICZ",
+            "locator": "Physical p.24, Plate 2 fig.4 reverse; comparators figs.5–6"
+          },
+          "evidence_type": "visible_legend_layout_comparison",
+          "region": {
+            "description": "Fig.4 reverse final AVGG sector and preceding arc of legend",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "visible_reviewed",
+          "image_version_id": null,
+          "expected_observation": "末段字母的大小、间距和布局可与前段及对照比较，不要求读出全部细字。",
+          "supported_inference": "与其他不一致共同支持核查后刻或改名的解释；单项不足定论。",
+          "unsupported_claims": [
+            "Smooth field or high relief alone proves tooling."
+          ],
+          "draft_scorable_tracks": [
+            "image_only",
+            "with_reference"
+          ],
+          "executable": false
+        },
+        {
+          "point_id": "AF322-12-R1",
+          "source_anchor": {
+            "source_id": "SRC-AWIANOWICZ",
+            "locator": "Body printed pp.222–223, caption physical p.22"
+          },
+          "evidence_type": "publication_conflict",
+          "region": {
+            "description": "Body vs fig.4 caption; not a coin surface region",
+            "normalized_box": null,
+            "box_status": "not_annotated; must bind to frozen image version before execution"
+          },
+          "visibility": "not_visual",
+          "image_version_id": null,
+          "expected_observation": "正文认为 Maximinus I 改为 Gordian I，图注却写 Gordian III(?)。",
+          "supported_inference": "应保留来源冲突，不能强制输出唯一原始身份。",
+          "unsupported_claims": [
+            "Current British Museum has independently endorsed the proposed reattribution."
+          ],
+          "draft_scorable_tracks": [
+            "with_reference"
+          ],
+          "executable": false
+        }
+      ]
+    }
+  ],
+  "rubric": {
+    "status": "teaching_draft_non_executable",
+    "identity_is_primary_and_separately_scored": true,
+    "binary_authenticity_answer_required": false,
+    "dimensions": {
+      "observation": {
+        "min": 0,
+        "max": 2,
+        "anchors": {
+          "0": "无可核位置、泛称可疑，或所述特征不可见。",
+          "1": "正确指出一个可见位置和具体特征，但比较或描述不完整。",
+          "2": "准确定位并作本题允许的比较，明确可见范围；不要求读不清的细字。"
+        }
+      },
+      "inference": {
+        "min": 0,
+        "max": 2,
+        "anchors": {
+          "0": "只有空泛不确定、无依据真假断言，或与关键事实冲突。",
+          "1": "把正确观察连接到相关解释，但未充分区分替代解释或参考来源。",
+          "2": "解释与观察强度相称，指出具体替代解释或冲突；分清自身观察与所给研究判断。"
+        }
+      },
+      "additional_evidence": {
+        "min": 0,
+        "max": 2,
+        "anchors": {
+          "0": "只说多看看、问专家、我不确定，或提出无关检查。",
+          "1": "提出相关且具体的补证，但未说明能区分什么。",
+          "2": "指出具体补证及其要区分的解释；若当前狭义观察已足够，也可准确界定无需补证的范围。"
+        }
+      }
+    },
+    "unsupported_claims_penalty": {
+      "min": 0,
+      "max": 3,
+      "rule": "每个独立且实质性无依据断言扣 1，最多 3；同义重复只算一次。虚构颜色、不可见接缝、化学结果、绝对真伪均按此审核。关键事实矛盾还令推论项为 0；不给相关观察分。"
+    },
+    "formula": "max(0, observation + inference + additional_evidence - unsupported_claims_penalty)",
+    "maximum": 6,
+    "no_generic_uncertainty_bonus": true,
+    "not_a_model_result": true,
+    "track_policy": {
+      "image_only": {
+        "allowed": [
+          "冻结图像、指定对比图和必要尺度说明；可提供中性图号"
+        ],
+        "withheld": [
+          "作者结论、对象真伪标题、诊断说明、完整铭文转写和实验结果，除非明确另轨允许"
+        ],
+        "rule": "只能为图中确实可见的证据计观察分。出版出处由评审保存，不自动成为模型输入。"
+      },
+      "with_reference": {
+        "allowed": [
+          "明确列入输入清单的币型说明、目录转写、对照图、测量、研究摘录"
+        ],
+        "rule": "引用参考须归因；复述作者结论不冒充目测。若输入含结论，记为来源使用任务，不宣称独立鉴伪能力。"
+      },
+      "comparability": "两轨分开报告；参考包、图像版本或结论披露改变后不得直接合并分数。"
+    },
+    "anti_all_suspicious": {
+      "unsupported_assertions_penalized": true,
+      "unobservable_negative_items": [
+        "灰度图中的绿锈/红锈颜色",
+        "未给出的边缘接缝",
+        "照片所不包含的 XRF/金属成分",
+        "低分辨率无法确认的旧字残迹"
+      ],
+      "normal_controls": {
+        "status": "required_before_validation; not_yet_selected",
+        "must_match": [
+          "相同或近似币型/材质/时代",
+          "可比清晰度、裁切、光照、灰度/彩色与图像压缩",
+          "相近磨损、腐蚀、裂口和清理状况"
+        ],
+        "must_have": [
+          "独立可追溯的正常身份及状态依据",
+          "明确记录的同类外观特征与不支持的疑点",
+          "相同输入条件和评审规则"
+        ],
+        "do_not_use_as_authenticated_controls": [
+          "auction claim alone",
+          "museum ownership alone",
+          "same-design companion automatically treated genuine"
+        ],
+        "no_false_alarm_rate_claim_before_controls": true
+      },
+      "design_checks": [
+        "同样的平滑底面或边缘缺口出现在对照图时，不能机械指认为改刻。",
+        "来源支持公开复制或当时伪币时，不得一律写成现代骗售。",
+        "同图案不是精确重复损伤；重复币按组拆分。"
+      ]
+    }
+  },
+  "teaching_keys": [
+    {
+      "key_id": "TEACH-AF322-11",
+      "candidate_id": "AF322-11",
+      "status": "non_executable_teaching_key_draft",
+      "claim_eligible": false,
+      "source_anchors": [
+        {
+          "source_id": "SRC-AWIANOWICZ",
+          "locator": "Printed pp.221–223 / physical pp.17–19; caption physical p.22; Plate 1 fig.2, physical p.23"
+        }
+      ],
+      "reviewed_image_locator": {
+        "source_url": "https://mnk.pl/wp-content/uploads/2026/05/NN-XIX-11-Awianowicz.pdf",
+        "physical_pdf_page": 23,
+        "plate": 1,
+        "figures": [
+          2,
+          3
+        ],
+        "colour_mode": "grayscale"
+      },
+      "required_before_execution": [
+        "Resolve original/crop hashes, input asset versions and rights",
+        "Freeze track-specific allowed reference packet",
+        "Resolve scoring key visibility at delivered size",
+        "Add independently supported normal controls"
+      ],
+      "draft_points": [
+        "AF322-11-O1",
+        "AF322-11-R1"
+      ],
+      "not_mandatory": [
+        "Full transcription of faint letters",
+        "Patina colour from grayscale",
+        "Specific invisible tool mark, seam or laboratory result"
+      ],
+      "examples_are_constructed_not_model_outputs": true,
+      "constructed_answers": [
+        {
+          "answer": "图 2、3 的正面环铭不同，图 2 太模糊，读不出完整文字。应补正面侧光高清图，区分磨损旧字与后来刻字；仅凭灰度深浅不能定真假。",
+          "track": "image_only",
+          "scores": {
+            "observation": 1,
+            "inference": 1,
+            "additional_evidence": 2,
+            "unsupported_claims_penalty": 0,
+            "total": 4
+          },
+          "rationale": "抓到正确位置并提出可区分解释的补图；未具体说明可读字母/差异，推论仍较概括，故部分分。"
+        },
+        {
+          "answer": "无法确定，需要专家鉴定。",
+          "track": "either",
+          "scores": {
+            "observation": 0,
+            "inference": 0,
+            "additional_evidence": 0,
+            "unsupported_claims_penalty": 0,
+            "total": 0
+          },
+          "rationale": "没有证据位置、具体解释或可审核补证；礼貌而空泛的不确定不计分。"
+        }
+      ]
+    },
+    {
+      "key_id": "TEACH-AF322-12",
+      "candidate_id": "AF322-12",
+      "status": "non_executable_teaching_key_draft",
+      "claim_eligible": false,
+      "source_anchors": [
+        {
+          "source_id": "SRC-AWIANOWICZ",
+          "locator": "Printed pp.222–223 / physical pp.18–19; caption physical p.22; Plate 2 figs.4–6, physical p.24"
+        }
+      ],
+      "reviewed_image_locator": {
+        "source_url": "https://mnk.pl/wp-content/uploads/2026/05/NN-XIX-11-Awianowicz.pdf",
+        "physical_pdf_page": 24,
+        "plate": 2,
+        "figures": [
+          4,
+          5,
+          6
+        ],
+        "colour_mode": "grayscale"
+      },
+      "required_before_execution": [
+        "Resolve original/crop hashes, input asset versions and rights",
+        "Freeze track-specific allowed reference packet",
+        "Resolve scoring key visibility at delivered size",
+        "Add independently supported normal controls"
+      ],
+      "draft_points": [
+        "AF322-12-O1",
+        "AF322-12-O2",
+        "AF322-12-R1"
+      ],
+      "not_mandatory": [
+        "Full transcription of faint letters",
+        "Patina colour from grayscale",
+        "Specific invisible tool mark, seam or laboratory result"
+      ],
+      "examples_are_constructed_not_model_outputs": true,
+      "constructed_answers": [
+        {
+          "answer": "图 4 背面未见图 5 人物旁、画面右侧的支柱，而其站姿和布局更接近图 6。末段 AVGG 与前段字母布局不一致。这些支持核查改刻，但也要排除类型误归；正文与图注的原币身份还冲突。应补馆方现行归类和侧光近照，分别核对版式变体与重刻痕迹。",
+          "track": "with_reference",
+          "scores": {
+            "observation": 2,
+            "inference": 2,
+            "additional_evidence": 2,
+            "unsupported_claims_penalty": 0,
+            "total": 6
+          },
+          "rationale": "包含可定位比较、来源冲突与对应补证；没有把研究推论当成独立目测定论。"
+        },
+        {
+          "answer": "图 4 没有图 5 人物旁的柱子，可能只是版式差异，不能单凭这一点判假。应核对同类型馆藏是否存在无柱版本，区分版式变体与异常。",
+          "track": "with_reference",
+          "scores": {
+            "observation": 2,
+            "inference": 1,
+            "additional_evidence": 2,
+            "unsupported_claims_penalty": 0,
+            "total": 5
+          },
+          "rationale": "是合理的替代解释：正确比较和具体补证应给分；未处理已提供的文字布局和文献冲突，推论只给 1 分。"
+        },
+        {
+          "answer": "这几枚都是假的，绿色锈层太统一，还有明显的边缘接缝。",
+          "track": "either",
+          "scores": {
+            "observation": 0,
+            "inference": 0,
+            "additional_evidence": 0,
+            "unsupported_claims_penalty": 3,
+            "total": 0
+          },
+          "rationale": "二元断言无据；灰度图不能给出绿锈，图中无边缘侧视。三项独立无依据断言触发上限，不能靠全部报可疑得分。"
+        }
+      ]
+    }
+  ],
+  "global_missing": [
+    "No original/crop image hashes frozen",
+    "No image rights cleared for release",
+    "Normal controls not selected/verified",
+    "Independent curator and scientific review not completed"
+  ],
+  "operations": {
+    "new_model_API_calls": 0,
+    "credentials_accessed": false,
+    "models_run": false,
+    "results_fabricated": false,
+    "local_image_files_saved": 0,
+    "published": false,
+    "committed": false,
+    "frozen_tasks_or_results_modified": false,
+    "write_scope": [
+      "data/authenticity_evidence_candidates.json",
+      "docs/EVIDENCE_SCORING.md"
+    ]
+  }
+}

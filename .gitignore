@@ -20,3 +20,9 @@ paper/*.out
 paper/*.toc
 paper/*.fls
 paper/*.fdb_latexmk
+# Runtime files for the published proxy implementation
+experiments/**/proxy-token
+experiments/**/*.sqlite3*
+experiments/**/tmp*/
+experiments/**/jobs/
+experiments/**/client/

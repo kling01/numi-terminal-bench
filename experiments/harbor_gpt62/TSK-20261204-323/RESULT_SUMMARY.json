@@ -1,0 +1,81 @@
+{
+  "checked_date": "2026-12-04",
+  "arm": "native_harbor_codex",
+  "task_id": "TSK-20261204-323",
+  "claim_eligible": false,
+  "protocol_version_at_freeze": "0.2",
+  "current_alias_revision_changes_this_task": false,
+  "provider": "sidereus_user_authorized",
+  "model_requested": "gpt-6.2-sol",
+  "model_returned_per_request": [
+    "gpt-6.2-sol",
+    "gpt-6.2-sol",
+    "gpt-6.2-sol"
+  ],
+  "harbor_version": "0.27.0",
+  "client_version": "0.162.0",
+  "task": "coin-id-001",
+  "status": "budget_limited_integration_failure",
+  "valid_submission": false,
+  "submitted_answer": null,
+  "native_reward": 0.0,
+  "reward_reason": "missing answer.json; command execution failure preceded budget stop",
+  "exception_type": "NonZeroAgentExitCodeError",
+  "agent_text_observation": "Agent stated 大元通宝 after view_image; not a submitted answer and not substituted for one.",
+  "expected_type": "大历元宝",
+  "image_inspection_observed": true,
+  "trace_image_files": [
+    {
+      "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735",
+      "bytes": 103557,
+      "dimensions": [
+        800,
+        1858
+      ],
+      "format": "JPEG"
+    }
+  ],
+  "tool_sequence": [
+    "view_image",
+    "exec_command",
+    "exec_command"
+  ],
+  "shell_failure": "apply_patch: command not found",
+  "forwarded_requests": 3,
+  "prevented_dispatches": 1,
+  "input_tokens": 41211,
+  "cached_input_tokens": 6144,
+  "output_tokens": 334,
+  "reported_total_tokens": 41545,
+  "unknown_usage_attempts": 0,
+  "received_token_stop_threshold": 30000,
+  "token_limit_kind": "Stop subsequent calls after received total meets threshold; completing request may cross it. Not an absolute token or currency cap.",
+  "request_limits": {
+    "per_trial": 4,
+    "total": 8,
+    "upstream_retries": 0
+  },
+  "cost": {
+    "provider_billed_amount": null,
+    "provider_billed_currency": null,
+    "harbor_estimate_usd": 0.0740884,
+    "estimate_is_provider_invoice": false
+  },
+  "second_predeclared_trial": {
+    "task": "coin-id-003",
+    "status": "not_dispatched_budget_threshold_reached",
+    "inference_calls": 0
+  },
+  "zero_call_setup_failure_preserved": true,
+  "setup_repair": "Same pinned official client package mounted read-only after automatic dependencies exceeded setup timeout; registry integrity and in-container version verified.",
+  "client_model_metadata_warning": true,
+  "fallback_model_used": false,
+  "source_lookup_observed": false,
+  "closed_book_enforced": false,
+  "authenticity_evaluated": false,
+  "result_sha256": "76f794912004a98c93714e6b0d6fe346965b54a606705b5865f161eb130e073b",
+  "verifier_details_sha256": "43573402205c8a8e2bffd41bf29a08ce317517f0b76376296ba4d515696f1596",
+  "trace_sha256s": [
+    "a9cafec628583e2206a333b6eb46e2f9bcfcf7826ca546cab262947d9f8fee95"
+  ]
+}

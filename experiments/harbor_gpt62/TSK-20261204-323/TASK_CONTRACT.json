@@ -1,0 +1,81 @@
+{
+  "agent": "codex",
+  "agent_timeout_seconds": 180,
+  "agent_version": "0.162.0",
+  "ai_use_id": "AIU-20261204-323",
+  "changed_components": [
+    "Identity-only successor task specs",
+    "Native Codex adapter config",
+    "Bounded streaming API proxy"
+  ],
+  "claim_eligible": false,
+  "control_variable_experiment": false,
+  "cost_cap_amount": null,
+  "cost_currency": null,
+  "cost_status": "unknown_provider_prices; request-count cap is not a guaranteed currency cap",
+  "decision_id": "DEC-20261204-323",
+  "docker_engine_id": "0231771e-2d7e-4f29-82d4-ef0d6b11e0d6",
+  "endpoint": "https://codex.sidereus-ai.com/v1/responses",
+  "evaluation_sealed": false,
+  "evidence_id": "EVD-20261204-323",
+  "fallback": false,
+  "harbor_version": "0.27.0",
+  "id_reservation_id": "RSV-20261204-a3a263bcd4bd",
+  "known_limits": [
+    "Public network in agent container; task forbids web lookup but not firewall enforced",
+    "No expert numismatic adjudication",
+    "Source imagery private, third-party reuse rights pending",
+    "Provider previously exceeded requested output token limit"
+  ],
+  "launch_target_concurrency": 1,
+  "max_output_tokens_per_request": 2048,
+  "max_requests_per_trial": 4,
+  "max_requests_total": 8,
+  "max_trials": 2,
+  "model": "gpt-6.2-sol",
+  "model_download": false,
+  "parallel_plan": [
+    {
+      "lane_id": "oracle-23",
+      "model_calls": 0,
+      "scope": "Native offline reference execution for23tasks"
+    },
+    {
+      "depends_on": "Selected task oracle and proxy offline tests passed; second model trial waits for first compatibility receipt",
+      "lane_id": "codex-pilot",
+      "max_trials": 2,
+      "output_root": "reports/harbor_gpt62/TSK-20261204-323/jobs"
+    }
+  ],
+  "pilot_tasks": [
+    "coin-id-001",
+    "coin-id-003"
+  ],
+  "primary_metric": "coin_type exact-alias correctness",
+  "primary_mode": "Execute",
+  "protocol_version": "0.2",
+  "provider": "sidereus_user_authorized",
+  "proxy_deadline_seconds": 90,
+  "reasoning_effort": "low",
+  "received_total_token_stop_threshold": 30000,
+  "reuse_source_paths": [
+    "tools/build_tasks.py",
+    "tools/verifier.py",
+    "tools/api_smoke.py",
+    "/Users/likai/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/codex.py"
+  ],
+  "reuse_source_task_id": "TSK-20261204-320",
+  "reuse_strategy": "thin_successor_adapter",
+  "rewrite_justification": null,
+  "run_class": "FAST_SMOKE",
+  "secondary_metric": "none; authenticity evidence-point schema under development",
+  "selection_reason": "Predeclared development diagnostic: Dali long-tail specimen and Kaiyuan common-type control; not representative sampling",
+  "semantic_delta": "Native terminal agent with image inspection and file output; one-point coin-type identity. Previous direct vision pilot remains separate.",
+  "storage_root": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323",
+  "successor_to": "TSK-20261204-321",
+  "task_id": "TSK-20261204-323",
+  "trial_retries": 0,
+  "upstream_retries": 0,
+  "user_authorization": "Conversation: GPT6.2 authoritative Harbor scores, small budget, Mini optional, overnight completion.",
+  "work_priority_mode": "FOREGROUND_EXPERIMENT_CRITICAL_PATH"
+}

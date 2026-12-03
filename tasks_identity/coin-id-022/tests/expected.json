@@ -1,0 +1,17 @@
+{
+  "coin_type": {
+    "accepted": [
+      "喀喇汗王朝迪拉姆",
+      "喀喇汗迪拉姆",
+      "Qarakhanid dirham",
+      "Qarākhānid dirham",
+      "Yūsuf Qadir Khān dirham",
+      "Yusuf Qadir Khan dirham",
+      "Yūsuf Qadir Khān dirham of Kāshghar"
+    ],
+    "allowed_types": [
+      "string"
+    ],
+    "weight": 1.0
+  }
+}

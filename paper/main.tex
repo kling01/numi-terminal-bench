@@ -1,121 +1,169 @@
 \documentclass[11pt]{article}
 \usepackage[margin=1in]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\usepackage{fontspec}
+\setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
+\IfFontExistsTF{Noto Serif CJK SC}{\newfontfamily\cjkfont{Noto Serif CJK SC}}{%
+  \IfFontExistsTF{Songti SC}{\newfontfamily\cjkfont{Songti SC}}{%
+    \newfontfamily\cjkfont{FandolSong-Regular}}}
+\newcommand{\han}[1]{{\cjkfont #1}}
 \usepackage{microtype}
 \usepackage{booktabs,tabularx,array}
 \usepackage{xcolor}
 \usepackage{hyperref}
-\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black,citecolor=blue!45!black,pdftitle={Numi Terminal Bench: Evaluating Coin Identification and Evidence-Grounded Authenticity Assessment}}
+\hypersetup{colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black,citecolor=blue!45!black,pdftitle={Numi Terminal Bench: A Development Protocol for Ancient-Coin Identification and Diagnostic Evidence}}
 \setlength{\parskip}{0.35em}
-\newcommand{\status}{\textbf{Protocol and development prototype; not a completed benchmark evaluation.}}
-\title{Numi Terminal Bench: Evaluating Coin Identification and Evidence-Grounded Authenticity Assessment}
+\setlength{\emergencystretch}{1em}
+\newcommand{\repodoc}[2]{\href{https://github.com/kling01/numi-terminal-bench/blob/main/#1}{#2}}
+\title{Numi Terminal Bench: A Development Protocol for Ancient-Coin Identification and Diagnostic Evidence}
 \author{Authors and affiliations pending\\\small Internal manuscript draft}
-\date{December 4, 2026}
+\date{Protocol v0.2.1 --- December 4, 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-Artifact recognition and authentication require different evidence. A model may read a coin inscription correctly while making an unsupported claim that the object is genuine. We describe a protocol for evaluating identification, reference use, source reconciliation, and authenticity assessment, beginning with Chinese coins and a source study of museum-labeled forgeries. The development implementation contains eight Harbor-compatible tasks with structured submissions and a separate verifier. Seven locally inspected image files support a subset of the tasks; the only visual authenticity control is one modern genuine/counterfeit coin pair. A source registry records attribution, evidential limits, and media rights separately. This manuscript presents the task design, implementation boundaries, and prospective validation plan. It reports no model ranking, no estimate of ancient-object authentication accuracy, and no commercial reliability claim.
+Recognizing a coin type and evaluating an object are different tasks. A model may identify an inscription while inventing a seam or treating catalog attribution as proof of authenticity. We describe an identification-first protocol and a proposed diagnostic-evidence extension. The active development pack contains 23 source-linked ancient-coin specimens and 25 image files: 20 specimens from the National Museum of China and three Central Asian specimens from other sources. Each executable task awards one point for a coin-type name under a frozen alias policy. A separate, non-executable rubric credits localized observations, proportionate inferences, and useful follow-up evidence without requiring a binary genuine/forged verdict. We document source concentration, image rights, naming errors found in audit, and two earlier direct-image diagnostics. The work remains protocol development: labels await independent numismatic review, the examples are not a sealed test set, and no model ranking, ancient-authentication accuracy, or commercial reliability claim is supported.
 \end{abstract}
 
-\section{Motivation and research question}
-\status
+\section{Research target and scope}
+\textbf{Protocol development; not an expert-validated benchmark evaluation.}
 
-Chinese coins offer visually similar types, worn inscriptions, unfamiliar scripts, and regional issues. Xinjiang-related examples are a useful starting point, but neither rarity nor regional origin establishes a new machine-learning capability. An evaluation that simply adds obscure coin names can measure coverage without explaining the failure. We instead ask whether an agent can identify an object and calibrate its conclusions to the supplied evidence.
+The primary question is: what coin type is shown? The proposed secondary question is: which observable details support a concern or an alternative attribution, and what evidence would distinguish the alternatives? A correct name does not establish a genuine object. A useful diagnostic observation does not require a final authenticity verdict.
 
-These are separable decisions. A coin can imitate an ancient type yet be a modern manufacture; a historical circulating counterfeit can itself be a genuine historical object. A museum can collect a forgery. A certificate number in an auction description does not prove a match to the photographed specimen, and an inaccessible certificate page does not prove a forgery. The protocol makes these distinctions explicit.
+Eligible targets are premodern types across regions, with Chinese issues before Qing. Qing, Republican, and modern collectible types are excluded from the active set. Recent imitations of eligible ancient types remain relevant to future diagnostic cases; this does not bring modern collectible coin types back into scope. Regional and short-lived issues, unfamiliar scripts, and ordinary controls can broaden coverage. A local mint is not necessarily an independent polity, and survival rarity does not measure historical mintage.
 
-The prospective practical use is cataloging and authentication triage: finding relevant comparisons, preserving conflicting evidence, and deciding what further inspection is needed. It does not replace physical examination or laboratory analysis.
+Identity, manufacture period, and alteration must be recorded separately. A historical circulating counterfeit can itself be an ancient object. A disclosed replica differs from a deceptive forgery, and an ancient base coin may bear later recut letters. Museum holdings can include forgeries. A catalog entry, auction description, or certificate number alone cannot establish the authenticity of the pictured specimen.
 
 \section{Relation to existing work}
-MCS-Bench evaluates Chinese classical studies across seven domains and 45 tasks and appeared at ACL 2025~\cite{mcs}. CArtBench, in Findings of EMNLP 2026, includes museum-grounded Chinese art tasks and original-copy discrimination~\cite{cart}. These precedents mean that Chinese cultural content and visual authenticity are already studied. Numi Terminal Bench must establish a more specific contribution through evidence conditions and failure analysis rather than topic alone.
+MCS-Bench covers Chinese classical studies across seven domains and 45 tasks and appeared at ACL 2025~\cite{mcs}. CArtBench, in Findings of EMNLP 2026, includes museum-grounded Chinese art understanding and original-copy discrimination~\cite{cart}. Cultural subject matter and visual authenticity are therefore not new evaluation topics.
 
-CiQi-Agent combines visual tools and retrieval for Chinese porcelain attribute reasoning~\cite{ciqi}. Lourenco and Arandjelovi\'c adapt a vision-language model to Roman coin legends and imagery using approximately 30,000 auction records~\cite{roman}. The latter's checked arXiv record is dated November 10, 2026; we have not verified conference or journal acceptance. Such work supports domain adaptation as a meaningful target, without implying improved general reasoning. Harbor provides the execution infrastructure~\cite{harbor}; adopting its task format is an engineering choice rather than a novelty claim.
+CiQi-Agent uses visual tools, retrieval, and adaptation for Chinese porcelain attribute reasoning~\cite{ciqi}. Work on Roman imperial coin description uses approximately 30,000 auction records to adapt a vision-language model for legends and descriptions~\cite{roman}. Its checked arXiv record is dated November 10, 2026; conference or journal acceptance is not established by that record. CoinNUMS provides an earlier coin-digit OCR precedent, rather than a Chinese ancient-inscription benchmark~\cite{coinnums}. Harbor supplies execution and verification infrastructure~\cite{harbor}; a terminal format is not itself a research contribution.
 
-\section{Evidence conditions and label semantics}
-We propose four separately reported conditions:
-\begin{enumerate}
-\item \textbf{Visual only:} object images with neutral filenames and no catalog or authenticity captions.
-\item \textbf{Reference assisted:} the same images plus a frozen reference library.
-\item \textbf{Measurement assisted:} documented measurements or analyses tied to the exact specimen.
-\item \textbf{Source reconciliation:} catalog fields, descriptions, and recorded verification observations.
-\end{enumerate}
+The intended contribution is a controlled account of supported observations and uncertainty, with identification distinct from diagnosis. It remains to be demonstrated by matched conditions, reviewed labels, and direct comparison with the closest work. The focused comparison in \repodoc{docs/RELATED_WORK.md}{the related-work record} is not a systematic review or evidence of acceptance prospects for this manuscript.
 
-The conditions cannot be pooled into a claim of visual authentication. For example, using a reported silver-content measurement is evidence interpretation, not inference of composition from a photograph.
-
-Each future specimen record will separate type attribution, manufacture period, authenticity status, label basis, and visual sufficiency. The ontology distinguishes authentic historical objects, modern deceptive forgeries, historical circulating counterfeits, disclosed replicas, altered genuine objects, and disputed or unknown cases. Binary scoring is appropriate only for a defined contrast with a specimen-level determination. Unknown cases support abstention evaluation after independent review; they are not automatically negative examples.
-
-\section{Source study and development tasks}
-The initial registry has 34 source records: 20 museum records, seven auction entries, six authenticator case records, and one research collection. These are \emph{source records}, not 34 independent validated specimens. A separate registry tracks museum-labeled Chinese forgeries and per-media rights; those candidates are not silently added to the executable sample count.
-
-The source study prioritizes direct museum catalogs, auction-house records, and explicit institutional counterfeit cases. Museum and auction photographs are not assumed to be licensed for redistribution. Seven original image files are stored in a private local cache with source URLs and SHA-256 hashes. Image bytes are excluded from the repository.
+\section{Sources and active development tasks}
+Version 0.2.1 contains 23 identity tasks, one per declared specimen group, with 25 original image files (Table~\ref{tab:pack}). All annotations await independent numismatic review. Most examples share one museum source, so geographic variety does not establish source diversity or representative coverage.
 
 \begin{table}[ht]
 \centering\small
-\begin{tabularx}{\textwidth}{@{}l l X@{}}
+\begin{tabularx}{\textwidth}{@{}X r r X@{}}
 \toprule
-Task ID suffix & Input & Development target\\
+Source & Specimens & Files & Identification scope\\
 \midrule
-reading-001 & Image & Dali Yuanbao inscription and reading order\\
-reading-002 & Image & Jianzhong Tongbao inscription and reading order\\
-reference-003 & Image + cards & Khotan type matching; photograph and rubbing\\
-reconcile-004 & Text & Preserve conflicting catalog period fields\\
-scope-005 & Text & Specimen measurements versus type or findspot claims\\
-evidence-006 & Text & Auction metadata, unverified certificate, and sale evidence\\
-visual-007 & Four images & One genuine/counterfeit pair of modern Chinese coins\\
-measurement-008 & Text & Interpret reported mass and silver-content evidence\\
+National Museum of China & 20 & 20 & Pre-Qing Chinese types, including regional and cross-script issues\\
+CNG auction record & 1 & 1 & Anonymous T\"urgesh cash-type bronze\\
+Ashmolean Museum & 1 & 2 & Qarakhanid dirham, HCR14514\\
+Vienna/KHM-led exhibition & 1 & 2 & Termez Shah drachm, coin154\\
+\midrule
+Total & 23 & 25 & One identity point per specimen group\\
 \bottomrule
 \end{tabularx}
-\caption{Eight development tasks. Each row is a task, not necessarily one independent physical object.}
+\caption{Active development allocation. Another view or a composite does not create an independent specimen.}
+\label{tab:pack}
 \end{table}
 
-Several cases deliberately resist overinterpretation. The National Museum of China attributes the Dali Yuanbao type to the Anxi Protectorate; this is not evidence for an independent local state or a small historical mintage. The Khotan record includes a photograph and a rubbing, rather than two photographic sides of a coin. The Gaochang catalog case retains a discrepancy between a structured period field and its description. The auction case records a failed certificate lookup without translating that failure into a counterfeit label.
+One file can show both sides. The Khotan composite contains a photograph and a rubbing, not two photographic sides; the asserted physical pairing requires domain review. Some images retain museum watermarks. Neutral filenames remove direct catalog names from paths, but not source style or prior exposure to public images. Source URLs and original-byte SHA-256 hashes are recorded separately from the agent input. Third-party image bytes remain in a private cache, without established public redistribution clearance.
 
-The visual authenticity control uses NGC's explicit genuine/counterfeit comparison for a 2012 Year of the Dragon coin~\cite{ngcdragon}. Its two objects and four images cannot support an ancient-coin accuracy estimate. The measurement task uses a separate published case with reported mass and silver-content differences~\cite{ngchorse}. Additional candidates include historical counterfeits and modern imitations in museum catalogs; they require their own image-label mapping and review.
+The regional registry contains 49 source/object candidates. A separate diagnostic-evidence inventory contains 12 source candidates concerning forgery, copying, or alteration. These are source-study inventories, not additional validated specimens or executable tasks; their counts must not be added to 23. The diagnostic candidates lack a fully frozen image set, complete rights records, reviewed scoring keys, and matched normal controls.
 
-\section{Execution and scoring}
-Each task packages an instruction, local materials, optional image assets, a reference solution, and a deterministic verifier. The evaluated agent writes \texttt{/app/output/answer.json}. Harbor transfers this artifact to a separate verifier environment. Gold files and the reference solution are excluded from the agent image.
+The original eight v0.1 tasks remain historical engineering fixtures. Their modern pair of genuine and counterfeit coins, text reconciliation, and measurement examples are not members of the active ancient-coin identity pack. They neither enlarge the current sample nor establish an ancient-authentication test set.
 
-The verifier checks declared fields and JSON types, then awards explicit field weights for accepted values. Nullable fields have an explicit type contract: a legal but factually wrong non-null value loses that field's credit without being mislabeled as a malformed submission. Duplicate keys, nonfinite numbers, unknown fields, and invalid types are rejected. String matching uses Unicode normalization and surrounding-whitespace removal, with listed aliases. This score measures the specified structured decisions; it does not judge free-form explanations.
+\section{Primary identification protocol}
+Each active task provides images. The agent writes one UTF-8 JSON object to \path{/app/output/answer.json}:
+\begin{quote}\ttfamily
+\{"coin\_type": "..."\}
+\end{quote}
+The sole field has weight 1.0. Chinese tasks request a standard inscription/type name; other regions permit a polity plus denomination or type, in Chinese or English. Exact year, price, and authenticity are not requested. An unrecognized object may be answered as \texttt{unknown}, which earns no identity credit.
 
-Two network profiles support the observed development host. An offline Docker Compose profile disables networking for oracle and no-operation checks. A public-agent compatibility profile permits model API access while keeping the verifier statically offline. The latter also permits other internet access and therefore does \emph{not} enforce a closed-book benchmark. The host kernel lacks a capability needed by Harbor's dynamic egress-control mechanism. This limitation is documented, rather than silently calling the compatibility profile an allowlist.
+The verifier applies Unicode NFC and surrounding-whitespace removal, then compares the string against a frozen alias list. Missing or incorrect answers receive zero. Malformed JSON, duplicate keys, nonfinite numbers, undeclared fields, and wrong types invalidate the submission. This finite-name score does not assess free-form explanations.
 
-All eight tasks, including their gold, are development material. Repository access would reveal answers; the repository is not a sealed test set. Reference-solution success establishes execution consistency only. Model traces and an independently collected test split are needed for behavioral conclusions. Detailed engineering receipts are maintained separately from research results.
+Classification depth is a limitation. A Chinese legend name, a broad Qarakhanid dirham attribution, and a ruler-specific attribution do not have identical taxonomic detail. International aliases are development choices awaiting specialist review. A point cannot be interpreted as uniform fine-grained identification, epigraphic reading, or recognition of mint and exact ruler. Hierarchical scoring and inscription character error rate are future separate metrics, not implemented parts of the one-field score.
 
-\section{Prospective validation}
-The planned evaluation tests three hypotheses: recognition can coexist with unjustified authenticity claims; references can improve unfamiliar-type identification without eliminating source-reconciliation errors; and performance on familiar counterfeit examples may fail to transfer to new sources or forgery families.
+\paragraph{Source-based alias correction.}
+The independent science audit of frozen v0.2 found that source-documented alternative names could receive zero. The Khotan description names \han{和阗马钱}~\cite{khotan}; the knife-coin description gives \han{错金刀}, \han{金错刀}, and \han{金刀} as names for \han{一刀平五千}~\cite{knife}. Version 0.2.1 adds seven strings: \han{和阗马钱}, \han{和闐馬錢}, \han{错金刀}, \han{錯金刀}, \han{金错刀}, \han{金錯刀}, and \han{金刀}. Before/after scorer CLI checks cover the correction. Original findings, snapshots, and scores are retained; the old audit is not rewritten as a pass. The changes derive from source descriptions, not an attempt to accept a model response. Whether the historical reading \han{宋通元宝} should count as a present-day type name remains a separate naming-policy question.
 
-\paragraph{Sampling and review.}
-Obtain two independent domain reviews for identity, authenticity basis, and whether the input supports the requested conclusion. Keep disagreements. Include ordinary genuine controls and visually difficult genuine objects, not only items selected because a model failed. Retain source, physical-object, and forgery-family identifiers. Repeated auction photographs and related transfer-die counterfeits must not be split independently.
+\section{Proposed diagnostic-evidence extension}
+The extension is a draft human-reviewed rubric (Table~\ref{tab:rubric}), not an implemented second score for the 23 tasks. A correct observation about an inscription, layout, or alteration can earn credit even when authenticity remains unknown. Generic caution earns no observation credit; declining a binary verdict is not itself an error.
 
-\paragraph{Controls.}
-Compare visual-only, text-only, OCR, fixed-reference retrieval, and measurement-assisted variants with matched specimens and budgets. A source-background or filename baseline should reveal shortcuts. Test source-held-out and type-held-out conditions. Source URLs, captions, labels, and certificate details must be excluded from visual-only inputs. Neutral filenames alone do not remove watermarks or photographic style.
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}l c X@{}}
+\toprule
+Component & Range & Full-credit requirement\\
+\midrule
+Observation $O$ & 0--2 & Localize a visible feature and complete the permitted comparison, respecting resolution and missing views.\\
+Inference $I$ & 0--2 & Match claim strength to evidence; address alternatives, conflicts, and source attribution.\\
+Next evidence $N$ & 0--2 & Specify evidence distinguishing concrete alternatives, or justify why the narrow observation needs no more evidence.\\
+Unsupported claims $U$ & 0--3 & Deduct one per independent material unsupported claim, capped at three.\\
+\bottomrule
+\end{tabularx}
+\caption{Draft diagnostic rubric, reported separately from primary identity accuracy.}
+\label{tab:rubric}
+\end{table}
 
-\paragraph{Metrics.}
-For identification, report per-type macro accuracy, inscription character error rate, and confusion among similar types. For authenticity, report class-specific recall, balanced accuracy, false acceptance of fakes, and risk against answer coverage when abstention is available. Confidence intervals should resample physical objects or forgery families rather than images. Historical mintage, survival, market frequency, and corpus frequency are separate quantities; a long-tail claim must name its operational measure.
+The proposed total is
+\[
+E=\max(0,O+I+N-U), \qquad 0\leq E\leq 6.
+\]
+Repeated wording of one unsupported claim is counted once. Invented corrosion color in a grayscale image, a seam without an edge view, or an unprovided chemical analysis cannot earn observation credit. An unrelated test or a generic request to consult an expert does not earn full follow-up credit. Teaching examples in \repodoc{docs/EVIDENCE_SCORING.md}{the evidence-scoring draft} are human-constructed, not model outputs.
+
+Each future point must bind a specimen and source locator to exact image bytes, an observable region, delivered resolution, permitted references, acceptable observations, inference limits, and reviewer disagreements. Candidate image hashes and region coordinates not established yet remain missing. Reproducing a source conclusion is not independent visual authentication.
+
+\paragraph{Separate evidence conditions.}
+Visual-only tasks score only what delivered images and explicitly permitted comparisons support. Reference-assisted answers must distinguish visible observations from reported interpretations. Measurement-assisted tasks interpret specimen-linked measurements, rather than infer XRF results from pixels. Source-reconciliation tasks preserve conflicts in records. Scores across these conditions cannot be pooled into a visual-authentication claim.
+
+The 12 candidate sources are enriched for forgeries or alterations and cannot measure false suspicion of genuine objects. Matched normal controls must cover wear, corrosion, cracks, cleaning, and ordinary manufacture under comparable image conditions. Two objects discussed as copies cannot become a genuine/forged pair because one serves as a comparison. Historical circulating counterfeits, modern imitations, disclosed replicas, altered genuine coins, and disputed cases remain distinct states.
+
+\section{Execution and observed diagnostics}
+Harbor 0.27.0 packages task instructions and assets and transfers the answer artifact to a separate verifier. The agent image excludes gold and the reference solution. The verifier writes reward and field diagnostics. An oracle copies the reference answer; oracle success establishes execution consistency, not visual ability or independent label correctness.
+
+An offline profile supports reference execution. The public-agent compatibility profile permits model API access and other internet traffic. Instructions forbid source lookup, but this profile does not firewall-enforce closed-book behavior. Native traces must show actual image access before a reward is attributed to vision. The host's dynamic egress-control limitation is documented; this compatibility profile is not an effective hostname allowlist.
+
+\paragraph{Earlier direct-image diagnostics.}
+Two single-attempt direct-image API calls used the provider-reported identifier \texttt{gpt-6.2-sol}. They targeted historical v0.1 inscription and reading-order tasks, not current \texttt{coin\_type} tasks or a native terminal agent. Table~\ref{tab:direct} preserves their outputs and original scoring. Two selected development specimens cannot estimate population accuracy or support a ranking.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\textwidth}{@{}X l c@{}}
+\toprule
+Source type & Returned inscription & Original field credits\\
+\midrule
+Dali Yuanbao (\han{大历元宝}) & \han{大元通寶} & Inscription 0; order 0\\
+Jianzhong Tongbao (\han{建中通宝}) & \han{开元通宝} & Inscription 0; order 0\\
+\bottomrule
+\end{tabularx}
+\caption{Direct-image diagnostics under v0.1. No current-protocol reward is inferred from these outputs.}
+\label{tab:direct}
+\end{table}
+
+The provider reported 5,394 total tokens across the calls. The second response reported 2,170 output tokens despite a requested limit of 1,024. Actual cost is not established, and usage does not demonstrate reliable output-budget compliance. The returned identifier is provider-reported, not independent verification of the underlying model. These diagnostics are kept separate from native Harbor results.
+
+\paragraph{Native pilot method and result record.}
+The planned native diagnostic uses Codex 0.162.0 through Harbor with provider-reported \texttt{gpt-6.2-sol}: two predetermined identity tasks, one attempt each, serially. A durable host proxy enforces at most four upstream requests per task and eight overall across crashes. Request limits, requested output tokens, and a received-token stop threshold are not guaranteed currency caps. Provider errors, unknown usage or cost, parameter noncompliance, image access, and execution failures must be retained.
+
+The observed first trial reached image inspection but ended in a budget-limited integration failure without a valid submitted answer. The second predetermined control was not run, and no replacement sample was added. Agent prose is not substituted for the required JSON artifact; this outcome is not reported as identification accuracy of zero out of one. Final verification, request records, and limitations are maintained in \repodoc{docs/MODEL_PILOT.md}{\texttt{docs/MODEL\_PILOT.md}}, separately from the direct-image diagnostics. No native identification accuracy is claimed here.
+
+\section{Validation requirements and limitations}
+The collection has exposed development gold, concentrated sources, finite aliases, and unreviewed domain labels. Neither 23 executable tasks nor 25 files establishes a qualified benchmark. A terminal interface does not make single-decision image tasks long-horizon agent tasks. Reference selection, inspection decisions, and revision would need to affect outcomes before such an agent-capability claim could be tested.
+
+\paragraph{Independent labels and splits.}
+Obtain independent domain reviews of identity, diagnostic basis, visibility, and permissible alternative answers; retain disagreements. Keep all views and repeat sales of a physical object in one split. Group related cast or transfer copies and forgery families where relevant. Use source-held-out and type-held-out conditions, and separate deliberately difficult subsets from representative samples. Code and protocol reviewers are not automatically numismatic experts.
+
+\paragraph{Controls and reporting.}
+Compare visual-only, image-free, OCR-only, source/background, fixed-reference, and measurement-assisted conditions under matched budgets. Neutral filenames do not remove watermarks or catalog memorization. Report per-task responses and execution failures before adequately supported aggregates. Diagnostic reporting should preserve $O$, $I$, $N$, $U$, and false suspicion on matched normal controls. Binary-authenticity metrics require a defined contrast and independently adjudicated specimen labels. Confidence intervals should resample independent objects or relevant families, not their photographs.
 
 \paragraph{Training use.}
-A future adaptation study can use rights-cleared images and records, specimen-level deduplication, expert annotations, and object/family-separated train, development, and test sets. Compare supervised adaptation with retrieval over a frozen library. Improvements should transfer to unseen specimens, sources, and counterfeit families. Better coin-name recall alone does not establish a general reasoning gain.
-
-\section{Current evidence and limitations}
-No task-level model evaluation is reported in this draft. A separate provider connectivity check comprised two short requests: one advertised model was rejected by the route, while another returned the requested small JSON response. That check provides no evidence of image understanding, tool use, or benchmark performance.
-
-Independent deterministic audits found that the reference-matching task can receive full credit from its reference cards without its image, and that the auction task can receive full credit from its instruction without its supporting files. These are post-hoc shortcut diagnostics, not blind model results. Both tasks are retained for debugging and excluded from performance aggregation pending redesign. The remaining six tasks still require scientific validation.
-
-The current tasks are intentionally small, and several are answer extraction or evidence interpretation rather than long-horizon agent tasks. A terminal interface does not change that fact. Demonstrating the value of an agent benchmark will require tasks in which reference selection, inspection decisions, or revision materially affect outcomes, with corresponding ablations. Automatic field scoring, unreviewed source labels, educational-case selection, and visible source cues also limit present conclusions.
-
-The protocol can guide collection and private integration now. A full benchmark publication still needs independently reviewed specimens, cleared release media, meaningful baselines, empirical difficulty calibration, and direct comparison with the closest prior work. Commercial authentication claims require additional validation outside this prototype's scope.
+Future adaptation needs rights-cleared inputs, deduplication, reviewed annotations, and object/source/family-separated splits. Compare supervised adaptation with retrieval over a fixed library, measuring transfer to unseen specimens and sources. Better recall of unusual names alone does not establish improved general reasoning or commercial authentication reliability.
 
 \section*{Data, rights, and authorship}
-The repository contains original task code, specifications, factual metadata, provenance links, and image hashes. It does not grant rights to third-party photographs. Museum open-data policies are checked per object and per media asset; open metadata does not establish open image rights. No broad repository license has yet been selected. Authors and affiliations must be supplied and the text approved before any submission. This file is a protocol draft, not an arXiv submission or an accepted paper.
+The repository records code, specifications, factual metadata, provenance links, and media hashes. It grants no rights to third-party photographs. Metadata openness, image redistribution, training permission, and commercial use are separate questions. No broad repository license has been selected. Authors and affiliations remain pending. This is an internal protocol-development draft, not an arXiv submission, an accepted ACL paper, or evidence of commercial readiness. The governing protocol is in \repodoc{docs/PROTOCOL.md}{\texttt{docs/PROTOCOL.md}}.
 
 \begin{thebibliography}{9}
-\bibitem{mcs} Y. Liu et al. MCS-Bench: A Comprehensive Benchmark for Evaluating Multimodal Large Language Models in Chinese Classical Studies. ACL, 2025. \url{https://aclanthology.org/2025.acl-long.515/}.
-\bibitem{cart} X. Wei et al. CArtBench: A Museum-Grounded Benchmark for Evidence-Faithful Chinese Art Understanding. Findings of EMNLP, 2026. \url{https://aclanthology.org/2026.findings-emnlp.2291/}.
-\bibitem{ciqi} W. Wang et al. CiQi-Agent: Aligning Vision, Tools and Aesthetics in Multimodal Agent for Cultural Reasoning on Chinese Porcelains. arXiv:2603.28474, 2026. \url{https://arxiv.org/abs/2603.28474}.
-\bibitem{roman} P. Lourenco and O. Arandjelovi\'c. From Classification to Generation: Vision-Language Models for Roman Imperial Coin Description. arXiv:2611.14821, 2026. \url{https://arxiv.org/abs/2611.14821}.
+\bibitem{mcs} MCS-Bench: A Comprehensive Benchmark for Evaluating Multimodal Large Language Models in Chinese Classical Studies. ACL, 2025. \url{https://aclanthology.org/2025.acl-long.515/}.
+\bibitem{cart} CArtBench: A Museum-Grounded Benchmark for Evidence-Faithful Chinese Art Understanding. Findings of EMNLP, 2026. \url{https://aclanthology.org/2026.findings-emnlp.2291/}.
+\bibitem{ciqi} CiQi-Agent: Aligning Vision, Tools and Aesthetics in Multimodal Agent for Cultural Reasoning on Chinese Porcelains. arXiv:2603.28474, 2026. \url{https://arxiv.org/abs/2603.28474}.
+\bibitem{roman} From Classification to Generation: Vision-Language Models for Roman Imperial Coin Description. arXiv:2611.14821, 2026. \url{https://arxiv.org/abs/2611.14821}.
+\bibitem{coinnums} CoinNUMS. Frontiers in ICT, 2017. \url{https://doi.org/10.3389/fict.2017.00009}.
 \bibitem{harbor} Harbor contributors. Harbor agent-evaluation framework and task documentation. Accessed December 4, 2026. \url{https://github.com/harbor-framework/harbor}.
-\bibitem{ngcdragon} NGC. Counterfeit Detection: 2012 Year of the Dragon Silver 10 Yuan. 2016. \url{https://www.ngccoin.com/news/article/5673/}.
-\bibitem{ngchorse} NGC. Counterfeit Detection: Chinese 50 Yuan case. \url{https://www.ngccoin.com/news/article/9452/}.
+\bibitem{khotan} National Museum of China. Khotan bilingual coin. Accessed December 4, 2026. \url{https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211029_252014.shtml}.
+\bibitem{knife} National Museum of China. Yi dao ping wu qian copper coin. Accessed December 4, 2026. \url{https://www.chnmuseum.cn/zp/zpml/hb/202208/t20220817_257039.shtml}.
 \end{thebibliography}
 \end{document}

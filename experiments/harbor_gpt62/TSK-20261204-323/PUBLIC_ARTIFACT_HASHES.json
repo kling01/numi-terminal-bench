@@ -1,0 +1,21 @@
+{
+  "CLIENT_native_version_check.json": "c87b10f3239b284b27db13e7bd89bbf790c0181b7d43a5c1f53ba0f487364c68",
+  "CLIENT_receipt.json": "6f00cd9f9a5f650bc2eb6ecd9850ad66c33f04dac6054cc263a650369ccd9b7c",
+  "ENGINEERING_ADJUSTMENTS.jsonl": "be5979587e42b0065033e16920c1db2d56d3da2245a733420fa05dfd4f427f73",
+  "INDEPENDENT_RECOMPUTE.json": "9baddc4950af460ba6b937660588c158dbc2034fc24bc6cf4a6ffc28acf4ad1a",
+  "MODEL_INVENTORY_CHECK.json": "8cd507e770511dffc33d0fa439e55aca7dd9a8fc5b364f40d12060e00c12b0aa",
+  "PROXY_STOPPED.json": "50b6125badf06e127bdf9fe47e88d1837096b4700d2b5e8d2f6efae043015705",
+  "README.md": "666692527d0d447d58e1ba8ba46f31c60d604ee99e8cb5ce42d43e2e086fb928",
+  "RESULT_SUMMARY.json": "68eabb5a4c2643dca316ba5ff6c77a870f7f5b1fa0979b9c67363b82604c620e",
+  "SECOND_TRIAL_NOT_DISPATCHED.json": "c5fa9c60885dde98bf8479b8eab47490d2fcf9cfb4dc7d8003e0a38c193fc6d9",
+  "TASK_CONTRACT.json": "ecc68067be27961b75f77a7c68af4d9684a10238a33c8eb9686b9c00554d8600",
+  "TASK_MANIFEST.json": "a3aaec4a72d94867030ed62f8764ec7f83382a37a619d4f37a5f16c168d90f90",
+  "native-coin-id-001/budget_receipt.json": "1fcd47005b383b75e11b17b9691514041b94d1ede8f2a82045eb0d8ea6fc1407",
+  "native-coin-id-001/command.json": "0223ee991f35ee1f4228ce27dac06e0cbd3ca7fc353b3bf775e49f89cf6dd3d6",
+  "native-coin-id-001-setup-recovery/budget_receipt.json": "1ec598ef2ce8f0d92be4e3e7612e509dcb1bb4fa76a23c2d595c388b48c11216",
+  "native-coin-id-001-setup-recovery/command.json": "4aff516d0f3587777621f6c872223a7bce6e114faa1d628dc32cd7756bc1259b",
+  "proxy/OFFLINE_VERIFICATION.json": "371812932cf2d13585c1cef845fd390ed083d458d067dcd72a9f0e1f38063491",
+  "proxy/budget_proxy.py": "b1a6801499cedccab61bb33732960370cf575e3082b5c2bc33c32a00c7226969",
+  "proxy/codex.toml": "14f98ced5ca5e273f83f2531161b9b32884f52af6aa0415afd188a125cc0ba6d",
+  "proxy/test_budget_proxy.py": "187cae5d310d58356395aa4ad0071b33781f59315610e824d0c448b1d6a8262c"
+}

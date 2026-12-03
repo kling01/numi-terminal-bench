@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "reviewer": {
+    "id": "codex-native:/root/identity_engineering_audit",
+    "context": "Independent follow-up recomputation after original engineering audit was frozen; no original audit judgment revised",
+    "runtime": "3.9.6 (default, Apr 30 2025, 02:07:17) \n[Clang 17.0.0 (clang-1700.0.13.5)]"
+  },
+  "checked_at_utc": "2026-12-03T20:52:20.260311+00:00",
+  "task_id": "TSK-20261204-323",
+  "scope": "Read-only bounded recomputation of the authorized native recovery job and named receipts; no credential/proxy-token files, paid calls, external sources, or ledger changes",
+  "input_files": [
+    {
+      "role": "recovery_budget",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/native-coin-id-001-setup-recovery/budget_receipt.json",
+      "sha256": "1ec598ef2ce8f0d92be4e3e7612e509dcb1bb4fa76a23c2d595c388b48c11216"
+    },
+    {
+      "role": "zero_call_budget",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/native-coin-id-001/budget_receipt.json",
+      "sha256": "1fcd47005b383b75e11b17b9691514041b94d1ede8f2a82045eb0d8ea6fc1407"
+    },
+    {
+      "role": "contract",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/TASK_CONTRACT.json",
+      "sha256": "ecc68067be27961b75f77a7c68af4d9684a10238a33c8eb9686b9c00554d8600"
+    },
+    {
+      "role": "summary",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/RESULT_SUMMARY.json",
+      "sha256": "68eabb5a4c2643dca316ba5ff6c77a870f7f5b1fa0979b9c67363b82604c620e"
+    },
+    {
+      "role": "pilot",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/data/NATIVE_HARBOR_PILOT_RESULTS.json",
+      "sha256": "68eabb5a4c2643dca316ba5ff6c77a870f7f5b1fa0979b9c67363b82604c620e"
+    },
+    {
+      "role": "native_result",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/result.json",
+      "sha256": "76f794912004a98c93714e6b0d6fe346965b54a606705b5865f161eb130e073b"
+    },
+    {
+      "role": "trajectory",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/agent/trajectory.json",
+      "sha256": "10f535d13e18b0c3ed125cd561d194445c12fd5c1cf7cae83e43513352fad2ea"
+    },
+    {
+      "role": "verifier_details",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/verifier/details.json",
+      "sha256": "43573402205c8a8e2bffd41bf29a08ce317517f0b76376296ba4d515696f1596"
+    },
+    {
+      "role": "verifier_reward",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/verifier/reward.txt",
+      "sha256": "51ff0d2f0d3a5d61edec31785532ea0d570f8c348d58b15b94ff9c2ca6e926a4"
+    },
+    {
+      "role": "artifact_manifest",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/artifacts/manifest.json",
+      "sha256": "b35208ffde108c7e7200395712e8ba9a11aea0eb247f8f98c2de0a1b0e79f7b5"
+    },
+    {
+      "role": "trace",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/agent/sessions/2026/12/03/rollout-2026-12-03T20-47-25-01a23da9-76a6-7c30-a99c-4f277a035563.jsonl",
+      "sha256": "a9cafec628583e2206a333b6eb46e2f9bcfcf7826ca546cab262947d9f8fee95"
+    },
+    {
+      "role": "image",
+      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/agent/images/codex_765a175fa8a9f018.jpg",
+      "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735"
+    }
+  ],
+  "checks": {
+    "summary_matches_data_pilot": true,
+    "forwarded_count_recomputed": true,
+    "zero_call_setup_receipt": true,
+    "three_completed_http_200_same_model": true,
+    "individual_usage_consistent": true,
+    "usage_totals_match_summary": true,
+    "usage_totals_match_trace_records": true,
+    "usage_totals_match_native": true,
+    "total_41545_cached_6144": true,
+    "requests_admitted_below_received_threshold": true,
+    "threshold_crossed_then_dispatch_blocked": true,
+    "count_limits_respected": true,
+    "second_trial_zero_in_examined_ledgers": true,
+    "trace_image_bytes_match_reported": true,
+    "view_image_call_and_tool_result_present": true,
+    "shell_failure_observed": true,
+    "agent_wrong_name_is_text_only": true,
+    "missing_artifact_and_invalid_answer": true,
+    "native_zero_reward_recomputed": true,
+    "exception_type_matches": true,
+    "harbor_estimate_matches_step_sum": true,
+    "invoice_not_claimed": true,
+    "reported_file_hashes_match": true,
+    "no_scientific_claim_flags": true
+  },
+  "mismatches": [],
+  "recomputed": {
+    "forwarded_requests": 3,
+    "zero_call_setup_requests": 0,
+    "requests_by_trial": {
+      "coin-id-001": 3
+    },
+    "per_request_usage": [
+      {
+        "id": 1,
+        "trial_id": "coin-id-001",
+        "input_tokens": 12440,
+        "cached_input_tokens": 0,
+        "output_tokens": 54,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 12494,
+        "cumulative_before": 0,
+        "cumulative_after": 12494,
+        "http_status": 200,
+        "state": "completed",
+        "model_returned": "gpt-6.2-sol"
+      },
+      {
+        "id": 2,
+        "trial_id": "coin-id-001",
+        "input_tokens": 14277,
+        "cached_input_tokens": 6144,
+        "output_tokens": 172,
+        "reasoning_output_tokens": 104,
+        "total_tokens": 14449,
+        "cumulative_before": 12494,
+        "cumulative_after": 26943,
+        "http_status": 200,
+        "state": "completed",
+        "model_returned": "gpt-6.2-sol"
+      },
+      {
+        "id": 3,
+        "trial_id": "coin-id-001",
+        "input_tokens": 14494,
+        "cached_input_tokens": 0,
+        "output_tokens": 108,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 14602,
+        "cumulative_before": 26943,
+        "cumulative_after": 41545,
+        "http_status": 200,
+        "state": "completed",
+        "model_returned": "gpt-6.2-sol"
+      }
+    ],
+    "usage": {
+      "input_tokens": 41211,
+      "cached_input_tokens": 6144,
+      "output_tokens": 334,
+      "reasoning_output_tokens": 104,
+      "total_tokens": 41545
+    },
+    "uncached_input_tokens": 35067,
+    "cached_semantics": "cached_input_tokens is a subset of input_tokens; do not add it to total_tokens",
+    "trace_usage_records": [
+      {
+        "line": 13,
+        "usage": {
+          "input_tokens": 12440,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 54,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 12494
+        }
+      },
+      {
+        "line": 22,
+        "usage": {
+          "input_tokens": 14277,
+          "cached_input_tokens": 6144,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 172,
+          "reasoning_output_tokens": 104,
+          "total_tokens": 14449
+        }
+      },
+      {
+        "line": 26,
+        "usage": {
+          "input_tokens": 14494,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 108,
+          "reasoning_output_tokens": 0,
+          "total_tokens": 14602
+        }
+      }
+    ],
+    "harbor_estimated_usd": 0.0740884,
+    "provider_invoice_amount": null,
+    "provider_invoice_currency": null,
+    "trace_image": {
+      "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735",
+      "bytes": 103557,
+      "dimensions": [
+        800,
+        1858
+      ],
+      "format": "JPEG"
+    },
+    "tool_sequence": [
+      "view_image",
+      "exec_command",
+      "exec_command"
+    ],
+    "native_reward": 0.0,
+    "valid_submission": false
+  },
+  "interpretation": {
+    "outcome": "budget_limited_integration_failure; verifier 0 due missing answer file",
+    "agent_label": "Trace states 大元通宝, but no submitted answer exists. It must not be substituted into the missing artifact or treated as a completed standalone recognition score.",
+    "image_evidence": "view_image returned the recorded JPEG; bytes/hash/dimensions match reported source image metadata. This proves image delivery in the trace, not expert interpretation.",
+    "budget": "Cumulative tokens before request 3 were 26,943 < 30,000; its completion reached 41,545, an 11,545 overshoot permitted by a received-token stop rule. One subsequent dispatch was blocked. The threshold is not a strict total-token or currency cap.",
+    "second_trial": "Not dispatching the predeclared coin-id-003 trial is consistent with the reached global stop threshold and first-trial integration failure. Both examined budget receipts contain zero coin-id-003 attempts. The blocked dispatch belongs to coin-id-001; it is not evidence that coin-id-003 was attempted.",
+    "cost": "Harbor step estimates sum to USD 0.0740884. Provider receipt amount/currency remain unknown; this estimate is not a provider invoice or confirmed debit. Harbor provider=openai is adapter metadata, while the contract routes to the authorized sidereus endpoint.",
+    "qualification": "No model ranking, scientific eligibility, authenticity claim, sealed-test claim, or closed-book-enforcement claim follows from this run."
+  },
+  "review_boundaries": [
+    "No global job or billing-account inventory was requested; absence of second-trial calls is bounded to the supplied ledgers and matching summary.",
+    "The setup-repair package integrity narrative was not re-audited; available native result confirms Codex 0.162.0 only.",
+    "Provider model names and token usage are reported values, not independent provider identity or billing verification.",
+    "Original frozen audit and logs were left unchanged."
+  ]
+}

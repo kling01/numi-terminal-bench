@@ -1,0 +1,515 @@
+{
+  "frozen_at": "2026-12-03T20:30:18.936834+00:00",
+  "protocol_version": "0.2",
+  "task_count": 23,
+  "tasks": [
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "ba5bef3fb22e440d116b5531d21852d96fb92d9ceaa59ca61924b00708f3b3d6",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "1bac7eaa46c0738f54ef94dde8aeaaf6b830153022ee54365270564d404330cb",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-DALI"
+      ],
+      "task": "coin-id-001"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "5905be0ecf17e700b0329677e4a9139a298e7c7cc78825e9db6841a1a9ef5d27",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "16677e0c622f33011fe68d000376cc16cb76b55802c823a7f7cbe1149f33c57e",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "77be7565455d2d02810951c88d111571a9ad7706d602670394a85c89c5a2c61e",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-JIANZHONG"
+      ],
+      "task": "coin-id-002"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "14775b969901df8da54f117b6df948c28fbe2a877c8560541dbfb6fa975424f7",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "bdc1e56a0963cec0e36d1bb3b442a131ebba11b3b912c10edcbd4b8167dd10f1",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "f3f09b40d4dce9fb787b474093851a86de4ba70264f60b38ad97fc94acb6da0b",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-KAIYUAN-TURPAN"
+      ],
+      "task": "coin-id-003"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "56c869f5f91945af11b41acf0f05f05795cdc27c7f55cde1cbfd840e2e0d82ae",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "d39e02d6bcb4076d7efaebe07da3ff7d4dc5a844de84644544a34a354c93f20b",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "74109f755d7b87ce8f60f0782e37794fe683119e792d2c506ea265310ff3c791",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-KHOTAN"
+      ],
+      "task": "coin-id-004"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "81e1b0d330bd1396b3b46ba4e576959723601335012850aee3cff80246b0286c",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "e258eb0f7ef710a924f3a2256463ffd945e8dadad42bd650bacc00de80b84a4b",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "2a2fe5405a68666428f16d22bcfd6e78cbcd3c0ea57c39fc15cb7e1a2387cf51",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-KNIFE5000"
+      ],
+      "task": "coin-id-005"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "2be424e42ce83edb3016eb801ff7ae0f9cbbccebf90384701ad3900cb9fb51bd",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "bc0e7eeba82fdcbc737cd512fb4e1ce667bc46e8729915cb2ec521a85b857100",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "b4567ee36696b2bcabe1ef2e9d2870223756e4b8df529a0ac4508481c80e6b2c",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-DABU"
+      ],
+      "task": "coin-id-006"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "9cfea9aa8747c43d5d6c22702cbccbb1e478f41d713fc1a8a678aa177e6434c0",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "8eb0aed40d962c2be5903d493e45481e9e3dc900db104e31e2ae15963954a3cd",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "a151687d06229fb200567b5942e68cdc6553c76b745a5e577875fc2ab8b45351",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-GUOBAO"
+      ],
+      "task": "coin-id-007"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "e6632bbf8e9c024d9c8007d0d63c4252f950e74d0c649af31e6e765b888512f6",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "c2af9dc02efdf02294d1e5241b894adaaa19562887d19ac4497cf51806109afd",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "d2463cfac2549d664888b04de1f77f65572c145e1ed7d22ed74646188b34cf75",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-DAQUAN5000"
+      ],
+      "task": "coin-id-008"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "d28887a834213540bed23cec5ec11702355cb84515abc4d950d3c8bc0a207e9f",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "ddde70160ea177984637b5b6bd759f033c4d91c0ed1d639c87dba2118cc3f831",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "b15d0f410e21a5f0df8fc4326df048680df1a86ae39d2840aa206101b4f9a69e",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-SONGYUAN"
+      ],
+      "task": "coin-id-009"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "aafe3e7521c3861d3720c3ac4256e8390e247d7aa219a3038a527b6e25a139dc",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "0955e8a28066547c46b22645c72503fda77fb39ec365b3d1cea0c1d0592522d4",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "fc4651bb6dc49bbcbaa3e14559221cf70c1c6d10c8e32b9f7cb5f07d379e60f7",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-HONGWU-JING"
+      ],
+      "task": "coin-id-010"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "63aaa79873b6c24565236ce485223a5a3dd921c3ff88093cfadcaee400a1d837",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "7fbc3a395c8f5493c477c9432db9c13b22a98f55676959659b1463e309f38c84",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "ec8d73c1da88a4deac95ce77c75be00e3ab7446227d69e36bd794a86cf32261d",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-TIANZAN"
+      ],
+      "task": "coin-id-011"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "0d04368c3f45f5bf4074016fce53c3a0d6ea2fea385c2326cdc3aeebe7a8b3d3",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "4bcf2b3b08b90b8b5e9e2ca3bedad0cd7324559b2dcdc09a3f6e920351d94fbd",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "7f39068aec618c1c554268c3ca13838ccbfcb16b01d47f397065febaadb33e74",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-TIANCE"
+      ],
+      "task": "coin-id-012"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "cd6918e65392c6b61f307b6478b148af50e784c1a57c203abf9b54d69efa1939",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "9487a0601cbdcf9c9f9ddcea97618a9ab4d2caf98ace7ebeb01f6a4da6134b43",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "d79c566a0e7d45078253356a97c87d8a18662f68a758c3225b604de962d19a70",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-BAODA"
+      ],
+      "task": "coin-id-013"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "ddf1f2122962015b0b924c281a4dfadff210bd7b6875aa11df3e219e95d5a9ff",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "06f0ee951197e97c58a3cdd868a114f7136020e3383326055564b620897c3746",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "fcc88411a41eebe3da11f073985f68cee38da0739a0881a6a420c41f39fcdee0",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-GUANGZHENG"
+      ],
+      "task": "coin-id-014"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "ec63bba06b9cc7f27d93b993b5ee9b736095d304e5e2dfe26ec0679b3e6b513a",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "bdca02461324aaa77d9c74c5929d13ce7d912fd59794f2d4c8bb06c83a50642d",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "b1084455bc7008dc46b894ed0eb08deec5c942017143dcd32568b94dda2524d8",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-TIANDE-Z"
+      ],
+      "task": "coin-id-015"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "8719e543432eca5e2583e5c542856d661fc318ed0f586318cecf5f5bc82f1ea3",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "c640a7d4696b0be3ca6758471e949ed6a192aa939ffcce61e383c88d5096993d",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "d360bb3de334299d3615fa3346de2c9ec4d826b594c1e97218d6a433582025b8",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-TIANDE-T"
+      ],
+      "task": "coin-id-016"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "d9c3915d513de561213c31d99f83d5bf45218aa95810743bcdd276c905339ef1",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "0d8fc719178fa48142343215c807f32bec944a31ca09c27022eea55b4a303ae9",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "d65a4314aa5ca9eeac9a9342a6dc6aa14a0436e15e170456174a9a40985a0bb3",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-XIANKANG"
+      ],
+      "task": "coin-id-017"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "345bd5547eae656059429d0397740018078741840c39db0c9ec26f386a911ac0",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "c45421a037f62f03e659cc6622bcf3b7d5949924014f046e9aea236898bb70b5",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "d8888a28ca0398598e1b63db26dd891abf751cd6acb26abd60026d21e2cf1eb3",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-GUANGTIAN"
+      ],
+      "task": "coin-id-018"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "e702b30b44195d09d18ab70fbcf9eb44f0f0c96cd9a914f27be252a4136d772b",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "6f44151d115f17c5fa710a2bb378996bfd3365e01bb5e08107bc7a9497856af6",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "5d0613c81a3e6bcc3e864c8509bce707a091772010a1972c35cda88885d15a1d",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-TIANHAN"
+      ],
+      "task": "coin-id-019"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "3d914a512e8396869497da54171a0b80747347e765938e69f0d866e749513e0a",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_a.jpg": "10f0edd8e6051c8c4d8ca6ff216f7cd50017752d4f04e2973b457ba8e27ab632",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "3e854794f92d1357f0820d95fff768929dd2e563f5bf48f670c2cb85d750334b",
+        "solution/answer.json": "b0b1ea63b44cd82fe92daad3a73639ff0de5133a5ed381f1905b48b85a91b1a3",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "661c7a78ca7f073a7e2d21b76bb33d6acad4c88ac0f898fe3d7c5448f6f5ed00",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "NMC-QIANHENG"
+      ],
+      "task": "coin-id-020"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "1e6eb0944850034b0f07d9804c7fffd405881ef5148f7a132ca0df81b13bbe5b",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_1.jpg": "ad0361d16567ed403e52b2f3987f3a856a45e5a41f6a0d4b3d1fddec378d9365",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "cbcf11cbb13b7916f1bd156b7204684f87f54fdece4ebff96ee57a9227940240",
+        "solution/answer.json": "242cfe8a8a07ed5494fb83b6afc9a21f6c4b267e5ba27a370614a37d4a1e14a0",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "ea1d776da18dc7cb0fa3843d3d67969986c943d6c962803ed0da58fa4a8c8b3f",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "CA-02"
+      ],
+      "task": "coin-id-021"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "93e2012cde88ebe03bf1184b2aaa4cdcd3240d3432007c508c378b6eeff2e938",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_1.jpg": "1e827ff0c917374ad9b562c2db9e1b47e45511b1f26f800e083595a8d9628015",
+        "environment/assets/specimen_2.jpg": "dfdbc5cbb3e179045a63e7765021fef305f17ccf7884fa9210c7d894044fbc03",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "307547c73ed528be3bfb148afcf71ed2fc8c23c29d99e00d4003d420381d39a4",
+        "solution/answer.json": "016832990651205958d6b8c57de7bf81e51088d2c5395a55a22c3160092b8b39",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "16c469e4dbdd9ef18c622d788229d57aa3f44e4dd240be9f742c06c3839b5025",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "CA-05"
+      ],
+      "task": "coin-id-022"
+    },
+    {
+      "files": {
+        ".generated_by_build_tasks": "415ae205031aeffde7dbc7e7f6eea1c80a98d9738ec99cd0a5db4a29afc34f53",
+        "environment/Dockerfile": "93e2012cde88ebe03bf1184b2aaa4cdcd3240d3432007c508c378b6eeff2e938",
+        "environment/assets/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "environment/assets/specimen_1.jpg": "aa21a403dc8dc47b923686218a7e9045d2d5224ef5bc7811c121f49beaa96bd6",
+        "environment/assets/specimen_2.jpg": "cfedacb94ca5492ede891f29643681e752ec0c27e3a1db74d5055a1b144b6fc0",
+        "environment/materials/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "instruction.md": "307547c73ed528be3bfb148afcf71ed2fc8c23c29d99e00d4003d420381d39a4",
+        "solution/answer.json": "da4a3bd5c328dfb5bba670d6e7b5e4aa2cc82f4cbfe328bd1c838ca64de1f70e",
+        "solution/solve.sh": "db7c4f48f90acda1a3a4cd22694d9316a6974652ae6538bc664197177f414cb0",
+        "task.toml": "adf283bad13a5f82e809e1d13962774d506e4f74ed33e3dc530e912fe5f254c0",
+        "tests/Dockerfile": "a8d128c4ac36bf4d699cdd5ff95bd5856bb9b0782b20a4fb2b0a3d3da2eef967",
+        "tests/docker-compose.yaml": "4305cc36f3b7e3349eec07851b166b37ed23546578832c89ce3b5cb7f9ea80e9",
+        "tests/expected.json": "05e41e749ee1eb32bf4dd6bd6beb6b516965f17755358d7f7245e046c6341b09",
+        "tests/test.sh": "21bc1831dbc8cc0e48454bd33c3af459252418a2c23743c3014842daea44bf03",
+        "tests/verifier.py": "b41bda38e733c81f11af35d01ac73fa159837aa3f1fdc178dffcc04bd906aa15"
+      },
+      "source_ids": [
+        "CA-09"
+      ],
+      "task": "coin-id-023"
+    }
+  ]
+}

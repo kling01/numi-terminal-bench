@@ -1,44 +1,33 @@
-# Running Numi Terminal Bench with Claude Code
+# Numi Terminal Bench: runner handoff
 
-This repository is a public-development-style prototype, not a sealed evaluation. The task specifications, tests, and reference solutions contain answers. A model under evaluation must see only its task instruction and the files delivered into its Harbor agent container.
+Use **v0.2 `tasks_identity/`**, not historical `tasks/`. Current scope is ancient/premodern coins, with Chinese issues before Qing. Identification is primary; evidence-grounded diagnostic observations are a separately developing secondary track. Do not use the old modern-coin authenticity fixtures for current scores.
 
-## First run
-
-Use Python 3.9+, Docker, and Harbor 0.27.0. Start in the repository root.
+## Reproduce the development pack
 
 ```sh
 python3 -m unittest discover -s tests -v
-python3 tools/fetch_assets.py
-python3 tools/build_tasks.py --spec data/task_specs.json --out tasks
+python3 tools/fetch_assets.py --manifest data/active_image_manifest.json
+python3 tools/build_tasks.py --spec data/active_task_specs.json --out tasks_identity
 ```
 
-Read `docs/DATA_RIGHTS.md` before materializing third-party photographs. The fetcher pins seven exact source files and does not grant permission for redistribution or commercial use. Task images are excluded from Git. Do not use `--allow-missing-assets` for a scored run.
+Read `docs/DATA_RIGHTS.md` first. There are 23 specimens and 25 image files; third-party bytes stay out of Git. Never use `--allow-missing-assets` for a scored run.
 
-For a local engineering check without any model:
+The specs, solutions and tests contain gold. Development agents may inspect them, but those sessions cannot be scored as blind trials. Evaluated agents receive only instructions and local assets through Harbor. Write the declared UTF-8 JSON to `/app/output/answer.json`. Do not change frozen aliases or scores after seeing a model answer.
 
-```sh
-python3 tools/build_tasks.py --spec data/task_specs.json --out reports/harbor/offline-tasks --network-profile offline
-harbor run --path reports/harbor/offline-tasks --agent oracle --env docker --n-concurrent 2 --max-retries 0 --jobs-dir reports/harbor
-```
+## Model execution
 
-For the first Claude trial, use an already authorized Claude provider and its explicit model ID. Check the installed adapter with `harbor agent schema claude-code`. Supply credentials through the provider's supported environment or a private env file outside this repository; never put them in a task or command committed to Git.
+The user's requested reference model is **provider-reported `gpt-6.2-sol` via native Harbor/Codex**. The local bounded pilot contract is `reports/harbor_gpt62/TSK-20261204-323/TASK_CONTRACT.json`; local credentials are external and must never enter tasks, logs, Git or commands. This pilot permits two predefined tasks (`coin-id-001`, `coin-id-003`), four forwarded model requests per task and eight total, one attempt each, no retries/fallback. Do not restart a spent ledger or rerun a wrong answer.
 
-```sh
-harbor run --path tasks --agent claude-code --model "$GUWAN_CLAUDE_MODEL" --env docker --n-concurrent 1 --n-attempts 1 --max-retries 0 --include-task-name coin-reading-001 --include-task-name auth-visual-007 --jobs-dir reports/claude-pilot
-```
+See `docs/MODEL_PILOT.md` for actual completed results and routing failures. Two earlier direct-image diagnostics are not Harbor scores. The Mini route failed despite being advertised. No Claude model was listed by the supplied provider, and no Claude baseline has run.
 
-Set `GUWAN_CLAUDE_MODEL` explicitly before using the command. The command is a prepared invocation, **not a claim that Claude has run**. Start with these two tasks, preserve failed attempts, and inspect actual image access in the trace. A text-only client cannot substantiate a vision score. Confirm that the selected adapter can install its client in the pinned slim Python environment; the oracle check does not validate Claude installation.
+A future Claude baseline needs an explicitly authorized provider/model and a new frozen budget. Check the installed adapter schema and preserve every attempt. Do not silently substitute models. The current repo does not authorize additional paid batches merely because a command can be constructed.
 
-The provided Sidereus endpoint advertises no Claude model. Do not substitute a different model silently. Its successful short `gpt-6.2-sol` request was only a connectivity test; see `docs/API_MODELS.md`.
+## Scientific boundaries
 
-## Evaluation boundary
+- Primary score is exact accepted `coin_type`, 0 or 1. Unlisted valid wording is a known limitation; amend aliases only in a separate version after independent review.
+- Diagnostic evidence credit does not require a binary verdict. Grade observed location/detail, supported inference and useful follow-up evidence. Penalize fabricated details and blanket suspicion. No executable ancient authenticity set or model score exists yet.
+- Public agent networking is a documented limitation. Gold is separately verified, but a closed-book network boundary is not enforced.
+- Record exact model/provider and returned ID, tool/image access, client versions, task hashes, errors, output and measured tokens. Unknown usage or cost is never zero.
+- Current samples are development material, heavily concentrated in one museum, without independent expert adjudication. Report no leaderboard or commercial reliability from the pilot.
 
-- Inside each task, write only the required `/app/output/answer.json` with the declared keys and types. Do not look up the gold, task source, or reference solution.
-- The default `public-agent` profile lets the client reach model APIs **and other internet hosts**. Instructions request local evidence use, but this host does not enforce a closed-book network boundary. Report that limitation with results. See `docs/harbor_engine.md` for the offline and provider-allowlist profiles.
-- Do not alter tests, weights, answers, or the task version after observing a model's response. Propose revisions separately and rerun under a new version.
-- Record provider/model IDs, client and Harbor versions, task hashes, prompts, wall time, token usage when available, errors, and all attempts. Do not infer zero cost when the provider omits a bill.
-- Report identification and authenticity separately. `auth-visual-007` is one modern genuine/counterfeit pair, not an ancient-coin accuracy estimate. `auth-measurement-008` measures interpretation of supplied measurements, not visual detection.
-
-Keep traces and model outputs under ignored `reports/` or `runs/` until reviewed. Code-development agents may inspect gold to repair the harness; those sessions must not be scored as blind model trials.
-
-`coin-reference-003` and `auction-evidence-006` are diagnostic-only because independent audits found shortcuts that avoid the intended evidence. Exclude them from model performance aggregates. The two-task pilot above is an integration smoke trial, not a leaderboard; see `data/EVALUATION_STATUS.json`.
+Keep raw traces under ignored `reports/` or `runs/`. Review sanitized summaries before private repository publication. Author information is pending; do not submit the manuscript to arXiv.

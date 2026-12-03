@@ -2,7 +2,9 @@
 
 Checked 2026-12-04. Provider: `https://codex.sidereus-ai.com`. Model IDs below are provider-advertised names; they do not independently establish the underlying model identity.
 
-The supplied endpoint lists **31 IDs** and no Claude ID. Two bounded Responses requests were sent. `gpt-6.2-sol` returned HTTP 200 with the same model ID and the requested short JSON (44 input + 15 output = 59 tokens). `gpt-5.4-mini` returned HTTP 400: the actual Codex/ChatGPT account route does not support it. Charges were not returned by the service. No retries or fallback occurred.
+The endpoint lists **31 IDs** and no Claude ID. `gpt-5.4-mini` was advertised but its actual Responses route returned HTTP 400 unsupported. A fresh inventory read confirmed the IDs without another Mini inference. `gpt-6.2-sol` succeeded in the earlier 59-token text probe, two direct-image diagnostics and three requests in a native Harbor trial. The native trial ended without an answer file after a shell-tool failure and the frozen token stop; see [observed pilot results](MODEL_PILOT.md). No model fallback or upstream retry occurred.
+
+Provider billing was not supplied. Harbor's native estimate is labeled as an estimate, not an invoice. Model IDs are provider self-reports.
 
 | Advertised model ID | Observed call status |
 |---|---|
@@ -29,7 +31,7 @@ The supplied endpoint lists **31 IDs** and no Claude ID. Two bounded Responses r
 | `gpt-6.1-sol` | Listed; not tested |
 | `gpt-6.1-terra` | Listed; not tested |
 | `gpt-6.2-astra` | Listed; not tested |
-| `gpt-6.2-sol` | HTTP 200; short text only |
+| `gpt-6.2-sol` | HTTP 200; text, direct images and native tool requests; native trial did not complete a submission |
 | `gpt-image-1` | Listed; not tested |
 | `gpt-image-1.5` | Listed; not tested |
 | `gpt-image-2` | Listed; not tested |
@@ -38,4 +40,4 @@ The supplied endpoint lists **31 IDs** and no Claude ID. Two bounded Responses r
 | `gpt-image-2.6-flare` | Listed; not tested |
 | `gpt-image-2.6-sunburst` | Listed; not tested |
 
-This is a connectivity check, not a benchmark run, vision check, tool-use check, cost calibration, or throughput test. The user credential is stored outside the repository with restrictive file permissions. No credential is included here.
+The inventory is not proof that every listed route works. The linked pilot distinguishes direct image diagnostics from native Harbor execution and retains all failures. No accuracy leaderboard, provider price calibration or throughput claim follows. Credentials remain outside Git with restrictive file permissions.

@@ -14,7 +14,10 @@ import tempfile
 import urllib.parse
 import urllib.request
 
-ALLOWED_HOSTS = {'www.chnmuseum.cn', 's3.amazonaws.com', 'images.metmuseum.org', 'ids.si.edu'}
+ALLOWED_HOSTS = {
+    'www.chnmuseum.cn', 's3.amazonaws.com', 'images.metmuseum.org', 'ids.si.edu',
+    'cngcoins.com', 'www.cngcoins.com', 'hcr.ashmus.ox.ac.uk', 'data1.geo.univie.ac.at',
+}
 MAX_BYTES = 12 * 1024 * 1024
 
 

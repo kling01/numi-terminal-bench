@@ -1,6 +1,6 @@
 # Harbor task engine
 
-This is an offline prototype for checking explicitly specified, structured answers. It does not establish expert gold labels, measure authenticity from photographs, or demonstrate model performance. A reference answer scoring 1.0 is an engineering consistency check only.
+The active v0.2.1 pack checks 23 ancient-coin identity answers. Diagnostic evidence scoring is a separate draft. This engine does not establish expert gold labels or visual-authentication performance. A reference answer scoring 1.0 is an engineering consistency check; observed model pilots are reported separately in [MODEL_PILOT.md](MODEL_PILOT.md).
 
 The generator targets Harbor 0.27.0. The default image is the official `python:3.11.9-slim-bookworm`, pinned to the locally observed digest `sha256:8fb099199b9f2d70342674bd9dbccd3ed03a258f26bbd1d556822c6dfc60c317`. `--base-image` can override this explicitly. Neither Dockerfile installs packages. The verifier uses only Python's standard library.
 
@@ -9,12 +9,12 @@ The generator targets Harbor 0.27.0. The default image is the official `python:3
 From the repository root:
 
 ```sh
-python3 tools/build_tasks.py --spec data/task_specs.json --out tasks
+python3 tools/build_tasks.py --spec data/active_task_specs.json --out tasks_identity
 ```
 
 This default uses the `public-agent` compatibility profile: a container-based model client can reach its API, while the separate verifier uses Docker's static `network_mode: none`. **The evaluated agent can reach other internet hosts too; this profile does not enforce a closed-book benchmark.** Network profiles are selected explicitly with `--network-profile` and recorded in `build_manifest.json`.
 
-The spec can be a JSON array of task objects, or an object containing a `tasks` array. With the conventional `data/task_specs.json` path, image paths resolve relative to the repository root. Use `--repo-root PATH` for a different layout. No URL is fetched by the generator.
+The spec can be a JSON array of task objects, or an object containing a `tasks` array. With the conventional `data/active_task_specs.json` path, image paths resolve relative to the repository root. Use `--repo-root PATH` for a different layout. No URL is fetched by the generator.
 
 ```json
 {
@@ -95,7 +95,7 @@ An agent must produce `/app/output/answer.json`. The `solution/` files are for H
 
 ```sh
 python3 tools/verifier.py \
-  --expected tasks/TASK_ID/tests/expected.json \
+  --expected tasks_identity/TASK_ID/tests/expected.json \
   --answer /path/to/answer.json \
   --out /path/to/verifier-logs
 ```
@@ -130,7 +130,7 @@ The implementation was developed after observing failing tests for the missing g
 For a fully materialized task set, build a separate offline copy for engineering verification:
 
 ```sh
-python3 tools/build_tasks.py --spec data/task_specs.json --out reports/harbor/offline-tasks --network-profile offline
+python3 tools/build_tasks.py --spec data/active_task_specs.json --out reports/harbor/offline-tasks --network-profile offline
 harbor run --path reports/harbor/offline-tasks --agent oracle --env docker --n-concurrent 2 --jobs-dir reports/harbor
 ```
 

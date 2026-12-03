@@ -1,17 +1,22 @@
-# Release state and next evidence
+# Release plan
 
-The current deliverable is a development prototype: executable Harbor tasks, a source registry, a deterministic scorer, and a protocol manuscript. It is suitable for private integration work and a clearly labeled prototype repository. It is not a finished scientific benchmark or a commercial authentication service.
+## Current private development release
 
-The intended repository owner is `kling01`. Third-party image bytes, credentials, raw page captures, model traces, and internal audit snapshots remain excluded from Git. No general open-source license is assigned before the owner chooses the intended commercial/research terms.
+Keep `kling01/numi-terminal-bench` private. The v0.2.1 package contains 23 ancient-coin identity development tasks, 25 source-image hashes, a 49-record regional registry, 12 diagnostic source cases and a draft evidence-point rubric. Third-party image bytes, credentials and raw model traces stay outside Git. Legacy v0.1 fixtures remain historical and are excluded from the active run.
 
-The manuscript is a protocol draft. Authors and affiliations are pending. It contains no benchmark model scores. An arXiv submission requires real author metadata, author approval of the text, an appropriate submission license, and the account's submission requirements. No arXiv ID or acceptance is claimed. Uploading a draft does not itself validate its novelty or evidence.
+Source-backed alias corrections for Khotan and Wang Mang knife money are versioned after independent review; no original pilot answers or rewards are overwritten. Engineering verification and small model diagnostics are reported with their actual conditions, not as a benchmark qualification or leaderboard.
 
-Before making research claims:
+## Next scientific release
 
-1. Obtain specimen-level identity and authenticity adjudication by independent domain reviewers, including an assessment of whether the supplied images can support the answer.
-2. Create rights-cleared release media and a documented mapping from each object to every image, certificate, diagnostic test, and repeated auction appearance.
-3. Expand beyond one modern visual genuine/counterfeit pair. Include matched ancient objects, historical counterfeits, modern forgeries, altered objects, ordinary true controls, and uncertain cases.
-4. Freeze object-, type-, source-, and forgery-family splits. Keep a sealed test set separate from the published development gold.
-5. Run models and simple baselines with recorded evidence access and budget; report abstentions, false acceptance of fakes, source transfer, uncertainty, and failed calls.
+1. Resolve identity depth and accepted naming policy with two independent numismatic reviewers; preserve disputes and image-sufficiency judgments.
+2. Obtain use-specific image permissions or independently licensed imagery, including commercial and training scope where intended.
+3. Freeze specimen/die-family/source grouping; collect additional institutions and genuinely independent objects, including matched ordinary controls.
+4. Freeze diagnostic points and input conditions. Model answers may receive evidence credit without a binary verdict; unsupported claims and false suspicion must be measured.
+5. Compare recognition, OCR, fixed-reference retrieval, evidence condition and source-background baselines with matched budgets. Do not infer general reasoning gains from coin-name recall.
+6. Run an adequately powered, preregistered evaluation under a fixed provider/model and preserved failures. Publish sample sizes and uncertainty at the object/family level.
 
-These steps support a useful research resource. Merely finding a rare coin that a model misnames does not establish a new capability measure, and a terminal interface does not by itself create an agentic task.
+## Manuscript and arXiv
+
+The manuscript is a protocol/development draft with authors and affiliations pending. It is not a completed ACL benchmark study. No arXiv submission has occurred; no approval or payment has been solicited. Authorship, license, resolved claims and final text are required before submission. Public posting is a separate release decision from this already authorized private repository update.
+
+A credible contribution is controlled evidence-grounded diagnosis with auditable explanations and uncertainty. An obscure-coin collection, “Terminal” in the name or a few GPT mistakes does not by itself establish novelty or predict ACL acceptance.

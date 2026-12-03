@@ -1,0 +1,17 @@
+model_provider = "numis_budget_proxy"
+model_reasoning_effort = "low"
+web_search = "disabled"
+
+[features]
+enable_request_compression = false
+
+[model_providers.numis_budget_proxy]
+name = "Task 323 bounded Sidereus Responses"
+base_url = "http://host.docker.internal:18732/v1"
+wire_api = "responses"
+env_key = "NUMI_PROXY_TOKEN"
+requires_openai_auth = false
+supports_websockets = false
+request_max_retries = 0
+stream_max_retries = 0
+stream_idle_timeout_ms = 90000

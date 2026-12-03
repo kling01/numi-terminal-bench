@@ -1,0 +1,106 @@
+{
+  "arm": "direct_vision_no_tools",
+  "attempt_count": 2,
+  "checked_date": "2026-12-04",
+  "claim_eligible": false,
+  "cost": null,
+  "fallback": false,
+  "limitations": [
+    "Not a terminal-agent run",
+    "Not a sealed or representative test set",
+    "Provider model ID is self-reported",
+    "Second response reports output tokens above requested cap; not budget-controlled evidence",
+    "No ancient authenticity labels evaluated"
+  ],
+  "model_download": false,
+  "peak_concurrency": 1,
+  "provider": "sidereus_user_authorized",
+  "results": [
+    {
+      "answer": {
+        "inscription": "大元通寶",
+        "reading_order": "top_bottom_right_left"
+      },
+      "elapsed_seconds": 14.667,
+      "grade": {
+        "fields": {
+          "inscription": {
+            "score": 0.0,
+            "status": "incorrect"
+          },
+          "reading_order": {
+            "score": 0.0,
+            "status": "incorrect"
+          }
+        },
+        "reward": 0.0,
+        "schema_valid": true
+      },
+      "http_status": 200,
+      "images": [
+        {
+          "bytes": 103557,
+          "public_name": "/app/assets/specimen_a.jpg",
+          "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735"
+        }
+      ],
+      "input_tokens": 2135,
+      "model_requested": "gpt-6.2-sol",
+      "model_returned": "gpt-6.2-sol",
+      "output_tokens": 541,
+      "payload_sha256": "1cc0aeb0bb76400130143c6164f7c694df219e0324c50f88e762e19f5c57d084",
+      "provider_reported_output_exceeds_requested_limit": false,
+      "provider_status": "completed",
+      "requested_max_output_tokens": 1024,
+      "response_record_sha256": "5217900503c3582027c1715495df96a250ba9cf16d8d9fa6904ce38fece38ae2",
+      "scorer_cli_recomputed": true,
+      "task": "coin-reading-001",
+      "total_tokens": 2676
+    },
+    {
+      "answer": {
+        "inscription": "开元通宝",
+        "reading_order": "top_bottom_right_left"
+      },
+      "elapsed_seconds": 51.911,
+      "grade": {
+        "fields": {
+          "inscription": {
+            "score": 0.0,
+            "status": "incorrect"
+          },
+          "reading_order": {
+            "score": 0.0,
+            "status": "incorrect"
+          }
+        },
+        "reward": 0.0,
+        "schema_valid": true
+      },
+      "http_status": 200,
+      "images": [
+        {
+          "bytes": 46869,
+          "public_name": "/app/assets/specimen_a.jpg",
+          "sha256": "5905be0ecf17e700b0329677e4a9139a298e7c7cc78825e9db6841a1a9ef5d27"
+        }
+      ],
+      "input_tokens": 548,
+      "model_requested": "gpt-6.2-sol",
+      "model_returned": "gpt-6.2-sol",
+      "output_tokens": 2170,
+      "payload_sha256": "13eca4dd1fc66a98711a7109f882b27b5b97bd07850c71d0417bfa365dba8152",
+      "provider_reported_output_exceeds_requested_limit": true,
+      "provider_status": "completed",
+      "requested_max_output_tokens": 1024,
+      "response_record_sha256": "bc982c5c1c2ed5b15e6c4d798b44828736798695661ddd142f3bb6dfd78f32d4",
+      "scorer_cli_recomputed": true,
+      "task": "coin-reading-002",
+      "total_tokens": 2718
+    }
+  ],
+  "retry_count": 0,
+  "scope": "Two public development specimens; single attempt per task. No authenticity evaluation.",
+  "task_id": "TSK-20261204-321",
+  "total_tokens": 5394
+}

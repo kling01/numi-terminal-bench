@@ -1,0 +1,306 @@
+{
+  "project": "Numi Terminal Bench",
+  "checked_date": "2026-12-04",
+  "stage": "development_prototype",
+  "formal_release_authorized": false,
+  "reviewer_contexts": [
+    "codex-engineering-fresh-context",
+    "codex-science-fresh-context"
+  ],
+  "tasks": [
+    {
+      "task_id": "auction-evidence-006",
+      "verdict": "needs_revision",
+      "roles_completed": [
+        "engineering",
+        "science"
+      ],
+      "builtin_runtime_adapter_complete": false,
+      "failed_checks": [
+        {
+          "role": "science",
+          "id": "effective_confounders",
+          "rationale": "实际材料消融：程序完全不读auction_record和certificate_check，仅从题面抄“中国”，其他字段一律保守未核验，就获1.0。当前“多源核对”的两份材料没有成为得满分的必要信息；这是一题的已证实设计缺陷，不是跨任务模型性能结论。"
+        }
+      ],
+      "evidence_gaps": [
+        {
+          "role": "engineering",
+          "id": "shortcut_and_leakage"
+        },
+        {
+          "role": "science",
+          "id": "construct_validity"
+        },
+        {
+          "role": "science",
+          "id": "coverage_and_diversity"
+        },
+        {
+          "role": "science",
+          "id": "baseline_and_difficulty"
+        }
+      ]
+    },
+    {
+      "task_id": "auth-measurement-008",
+      "verdict": "needs_evidence",
+      "roles_completed": [
+        "engineering",
+        "science"
+      ],
+      "builtin_runtime_adapter_complete": false,
+      "failed_checks": [],
+      "evidence_gaps": [
+        {
+          "role": "engineering",
+          "id": "shortcut_and_leakage"
+        },
+        {
+          "role": "science",
+          "id": "effective_confounders"
+        },
+        {
+          "role": "science",
+          "id": "replicates_and_uncertainty"
+        },
+        {
+          "role": "science",
+          "id": "coverage_and_diversity"
+        },
+        {
+          "role": "science",
+          "id": "baseline_and_difficulty"
+        }
+      ]
+    },
+    {
+      "task_id": "auth-visual-007",
+      "verdict": "needs_evidence",
+      "roles_completed": [
+        "engineering",
+        "science"
+      ],
+      "builtin_runtime_adapter_complete": false,
+      "failed_checks": [],
+      "evidence_gaps": [
+        {
+          "role": "engineering",
+          "id": "shortcut_and_leakage"
+        },
+        {
+          "role": "science",
+          "id": "construct_validity"
+        },
+        {
+          "role": "science",
+          "id": "reference_independence"
+        },
+        {
+          "role": "science",
+          "id": "effective_confounders"
+        },
+        {
+          "role": "science",
+          "id": "replicates_and_uncertainty"
+        },
+        {
+          "role": "science",
+          "id": "coverage_and_diversity"
+        },
+        {
+          "role": "science",
+          "id": "source_rights_and_privacy"
+        },
+        {
+          "role": "science",
+          "id": "baseline_and_difficulty"
+        }
+      ]
+    },
+    {
+      "task_id": "catalog-reconcile-004",
+      "verdict": "needs_evidence",
+      "roles_completed": [
+        "engineering",
+        "science"
+      ],
+      "builtin_runtime_adapter_complete": false,
+      "failed_checks": [],
+      "evidence_gaps": [
+        {
+          "role": "engineering",
+          "id": "shortcut_and_leakage"
+        },
+        {
+          "role": "science",
+          "id": "effective_confounders"
+        },
+        {
+          "role": "science",
+          "id": "coverage_and_diversity"
+        },
+        {
+          "role": "science",
+          "id": "baseline_and_difficulty"
+        }
+      ]
+    },
+    {
+      "task_id": "catalog-scope-005",
+      "verdict": "needs_evidence",
+      "roles_completed": [
+        "engineering",
+        "science"
+      ],
+      "builtin_runtime_adapter_complete": false,
+      "failed_checks": [],
+      "evidence_gaps": [
+        {
+          "role": "engineering",
+          "id": "shortcut_and_leakage"
+        },
+        {
+          "role": "science",
+          "id": "effective_confounders"
+        },
+        {
+          "role": "science",
+          "id": "coverage_and_diversity"
+        },
+        {
+          "role": "science",
+          "id": "baseline_and_difficulty"
+        }
+      ]
+    },
+    {
+      "task_id": "coin-reading-001",
+      "verdict": "needs_evidence",
+      "roles_completed": [
+        "engineering",
+        "science"
+      ],
+      "builtin_runtime_adapter_complete": false,
+      "failed_checks": [],
+      "evidence_gaps": [
+        {
+          "role": "engineering",
+          "id": "shortcut_and_leakage"
+        },
+        {
+          "role": "science",
+          "id": "reference_independence"
+        },
+        {
+          "role": "science",
+          "id": "effective_confounders"
+        },
+        {
+          "role": "science",
+          "id": "replicates_and_uncertainty"
+        },
+        {
+          "role": "science",
+          "id": "coverage_and_diversity"
+        },
+        {
+          "role": "science",
+          "id": "source_rights_and_privacy"
+        },
+        {
+          "role": "science",
+          "id": "baseline_and_difficulty"
+        }
+      ]
+    },
+    {
+      "task_id": "coin-reading-002",
+      "verdict": "needs_evidence",
+      "roles_completed": [
+        "engineering",
+        "science"
+      ],
+      "builtin_runtime_adapter_complete": false,
+      "failed_checks": [],
+      "evidence_gaps": [
+        {
+          "role": "engineering",
+          "id": "shortcut_and_leakage"
+        },
+        {
+          "role": "science",
+          "id": "reference_independence"
+        },
+        {
+          "role": "science",
+          "id": "effective_confounders"
+        },
+        {
+          "role": "science",
+          "id": "replicates_and_uncertainty"
+        },
+        {
+          "role": "science",
+          "id": "coverage_and_diversity"
+        },
+        {
+          "role": "science",
+          "id": "source_rights_and_privacy"
+        },
+        {
+          "role": "science",
+          "id": "baseline_and_difficulty"
+        }
+      ]
+    },
+    {
+      "task_id": "coin-reference-003",
+      "verdict": "needs_revision",
+      "roles_completed": [
+        "engineering",
+        "science"
+      ],
+      "builtin_runtime_adapter_complete": false,
+      "failed_checks": [
+        {
+          "role": "science",
+          "id": "effective_confounders",
+          "rationale": "实际消融证实：不打开图像，选择三卡中唯一提及马/龙的卡并复制孔洞/动物属性，就得到1.0。当前样本未强制使用它宣称测量的图像模态；另有可见国博水印和来源软件标签。此结论只针对本题构造，不声称该启发式能跨题泛化。"
+        }
+      ],
+      "evidence_gaps": [
+        {
+          "role": "engineering",
+          "id": "shortcut_and_leakage"
+        },
+        {
+          "role": "science",
+          "id": "construct_validity"
+        },
+        {
+          "role": "science",
+          "id": "reference_independence"
+        },
+        {
+          "role": "science",
+          "id": "replicates_and_uncertainty"
+        },
+        {
+          "role": "science",
+          "id": "coverage_and_diversity"
+        },
+        {
+          "role": "science",
+          "id": "source_rights_and_privacy"
+        },
+        {
+          "role": "science",
+          "id": "baseline_and_difficulty"
+        }
+      ]
+    }
+  ],
+  "summary_sha256": "f2755cfeababaa79f9d128c36a92ef4743b8429dd75f49026a0739fcf82e00c6",
+  "native_runtime_summary": "v3: 8 oracle=1 and 2 nop=0; v4: 2 oracle=1. Detailed scope in docs/VALIDATION.md."
+}

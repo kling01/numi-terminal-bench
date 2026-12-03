@@ -1,0 +1,39 @@
+{
+  "task_id": "TSK-20261204-323",
+  "reservation_id": "RSV-20261204-a3a263bcd4bd",
+  "verified_at": "2026-12-03T20:31:13.157823+00:00",
+  "live_requests_made": 0,
+  "real_credential_helper_invoked": false,
+  "checks": [
+    {
+      "command": "python3 -m py_compile reports/harbor_gpt62/TSK-20261204-323/proxy/budget_proxy.py",
+      "exit_code": 0
+    },
+    {
+      "command": "python3 reports/harbor_gpt62/TSK-20261204-323/proxy/test_budget_proxy.py",
+      "exit_code": 0,
+      "tests": 11
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -p 'test_*.py'",
+      "exit_code": 0,
+      "tests": 34
+    }
+  ],
+  "frozen_limits": {
+    "per_trial": 4,
+    "total": 8,
+    "output_tokens_per_request": 2048,
+    "effort": "low",
+    "request_deadline_seconds": 90,
+    "received_total_token_stop": 30000,
+    "upstream_retries": 0
+  },
+  "source_sha256": {
+    "budget_proxy.py": "b1a6801499cedccab61bb33732960370cf575e3082b5c2bc33c32a00c7226969",
+    "test_budget_proxy.py": "187cae5d310d58356395aa4ad0071b33781f59315610e824d0c448b1d6a8262c",
+    "codex.toml": "14f98ced5ca5e273f83f2531161b9b32884f52af6aa0415afd188a125cc0ba6d",
+    "README.md": "cfdf07b46d0c44f76bb191529e5cb5160523bfdf2711f975e8d9e75426eb3adf"
+  },
+  "live_compatibility": "not yet tested; runtime owner must inspect actual Harbor and proxy receipts"
+}

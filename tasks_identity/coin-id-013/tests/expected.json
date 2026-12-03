@@ -1,0 +1,12 @@
+{
+  "coin_type": {
+    "accepted": [
+      "保大元宝",
+      "保大元寶"
+    ],
+    "allowed_types": [
+      "string"
+    ],
+    "weight": 1.0
+  }
+}
