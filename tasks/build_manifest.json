@@ -1,0 +1,95 @@
+{
+  "generator": "guwanbench-build-tasks-v1",
+  "base_image": "python:3.11.9-slim-bookworm@sha256:8fb099199b9f2d70342674bd9dbccd3ed03a258f26bbd1d556822c6dfc60c317",
+  "network_profile": "public-agent",
+  "tasks": [
+    {
+      "id": "coin-reading-001",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735"
+        }
+      ]
+    },
+    {
+      "id": "coin-reading-002",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "5905be0ecf17e700b0329677e4a9139a298e7c7cc78825e9db6841a1a9ef5d27"
+        }
+      ]
+    },
+    {
+      "id": "coin-reference-003",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "56c869f5f91945af11b41acf0f05f05795cdc27c7f55cde1cbfd840e2e0d82ae"
+        }
+      ]
+    },
+    {
+      "id": "catalog-reconcile-004",
+      "modality": "text",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": []
+    },
+    {
+      "id": "catalog-scope-005",
+      "modality": "text",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": []
+    },
+    {
+      "id": "auction-evidence-006",
+      "modality": "text",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": []
+    },
+    {
+      "id": "auth-visual-007",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "a_side_1.jpg",
+          "sha256": "c4269829d368771c0c762947b142c1f9c1a7b942c12b1d1a3c5ca13fda84309c"
+        },
+        {
+          "filename": "a_side_2.jpg",
+          "sha256": "3f6c4136270b87b76dc2bc53254c4459cb07121d9c232564ab68500d5fd4155c"
+        },
+        {
+          "filename": "b_side_1.jpg",
+          "sha256": "a46e21b6addcd0ec73125b4a793329633aaec344d9a306b0963a5809e320ded2"
+        },
+        {
+          "filename": "b_side_2.jpg",
+          "sha256": "fa56ff9a7e4c08b4a6b9f397b35720af13c2779956964c504906e8f959b886a6"
+        }
+      ]
+    },
+    {
+      "id": "auth-measurement-008",
+      "modality": "text",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": []
+    }
+  ]
+}

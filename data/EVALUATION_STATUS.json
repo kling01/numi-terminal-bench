@@ -1,0 +1,13 @@
+{
+  "checked_date": "2026-12-04",
+  "release_stage": "development_prototype",
+  "model_ranking_ready": false,
+  "default_claude_pilot": ["coin-reading-001", "auth-visual-007"],
+  "diagnostic_only_exclude_from_performance_aggregation": {
+    "coin-reference-003": "Independent audit found a reference-card-only answer reaching 1.0 without the image; visual necessity is not established.",
+    "auction-evidence-006": "Independent audit found an instruction-only answer reaching 1.0 without the auction and certificate materials; evidence-use necessity is not established."
+  },
+  "remaining_tasks": "Eligible only for development smoke trials, pending expert review, task-level model calibration, sufficient coverage, and rights decisions.",
+  "interpretation": "All eight tasks are executable engineering fixtures with real sources. Executability and oracle success do not qualify them as eight scientifically validated benchmark items.",
+  "raw_audit_location": "Private audit snapshot TSK-20261204-320/v2; do not redistribute local third-party images bundled in that snapshot."
+}

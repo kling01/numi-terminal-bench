@@ -1,0 +1,39 @@
+{
+  "specimen_weight_g": {
+    "accepted": [
+      6.1
+    ],
+    "weight": 0.3,
+    "allowed_types": [
+      "number"
+    ]
+  },
+  "specimen_diameter_cm": {
+    "accepted": [
+      2.7
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "number"
+    ]
+  },
+  "weight_scope": {
+    "accepted": [
+      "specimen"
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "mint_location_from_findspot_alone": {
+    "accepted": [
+      null
+    ],
+    "weight": 0.3,
+    "allowed_types": [
+      "string",
+      "null"
+    ]
+  }
+}

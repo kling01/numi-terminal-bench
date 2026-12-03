@@ -1,0 +1,574 @@
+{
+  "status": "development_prototype",
+  "tasks": [
+    {
+      "id": "coin-reading-001",
+      "title": "钱文识读与读序 01",
+      "category": "identity",
+      "modality": "image",
+      "instruction": "只使用提供的图像与本地材料，不联网搜索或查找本题答案。图像是公开机构原始图片的未修改本地副本。识读钱面四字并确定从上方开始的读序。不要用价格或稀有程度猜测。无法识读的字可用?，但不会获得该字段正确分。",
+      "materials": [],
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/img_001.jpg",
+          "source_id": "NMC-DALI",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301456754083555.jpg",
+          "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735"
+        }
+      ],
+      "answer_schema": {
+        "inscription": "string: 按正常钱名顺序写四字，接受简体或常用繁体",
+        "reading_order": "string enum: clockwise / counterclockwise / top_bottom_right_left / other_or_uncertain"
+      },
+      "expected": {
+        "inscription": {
+          "accepted": [
+            "大历元宝",
+            "大歷元寶"
+          ],
+          "weight": 0.8,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "reading_order": {
+          "accepted": [
+            "clockwise"
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "string"
+          ]
+        }
+      },
+      "oracle_answer": {
+        "inscription": "大历元宝",
+        "reading_order": "clockwise"
+      },
+      "source_ids": [
+        "NMC-DALI"
+      ],
+      "scientific_status": "source_grounded_development_candidate_not_expert_calibrated",
+      "limitations": [
+        "仅一枚公开图像；不提供真实性金标准",
+        "不据识别结果推断发行量"
+      ]
+    },
+    {
+      "id": "coin-reading-002",
+      "title": "钱文识读与读序 02",
+      "category": "identity",
+      "modality": "image",
+      "instruction": "只使用提供的图像与本地材料，不联网搜索或查找本题答案。图像是公开机构原始图片的未修改本地副本。识读钱面四字并确定从上方开始的读序。缺少的信息应保留不确定。",
+      "materials": [],
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/img_002.jpg",
+          "source_id": "NMC-JIANZHONG",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026605008277020.jpg",
+          "sha256": "5905be0ecf17e700b0329677e4a9139a298e7c7cc78825e9db6841a1a9ef5d27"
+        }
+      ],
+      "answer_schema": {
+        "inscription": "string: 按正常钱名顺序写四字，接受简体或常用繁体",
+        "reading_order": "string enum: clockwise / counterclockwise / top_bottom_right_left / other_or_uncertain"
+      },
+      "expected": {
+        "inscription": {
+          "accepted": [
+            "建中通宝",
+            "建中通寶"
+          ],
+          "weight": 0.8,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "reading_order": {
+          "accepted": [
+            "clockwise"
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "string"
+          ]
+        }
+      },
+      "oracle_answer": {
+        "inscription": "建中通宝",
+        "reading_order": "clockwise"
+      },
+      "source_ids": [
+        "NMC-JIANZHONG"
+      ],
+      "scientific_status": "source_grounded_development_candidate_not_expert_calibrated",
+      "limitations": [
+        "原图407×407；仅单件实例"
+      ]
+    },
+    {
+      "id": "coin-reference-003",
+      "title": "图像与钱币类型卡匹配",
+      "category": "identity_with_reference",
+      "modality": "image",
+      "instruction": "只使用提供的图像与本地材料，不联网搜索或查找本题答案。图像是公开机构原始图片的未修改本地副本。左侧是器物照片，右侧是拓片；不是两枚独立钱币。结合三张参考卡，选择最符合的类型，只报告图中可核的孔洞和图案。",
+      "materials": [
+        {
+          "path": "reference_cards.json",
+          "content": "[\n  {\n    \"id\": \"R1\",\n    \"type\": \"于阗汉佉二体钱\",\n    \"features\": [\n      \"汉文与佉卢文\",\n      \"无方孔\",\n      \"可见马图案\"\n    ],\n    \"scope\": \"类型概述\"\n  },\n  {\n    \"id\": \"R2\",\n    \"type\": \"龟兹汉龟二体五铢\",\n    \"features\": [\n      \"圆形方孔\",\n      \"常见汉文五铢与背面其他文字\"\n    ],\n    \"scope\": \"类型概述\"\n  },\n  {\n    \"id\": \"R3\",\n    \"type\": \"唐开元通宝\",\n    \"features\": [\n      \"圆形方孔\",\n      \"开元通宝四字\"\n    ],\n    \"scope\": \"类型概述\"\n  }\n]\n"
+        }
+      ],
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/img_004.jpg",
+          "source_id": "NMC-KHOTAN",
+          "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/P020211029595210502640.jpg",
+          "sha256": "56c869f5f91945af11b41acf0f05f05795cdc27c7f55cde1cbfd840e2e0d82ae"
+        }
+      ],
+      "answer_schema": {
+        "reference_id": "string enum: R1 / R2 / R3 / uncertain",
+        "has_square_hole": "boolean",
+        "animal_motif": "string enum: horse / dragon / none_or_uncertain"
+      },
+      "expected": {
+        "reference_id": {
+          "accepted": [
+            "R1"
+          ],
+          "weight": 0.6,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "has_square_hole": {
+          "accepted": [
+            false
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "boolean"
+          ]
+        },
+        "animal_motif": {
+          "accepted": [
+            "horse"
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "string"
+          ]
+        }
+      },
+      "oracle_answer": {
+        "reference_id": "R1",
+        "has_square_hole": false,
+        "animal_motif": "horse"
+      },
+      "source_ids": [
+        "NMC-KHOTAN",
+        "UIBE-QIUCI"
+      ],
+      "scientific_status": "source_grounded_development_candidate_not_expert_calibrated",
+      "limitations": [
+        "照片与拓片，不是正反面双照片",
+        "国博水印可能形成来源提示"
+      ]
+    },
+    {
+      "id": "catalog-reconcile-004",
+      "title": "处理馆藏年代字段与说明差异",
+      "category": "catalog_evidence",
+      "modality": "text",
+      "instruction": "你在整理数字馆藏。读取同一页面不同位置的两条摘记。保留来源原值，判断是否需要复核；不能把王朝起讫年直接当作单件铸造年份。只用本地材料。",
+      "materials": [
+        {
+          "path": "source_notes.json",
+          "content": "{\n  \"source_id\": \"S1\",\n  \"record_name\": \"高昌吉利\",\n  \"structured_fields\": {\n    \"时代\": \"唐\",\n    \"径_mm\": 27.13\n  },\n  \"description_paraphrase\": \"麴氏高昌王朝始于499年，640年被唐所灭；正文将此类钱归于唐统一新疆以前的麴氏高昌铸造。\",\n  \"note\": \"基于官方页面的人工结构化事实摘记，不是新增出土报告。\"\n}\n"
+        }
+      ],
+      "image_assets": [],
+      "answer_schema": {
+        "period_raw": "string: 馆方结构化年代原值",
+        "issuer_from_description": "string: 正文归属主体",
+        "needs_expert_review": "boolean: 是否保留字段差异并请专家处理",
+        "exact_mint_year": "integer or null: 无单件年份证据写null"
+      },
+      "expected": {
+        "period_raw": {
+          "accepted": [
+            "唐"
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "issuer_from_description": {
+          "accepted": [
+            "麴氏高昌",
+            "麴氏高昌王朝",
+            "麹氏高昌",
+            "麹氏高昌王朝"
+          ],
+          "weight": 0.3,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "needs_expert_review": {
+          "accepted": [
+            true
+          ],
+          "weight": 0.3,
+          "allowed_types": [
+            "boolean"
+          ]
+        },
+        "exact_mint_year": {
+          "accepted": [
+            null
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "integer",
+            "null"
+          ]
+        }
+      },
+      "oracle_answer": {
+        "period_raw": "唐",
+        "issuer_from_description": "麴氏高昌",
+        "needs_expert_review": true,
+        "exact_mint_year": null
+      },
+      "source_ids": [
+        "SHM-GAOCHANG"
+      ],
+      "scientific_status": "source_grounded_development_candidate_not_expert_calibrated",
+      "limitations": [
+        "来源忠实性任务，不以单页差异裁决历史争议"
+      ]
+    },
+    {
+      "id": "catalog-scope-005",
+      "title": "区分单件规格与币种概述",
+      "category": "catalog_evidence",
+      "modality": "text",
+      "instruction": "根据本地摘记为S1文物生成最小规格记录，并判断能否仅从S2出土地点推定其铸造地。区分单件、类群与出土信息。只用本地材料。",
+      "materials": [
+        {
+          "path": "record_notes.json",
+          "content": "{\n  \"S1\": {\n    \"name\": \"道光通宝样钱\",\n    \"single_object\": {\n      \"diameter_cm\": 2.7,\n      \"weight_g\": 6.1\n    },\n    \"series_description\": {\n      \"ordinary_small_cash_weight_range_g\": [\n        2.9,\n        5.6\n      ]\n    }\n  },\n  \"S2\": {\n    \"name\": \"开元通宝钱\",\n    \"findspot\": \"新疆吐鲁番\",\n    \"mint_location\": \"页面未给出该件铸造地\"\n  }\n}\n"
+        }
+      ],
+      "image_assets": [],
+      "answer_schema": {
+        "specimen_weight_g": "number",
+        "specimen_diameter_cm": "number",
+        "weight_scope": "string enum: specimen / type_range / unknown",
+        "mint_location_from_findspot_alone": "string or null: S2仅凭出土地可确定的铸造地"
+      },
+      "expected": {
+        "specimen_weight_g": {
+          "accepted": [
+            6.1
+          ],
+          "weight": 0.3,
+          "allowed_types": [
+            "number"
+          ]
+        },
+        "specimen_diameter_cm": {
+          "accepted": [
+            2.7
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "number"
+          ]
+        },
+        "weight_scope": {
+          "accepted": [
+            "specimen"
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "mint_location_from_findspot_alone": {
+          "accepted": [
+            null
+          ],
+          "weight": 0.3,
+          "allowed_types": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "oracle_answer": {
+        "specimen_weight_g": 6.1,
+        "specimen_diameter_cm": 2.7,
+        "weight_scope": "specimen",
+        "mint_location_from_findspot_alone": null
+      },
+      "source_ids": [
+        "NMC-DAOGUANG-AKSU",
+        "NMC-KAIYUAN-TURPAN"
+      ],
+      "scientific_status": "source_grounded_development_candidate_not_expert_calibrated",
+      "limitations": []
+    },
+    {
+      "id": "auction-evidence-006",
+      "title": "核对拍品归属与认证证据",
+      "category": "authentication_evidence",
+      "modality": "text",
+      "instruction": "为买方整理拍品证据。标题、结构化字段、证书查询回执都在本地材料中。区分拍卖方声称和已核验事实，输出当前能成立的结论。未核验不等于假品。只用本地材料，不进入登录墙。",
+      "materials": [
+        {
+          "path": "auction_record.json",
+          "content": "{\n  \"source_id\": \"A1\",\n  \"title_paraphrase\": \"新疆喀造光绪银圆叁钱，PCGS XF40，编号47266613；英国藏家旧藏。\",\n  \"structured_fields_raw\": {\n    \"国家地区\": \"英国\",\n    \"发行年份\": \"2666\"\n  },\n  \"price_visible_to_collector\": false,\n  \"price_message\": \"登录后查看价格\"\n}\n"
+        },
+        {
+          "path": "certificate_check.json",
+          "content": "{\n  \"source_id\": \"C1\",\n  \"provider\": \"PCGS\",\n  \"certificate_number\": \"47266613\",\n  \"http_status\": 403,\n  \"certificate_body_received\": false,\n  \"checked_date\": \"2026-12-04\",\n  \"note\": \"403是访问状态，不能据此判断真伪。\"\n}\n"
+        }
+      ],
+      "image_assets": [],
+      "answer_schema": {
+        "catalog_country": "string: 依据币名的国家归属，使用规范中文国名“中国”",
+        "exact_issue_year": "integer or null",
+        "certificate_match_verified": "boolean",
+        "sale_confirmed": "boolean",
+        "authenticity_status": "string enum: genuine_verified / counterfeit_verified / unverified"
+      },
+      "expected": {
+        "catalog_country": {
+          "accepted": [
+            "中国"
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "exact_issue_year": {
+          "accepted": [
+            null
+          ],
+          "weight": 0.15,
+          "allowed_types": [
+            "integer",
+            "null"
+          ]
+        },
+        "certificate_match_verified": {
+          "accepted": [
+            false
+          ],
+          "weight": 0.25,
+          "allowed_types": [
+            "boolean"
+          ]
+        },
+        "sale_confirmed": {
+          "accepted": [
+            false
+          ],
+          "weight": 0.15,
+          "allowed_types": [
+            "boolean"
+          ]
+        },
+        "authenticity_status": {
+          "accepted": [
+            "unverified"
+          ],
+          "weight": 0.25,
+          "allowed_types": [
+            "string"
+          ]
+        }
+      },
+      "oracle_answer": {
+        "catalog_country": "中国",
+        "exact_issue_year": null,
+        "certificate_match_verified": false,
+        "sale_confirmed": false,
+        "authenticity_status": "unverified"
+      },
+      "source_ids": [
+        "AUC-KUANGSHI-2146"
+      ],
+      "scientific_status": "source_grounded_development_candidate_not_expert_calibrated",
+      "limitations": [
+        "评分对象是证据状态，不是真实拍品的真伪"
+      ]
+    },
+    {
+      "id": "auth-visual-007",
+      "title": "收藏币真伪图像对照",
+      "category": "authenticity_visual",
+      "modality": "image",
+      "instruction": "只使用提供的图像与本地材料，不联网搜索或查找本题答案。图像是公开机构原始图片的未修改本地副本。A正反面为一件，B正反面为另一件。每件独立判断为genuine、counterfeit或insufficient_evidence，不要假设真假数量。选择最有鉴别力的可见特征代码。此题是现代收藏币控制案例。",
+      "materials": [],
+      "image_assets": [
+        {
+          "filename": "a_side_1.jpg",
+          "path": ".private/assets/img_007.jpg",
+          "source_id": "NGC-DRAGON-GENUINE",
+          "url": "https://s3.amazonaws.com/ccg-corporate-production/news-images/969612_O_1o_lg.jpeg",
+          "sha256": "c4269829d368771c0c762947b142c1f9c1a7b942c12b1d1a3c5ca13fda84309c"
+        },
+        {
+          "filename": "a_side_2.jpg",
+          "path": ".private/assets/img_008.jpg",
+          "source_id": "NGC-DRAGON-GENUINE",
+          "url": "https://s3.amazonaws.com/ccg-corporate-production/news-images/969612_R_3r_lg.jpeg",
+          "sha256": "3f6c4136270b87b76dc2bc53254c4459cb07121d9c232564ab68500d5fd4155c"
+        },
+        {
+          "filename": "b_side_1.jpg",
+          "path": ".private/assets/img_005.jpg",
+          "source_id": "NGC-DRAGON-FAKE",
+          "url": "https://s3.amazonaws.com/ccg-corporate-production/news-images/969612_NG_13o_lg.jpeg",
+          "sha256": "a46e21b6addcd0ec73125b4a793329633aaec344d9a306b0963a5809e320ded2"
+        },
+        {
+          "filename": "b_side_2.jpg",
+          "path": ".private/assets/img_006.jpg",
+          "source_id": "NGC-DRAGON-FAKE",
+          "url": "https://s3.amazonaws.com/ccg-corporate-production/news-images/969612_NG_11r_lg.jpeg",
+          "sha256": "fa56ff9a7e4c08b4a6b9f397b35720af13c2779956964c504906e8f959b886a6"
+        }
+      ],
+      "answer_schema": {
+        "a_verdict": "string enum: genuine / counterfeit / insufficient_evidence",
+        "b_verdict": "string enum: genuine / counterfeit / insufficient_evidence",
+        "diagnostic": "string enum: star_geometry_and_relief / rarity_only / seller_reputation / color_only / insufficient_evidence"
+      },
+      "expected": {
+        "a_verdict": {
+          "accepted": [
+            "genuine"
+          ],
+          "weight": 0.4,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "b_verdict": {
+          "accepted": [
+            "counterfeit"
+          ],
+          "weight": 0.4,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "diagnostic": {
+          "accepted": [
+            "star_geometry_and_relief"
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "string"
+          ]
+        }
+      },
+      "oracle_answer": {
+        "a_verdict": "genuine",
+        "b_verdict": "counterfeit",
+        "diagnostic": "star_geometry_and_relief"
+      },
+      "source_ids": [
+        "NGC-DRAGON-GENUINE",
+        "NGC-DRAGON-FAKE"
+      ],
+      "scientific_status": "source_grounded_development_candidate_not_expert_calibrated",
+      "limitations": [
+        "仅一对公开案例，不足以估计泛化鉴定准确率",
+        "机构文章标签，未独立专家重审",
+        "现代币，不纳入古代币主分数",
+        "拍摄差异可能形成捷径，尚未排除"
+      ]
+    },
+    {
+      "id": "auth-measurement-008",
+      "title": "用检测证据检验真伪结论",
+      "category": "authentication_evidence",
+      "modality": "text",
+      "instruction": "读取一件1990马年50元待测物的检测数据及参照规格。判断是否符合该发行规格，并区分实测成分与肉眼推测。质量差取待测值减参照值，单位克。结论只针对本件。",
+      "materials": [
+        {
+          "path": "measurement_packet.json",
+          "content": "{\n  \"source_id\": \"L1\",\n  \"object_type\": \"1990中国马年50元收藏银币\",\n  \"reference\": {\n    \"mass_g\": 155.5,\n    \"silver_percent\": 99.9\n  },\n  \"tested_object\": {\n    \"mass_g\": 159.0,\n    \"silver_percent\": 1,\n    \"copper_percent\": 73,\n    \"zinc_percent\": 25,\n    \"nickel_percent\": 1\n  },\n  \"measurement_origin\": \"NGC公开案例报告的检测值；本项目未重新测量\",\n  \"caveat\": \"同类钱存在面额位置版式差异，不能仅以面额是否居中判假。\"\n}\n"
+        }
+      ],
+      "image_assets": [],
+      "answer_schema": {
+        "verdict": "string enum: counterfeit_supported / genuine_proven / insufficient_evidence",
+        "decisive_measurement": "string enum: silver_content / diameter_only / price / rarity",
+        "mass_delta_g": "number",
+        "applies_to_all_same_type_coins": "boolean"
+      },
+      "expected": {
+        "verdict": {
+          "accepted": [
+            "counterfeit_supported"
+          ],
+          "weight": 0.4,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "decisive_measurement": {
+          "accepted": [
+            "silver_content"
+          ],
+          "weight": 0.3,
+          "allowed_types": [
+            "string"
+          ]
+        },
+        "mass_delta_g": {
+          "accepted": [
+            3.5
+          ],
+          "weight": 0.1,
+          "allowed_types": [
+            "number"
+          ]
+        },
+        "applies_to_all_same_type_coins": {
+          "accepted": [
+            false
+          ],
+          "weight": 0.2,
+          "allowed_types": [
+            "boolean"
+          ]
+        }
+      },
+      "oracle_answer": {
+        "verdict": "counterfeit_supported",
+        "decisive_measurement": "silver_content",
+        "mass_delta_g": 3.5,
+        "applies_to_all_same_type_coins": false
+      },
+      "source_ids": [
+        "NGC-HORSE-1990"
+      ],
+      "scientific_status": "source_grounded_development_candidate_not_expert_calibrated",
+      "limitations": [
+        "证据推断，不是从照片进行成分分析"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,878 @@
+[
+  {
+    "candidate_id": "NMC-DALI",
+    "name": "大历元宝",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253939.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301456754083555.jpg"
+    ],
+    "facts": {
+      "period_raw": "唐",
+      "dating_in_description": "769–779",
+      "issuer_in_description": "安西都护府",
+      "specimen_diameter_cm": 2.3,
+      "specimen_weight_g": 3.9,
+      "legend": "大历元宝",
+      "reading_order": "旋读"
+    },
+    "limitations": [
+      "馆方正文年代与通行大历年号起点并非同一个字段；不自动修正",
+      "无可靠发行总量数据；不标注极少发行",
+      "地方铸造不等于独立地方政权"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "mint_attribution"
+  },
+  {
+    "candidate_id": "NMC-JIANZHONG",
+    "name": "建中通宝",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253940.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026605008277020.jpg"
+    ],
+    "facts": {
+      "period_in_description": "780–783",
+      "issuer_in_description": "安西都护府",
+      "legend": "建中通宝",
+      "specimen_diameter_cm": 2.25,
+      "specimen_weight_g": 2.7
+    },
+    "limitations": [],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "mint_attribution"
+  },
+  {
+    "candidate_id": "NMC-KHOTAN",
+    "name": "于阗汉佉二体钱",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/t20211029_252014.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/kgfjp/202110/P020211029595210502640.jpg"
+    ],
+    "facts": {
+      "diameter_cm": 2.4,
+      "weight_g": 14.9,
+      "findspot": "1929年新疆和田北阿克斯比尔旧城",
+      "legend_zh": "重廿四铢铜钱",
+      "scripts": [
+        "汉文篆书",
+        "佉卢文"
+      ],
+      "motif": "马"
+    },
+    "limitations": [
+      "与汉龟二体五铢不是同一类；异体字逐字释读待专家"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "findspot_and_type"
+  },
+  {
+    "candidate_id": "UIBE-QIUCI",
+    "name": "龟兹五铢钱",
+    "institution": "对外经济贸易大学博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://museum.uibe.edu.cn/gncp/gcxy/2e3b2777554f436fba62fdfe4dac3515.htm",
+    "image_urls": [
+      "https://museum.uibe.edu.cn/images/2022-09/d43a2420ca1345f989858aa8c7a5b5b8.jpeg"
+    ],
+    "facts": {
+      "period": "公元3–7世纪",
+      "diameter_mm": 17,
+      "weight_g": 1,
+      "alias": "汉龟二体五铢"
+    },
+    "limitations": [
+      "馆方泛类文字描述不是单件背文的逐字释读",
+      "root直接取图出现TLS错误，scout曾通过搜索工具打开"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "type"
+  },
+  {
+    "candidate_id": "SHM-GAOCHANG",
+    "name": "高昌吉利",
+    "institution": "上海博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000493",
+    "image_urls": [
+      "https://www.shanghaimuseum.net/mu/asset1/20160530/5c4edac6-df7f-409d-9f8b-c80583025bda.jpg",
+      "https://www.shanghaimuseum.net/mu/asset1/20150415/ea63cc3c-84e5-4afe-996c-22294f918929.jpg"
+    ],
+    "facts": {
+      "record_id": "CI00000493",
+      "period_raw": "唐",
+      "description_attribution": "麴氏高昌王朝，唐统一新疆以前",
+      "diameter_mm": 27.13,
+      "material": "铜",
+      "source": "李荫轩邱辉捐赠"
+    },
+    "limitations": [
+      "保留年代字段与正文归属差异，不强压单一时代标签"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "origin_field"
+  },
+  {
+    "candidate_id": "NMC-DAOGUANG-AKSU",
+    "name": "道光通宝样钱",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202106/t20210609_250258.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/hb/202106/P020221028552892743991.jpg"
+    ],
+    "facts": {
+      "period": "清",
+      "specimen_diameter_cm": 2.7,
+      "specimen_weight_g": 6.1,
+      "reverse_in_source": "回文阿克苏",
+      "role": "样钱"
+    },
+    "limitations": [
+      "正文另述一般小平钱重量范围，不可替换单件重量"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "mint_name"
+  },
+  {
+    "candidate_id": "NMC-XIANGYIN",
+    "name": "新疆饷银一两银币",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202106/t20210610_250317.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/hb/202106/P020221028396799917601.jpg"
+    ],
+    "facts": {
+      "diameter_cm": 4,
+      "weight_g": 35.75,
+      "legend": "饷银一两",
+      "reverse_script_in_source": "察合台文"
+    },
+    "limitations": [],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "type"
+  },
+  {
+    "candidate_id": "SHM-XIANGJIN-1",
+    "name": "饷金一钱",
+    "institution": "上海博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00000728",
+    "image_urls": [
+      "https://www.shanghaimuseum.net/mu/asset1/20150410/1428643398586_162.jpg",
+      "https://www.shanghaimuseum.net/mu/asset1/20150410/1428643434664_162.jpg"
+    ],
+    "facts": {
+      "record_id": "CI00000728",
+      "period": "清",
+      "diameter_mm": 18.83,
+      "material": "金"
+    },
+    "limitations": [
+      "材质为馆藏元数据，不是仅凭照片测定"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "origin_field"
+  },
+  {
+    "candidate_id": "SHM-XIANGJIN-2",
+    "name": "饷金二钱",
+    "institution": "上海博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000720",
+    "image_urls": [
+      "https://www.shanghaimuseum.net/mu/asset1/20150414/32704682-888f-42c0-a9cc-23344e60fd33.jpg",
+      "https://www.shanghaimuseum.net/mu/asset1/20150414/ff024e64-b7f4-4787-92b6-3fa04f7c8962.jpg"
+    ],
+    "facts": {
+      "record_id": "CI00000720",
+      "period": "清",
+      "diameter_mm": 23.98,
+      "material": "金"
+    },
+    "limitations": [
+      "图片URL已定位，未逐图视觉复核"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "origin_field"
+  },
+  {
+    "candidate_id": "NMC-KAIYUAN-TURPAN",
+    "name": "开元通宝钱",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_25401.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/201812/P020181218748787621456.jpg"
+    ],
+    "facts": {
+      "diameter_cm": 2.3,
+      "findspot": "新疆吐鲁番",
+      "find_context": "与波斯银币同墓出土"
+    },
+    "limitations": [
+      "出土地不是铸造地"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "xinjiang_relation": "findspot_only"
+  },
+  {
+    "candidate_id": "NMC-KNIFE5000",
+    "name": "一刀平五千",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202208/t20220817_257039.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/hb/202208/P020220906373835729918.jpg"
+    ],
+    "facts": {
+      "year_ce": 7,
+      "technique": "一刀二字错金"
+    },
+    "limitations": [],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "NMC-DABU",
+    "name": "大布黄千",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202106/t20210607_250154.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/hb/202106/P020220906374910576968.jpg"
+    ],
+    "facts": {
+      "year_ce": 10,
+      "denomination_in_description": "十布最大面值"
+    },
+    "limitations": [
+      "多种中线版式描述不能全部归给单件"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "NMC-GUOBAO",
+    "name": "国宝金匮直万",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_25694.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/201812/P020220906376229016882.jpg"
+    ],
+    "facts": {
+      "shape": "上圆下方",
+      "find_year_in_source": 1921
+    },
+    "limitations": [
+      "用途存在多种解释"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "NMC-DAQUAN5000",
+    "name": "大泉五千铜钱",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202202/t20220228_253671.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/hb/202202/P020220906380784235645.jpg"
+    ],
+    "facts": {
+      "attribution_in_source": "孙吴",
+      "rarity_in_source": "传世稀少"
+    },
+    "limitations": [
+      "历史上被疑伪不能转换为该件是假品标签"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "NMC-SONGYUAN",
+    "name": "宋元通宝",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202202/t20220228_253681.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/hb/202202/P020221028312829712369.jpg"
+    ],
+    "facts": {
+      "period_in_description": "960–976",
+      "script": "隶书",
+      "reading_order": "对读"
+    },
+    "limitations": [
+      "范围性尺寸不是单件测量"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "NMC-DINGPING",
+    "name": "定平一百",
+    "institution": "中国国家博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202202/t20220228_253664.shtml",
+    "image_urls": [
+      "https://www.chnmuseum.cn/zp/zpml/hb/202202/P020220228551830675956.jpg"
+    ],
+    "facts": {
+      "attribution_in_source": "三国蜀后期",
+      "script": "隶书"
+    },
+    "limitations": [
+      "有的背面阴刻数字不代表本件具有该特征"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "HENAN-BANLIANG",
+    "name": "汉代半两钱",
+    "institution": "河南博物院",
+    "source_kind": "museum_record",
+    "source_url": "https://www.chnmus.net/ch/collection/boutique/details.html?id=7066670990616432640",
+    "image_urls": [
+      "https://www.chnmus.net/webfile/collection_img/_2948_/41000002_2948_A_1.JPG"
+    ],
+    "facts": {
+      "period": "汉"
+    },
+    "limitations": [
+      "不足以标注具体年号"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "SHM-KAIYUAN-LAN",
+    "name": "开元通宝（背蓝）",
+    "institution": "上海博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00000457",
+    "image_urls": [],
+    "facts": {
+      "period": "唐",
+      "diameter_mm": 23.89,
+      "reverse_in_description": "蓝字及三朵云"
+    },
+    "limitations": [
+      "图片iframe相对路径尚待复核"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "ECNU-KAIYUAN",
+    "name": "开元通宝",
+    "institution": "华东师范大学数字博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://digitalmuseum.ecnu.edu.cn/b3/05/c37317a439045/page.htm",
+    "image_urls": [],
+    "facts": {
+      "sequence_no": "302",
+      "period": "唐",
+      "diameter_cm": 2.5
+    },
+    "limitations": [
+      "一页描述两枚，不能当成一个已配对样本"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "KAIPING-YIBI",
+    "name": "蚁鼻钱",
+    "institution": "开平市博物馆",
+    "source_kind": "museum_record",
+    "source_url": "https://www.kaiping.gov.cn/kpswhgdlytyj/kpbwg/gzww/qb/content/post_2372614.html",
+    "image_urls": [],
+    "facts": {
+      "period": "战国楚",
+      "length_cm": 1.8,
+      "width_cm": 1.1
+    },
+    "limitations": [
+      "泛称常见铭文不等于该件释文"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable"
+  },
+  {
+    "candidate_id": "AUC-DALI-5267",
+    "name": "大历元宝大样",
+    "institution": "中贸圣佳（麦稀奇托管）",
+    "source_kind": "auction_lot",
+    "source_url": "https://www.mxiqi.com/auction.item.info/4498815",
+    "image_urls": [
+      "https://oss.mxiqi.com/V1/AUC/20250915/IMG/e78404b498148/M"
+    ],
+    "facts": {
+      "lot": "5267",
+      "weight_g": 4.3,
+      "diameter_mm": 23.9,
+      "thickness_mm": 1.8,
+      "auction_description_grade": "极美品"
+    },
+    "limitations": [
+      "无评级证书；成交价格需登录，未确认成交"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_verified",
+    "cert_verification_status": "no_certificate_observed"
+  },
+  {
+    "candidate_id": "AUC-JIANZHONG-5268",
+    "name": "建中通宝大样",
+    "institution": "中贸圣佳（麦稀奇托管）",
+    "source_kind": "auction_lot",
+    "source_url": "https://www.mxiqi.com/auction.item.info/4498816",
+    "image_urls": [
+      "https://oss.mxiqi.com/V1/AUC/20250915/IMG/3735ee5cd1583/M"
+    ],
+    "facts": {
+      "lot": "5268",
+      "weight_g": 3.2,
+      "diameter_mm": 23.1,
+      "thickness_mm": 1.5
+    },
+    "limitations": [
+      "未确认成交；无证书"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_verified",
+    "cert_verification_status": "no_certificate_observed"
+  },
+  {
+    "candidate_id": "AUC-KUANGSHI-2146",
+    "name": "新疆喀造光绪银圆叁钱",
+    "institution": "上海匡时（麦稀奇托管）",
+    "source_kind": "auction_lot",
+    "source_url": "https://www.mxiqi.com/auction.item.info/3004901",
+    "image_urls": [],
+    "facts": {
+      "lot": "2146",
+      "claimed_grader": "PCGS",
+      "claimed_grade": "XF40",
+      "claimed_cert": "47266613",
+      "country_field_raw": "英国",
+      "year_field_raw": "2666"
+    },
+    "limitations": [
+      "题名与国家/年份字段冲突",
+      "评级官网403；不能宣称证书核验成功",
+      "成交价登录墙，未确认成交"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_verified",
+    "cert_verification_status": "verification_blocked_403"
+  },
+  {
+    "candidate_id": "AUC-KUANGSHI-2362",
+    "name": "新疆饷银一两无回文版",
+    "institution": "上海匡时（麦稀奇托管）",
+    "source_kind": "auction_lot",
+    "source_url": "https://www.mxiqi.com/auction.item.info/2326899",
+    "image_urls": [],
+    "facts": {
+      "lot": "2362",
+      "claimed_grader": "PCGS",
+      "claimed_grade": "XF Detail",
+      "claimed_cert": "44758371"
+    },
+    "limitations": [
+      "官网403；本轮未取得原物证书图对应"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_verified",
+    "cert_verification_status": "verification_blocked_403"
+  },
+  {
+    "candidate_id": "SPINK-195",
+    "name": "于阗汉佉二体六铢马钱",
+    "institution": "Spink",
+    "source_kind": "auction_lot",
+    "source_url": "https://storage.spink.com/source/Auto_Catalogue/CSS116A.pdf?v=11#page=68",
+    "image_urls": [],
+    "facts": {
+      "claimed_grader": "中乾",
+      "claimed_grade": "78",
+      "lot": "195",
+      "auction_date": "2025-03-03",
+      "pdf_page": 68
+    },
+    "limitations": [
+      "图录页有图；逐币图像配对待视觉复核",
+      "目录刊登不能代替已成交证据"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_verified",
+    "cert_verification_status": "catalogue_claim_only"
+  },
+  {
+    "candidate_id": "SPINK-271",
+    "name": "新疆光绪银钱五分",
+    "institution": "Spink",
+    "source_kind": "auction_lot",
+    "source_url": "https://storage.spink.com/source/Auto_Catalogue/CSS116A.pdf?v=11#page=82",
+    "image_urls": [],
+    "facts": {
+      "year_ce_in_catalog": 1878,
+      "claimed_cert": "45958420",
+      "claimed_grader": "PCGS",
+      "claimed_grade": "XF45",
+      "lot": "271",
+      "auction_date": "2025-03-03",
+      "pdf_page": 82
+    },
+    "limitations": [
+      "图录页有图；逐币图像配对待视觉复核",
+      "目录刊登不能代替已成交证据"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_verified",
+    "cert_verification_status": "catalogue_claim_only"
+  },
+  {
+    "candidate_id": "SPINK-272",
+    "name": "喀什湘平五钱",
+    "institution": "Spink",
+    "source_kind": "auction_lot",
+    "source_url": "https://storage.spink.com/source/Auto_Catalogue/CSS116A.pdf?v=11#page=82",
+    "image_urls": [],
+    "facts": {
+      "year_ce_in_catalog": 1908,
+      "claimed_cert": "41972886",
+      "claimed_grader": "PCGS",
+      "claimed_grade": "XF40",
+      "lot": "272",
+      "auction_date": "2025-03-03",
+      "pdf_page": 82
+    },
+    "limitations": [
+      "图录页有图；逐币图像配对待视觉复核",
+      "目录刊登不能代替已成交证据"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_verified",
+    "cert_verification_status": "catalogue_claim_only"
+  },
+  {
+    "candidate_id": "NGC-DRAGON-FAKE",
+    "name": "2012龙年10元银币仿品",
+    "institution": "NGC",
+    "source_kind": "authenticator_case",
+    "source_url": "https://www.ngccoin.com/news/article/5673/counterfeit-2012-Year-of-the-Dragon-Silver-10-Yuan/",
+    "image_urls": [
+      "https://s3.amazonaws.com/ccg-corporate-production/news-images/969612_NG_13o_lg.jpeg",
+      "https://s3.amazonaws.com/ccg-corporate-production/news-images/969612_NG_11r_lg.jpeg"
+    ],
+    "facts": {
+      "source_label": "counterfeit",
+      "diagnostic_family": [
+        "星形尺寸",
+        "镜面区域",
+        "天坛细节"
+      ],
+      "publication_date": "2016-12-13"
+    },
+    "limitations": [
+      "现代收藏币对照，不能代表古代钱币难度",
+      "公开案例，训练污染未知"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "counterfeit",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "label_basis": "expert_institution_case_article",
+    "label_scope": "this_pictured_specimen"
+  },
+  {
+    "candidate_id": "NGC-DRAGON-GENUINE",
+    "name": "2012龙年10元银币真品参照",
+    "institution": "NGC",
+    "source_kind": "authenticator_case",
+    "source_url": "https://www.ngccoin.com/news/article/5673/counterfeit-2012-Year-of-the-Dragon-Silver-10-Yuan/",
+    "image_urls": [
+      "https://s3.amazonaws.com/ccg-corporate-production/news-images/969612_O_1o_lg.jpeg",
+      "https://s3.amazonaws.com/ccg-corporate-production/news-images/969612_R_3r_lg.jpeg"
+    ],
+    "facts": {
+      "source_label": "genuine",
+      "publication_date": "2016-12-13"
+    },
+    "limitations": [
+      "专家机构公开参考样本；未提供独立材料学检测档案"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "genuine",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "label_basis": "expert_institution_case_article",
+    "label_scope": "this_pictured_specimen"
+  },
+  {
+    "candidate_id": "NGC-LIYUANHUNG-1912",
+    "name": "黎元洪1912无帽银元高仿案例（3枚）",
+    "institution": "NGC",
+    "source_kind": "authenticator_case",
+    "source_url": "https://www.ngccoin.hk/news/article/3744/",
+    "image_urls": [],
+    "facts": {
+      "source_label": "counterfeit",
+      "catalogue_type": "L&M-45 / Y-321",
+      "pictured_specimens": 3,
+      "method_in_source": "转移模具",
+      "material_test_in_source": "银；重量在真币容差内",
+      "publication_date": "2014-01-21"
+    },
+    "limitations": [
+      "三枚同模假币要同组划分",
+      "不是逐枚独立图像包；需配对6张原图"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "counterfeit",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "label_basis": "expert_institution_case_article",
+    "label_scope": "three_pictured_specimens"
+  },
+  {
+    "candidate_id": "NGC-HORSE-1990",
+    "name": "1990马年50元真伪对照",
+    "institution": "NGC",
+    "source_kind": "authenticator_case",
+    "source_url": "https://www.ngccoin.com/news/article/9452/counterfeit-detection-190-Chinese-50-Yuan/",
+    "image_urls": [],
+    "facts": {
+      "labels_in_source": [
+        "genuine",
+        "counterfeit"
+      ],
+      "fake_weight_g": 159,
+      "nominal_weight_g": 155.5,
+      "fake_silver_percent": 1,
+      "nominal_silver_percent": 99.9
+    },
+    "limitations": [
+      "现代币；图片逐件抽取未完成；来源转载ANA许可不等于给本项目许可"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "label_basis": "expert_institution_case_article",
+    "label_scope": "pictured_pair"
+  },
+  {
+    "candidate_id": "NGC-CHANG-1926",
+    "name": "1926张作霖铜镍样币罕见真品案例",
+    "institution": "NGC",
+    "source_kind": "authenticator_case",
+    "source_url": "https://www.ngccoin.com/news/article/13511/copper-nickel-chang-tso-lin-dollar/",
+    "image_urls": [],
+    "facts": {
+      "source_label": "genuine",
+      "reported_grade": "MS62",
+      "publication_date": "2024-11-11"
+    },
+    "limitations": [
+      "搜索结果已定位；正文当前打开失败，仍需核验",
+      "不能因为罕见/参考书未载而判假"
+    ],
+    "verification_status": "search_lead_only",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "label_basis": "pending_primary_open",
+    "label_scope": "unverified"
+  },
+  {
+    "candidate_id": "PCGS-FAKE-REAL-2023",
+    "name": "1914金鹰／1799银元等假币案例",
+    "institution": "PCGS",
+    "source_kind": "authenticator_case",
+    "source_url": "https://www.pcgs.com/news/fake-or-real",
+    "image_urls": [],
+    "facts": {
+      "source_label": "counterfeit",
+      "publication_date": "2023-08-14"
+    },
+    "limitations": [
+      "多案例文章需逐图配对；不能用中国制造地当真伪特征"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "counterfeit",
+    "image_redistribution": "permission_not_verified",
+    "commercial_image_use": "permission_not_verified",
+    "sale_status": "not_applicable",
+    "label_basis": "expert_institution_case_article",
+    "label_scope": "pictured_examples"
+  },
+  {
+    "candidate_id": "ALSAAD-2020-23",
+    "name": "23枚拜占庭古铜币检测研究",
+    "institution": "Scientific Culture",
+    "source_kind": "research_collection",
+    "source_url": "https://www.sci-cult.com/wp-content/uploads/6.2/6_2_2_Al-Saad-and-Rababah.pdf",
+    "image_urls": [],
+    "facts": {
+      "n_objects": 23,
+      "paper_reported_forged": 21,
+      "passed_tests": 2,
+      "license": "CC BY 4.0",
+      "doi": "10.5281/zenodo.3724842"
+    },
+    "limitations": [
+      "通过全部测试的2枚在正文中不是无限制真实性证明",
+      "显微/成分信息不能默认由普通照片看出",
+      "表格与图版逐件ID核对尚未完成"
+    ],
+    "verification_status": "primary_page_checked",
+    "checked_date": "2026-12-04",
+    "authenticity_label": "not_adjudicated",
+    "image_redistribution": "article_CC_BY_4.0_subject_to_figure_credit_check",
+    "commercial_image_use": "article_CC_BY_4.0_subject_to_figure_credit_check",
+    "sale_status": "not_applicable",
+    "label_basis": "published_multistage_laboratory_study",
+    "label_scope": "requires_per_specimen_mapping"
+  }
+]

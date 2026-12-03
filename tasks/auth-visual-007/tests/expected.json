@@ -1,0 +1,29 @@
+{
+  "a_verdict": {
+    "accepted": [
+      "genuine"
+    ],
+    "weight": 0.4,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "b_verdict": {
+    "accepted": [
+      "counterfeit"
+    ],
+    "weight": 0.4,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "diagnostic": {
+    "accepted": [
+      "star_geometry_and_relief"
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "string"
+    ]
+  }
+}

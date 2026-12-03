@@ -1,0 +1,21 @@
+{
+  "inscription": {
+    "accepted": [
+      "建中通宝",
+      "建中通寶"
+    ],
+    "weight": 0.8,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "reading_order": {
+    "accepted": [
+      "clockwise"
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "string"
+    ]
+  }
+}

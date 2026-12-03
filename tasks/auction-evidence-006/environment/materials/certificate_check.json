@@ -1,0 +1,9 @@
+{
+  "source_id": "C1",
+  "provider": "PCGS",
+  "certificate_number": "47266613",
+  "http_status": 403,
+  "certificate_body_received": false,
+  "checked_date": "2026-12-04",
+  "note": "403是访问状态，不能据此判断真伪。"
+}

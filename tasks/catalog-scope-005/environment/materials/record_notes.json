@@ -1,0 +1,20 @@
+{
+  "S1": {
+    "name": "道光通宝样钱",
+    "single_object": {
+      "diameter_cm": 2.7,
+      "weight_g": 6.1
+    },
+    "series_description": {
+      "ordinary_small_cash_weight_range_g": [
+        2.9,
+        5.6
+      ]
+    }
+  },
+  "S2": {
+    "name": "开元通宝钱",
+    "findspot": "新疆吐鲁番",
+    "mint_location": "页面未给出该件铸造地"
+  }
+}

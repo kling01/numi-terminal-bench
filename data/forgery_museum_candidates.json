@@ -1,0 +1,679 @@
+{
+  "schema_version": "1.0",
+  "checked_at_utc": "2026-12-03T19:28:15.645263+00:00",
+  "status": "source_candidates_not_frozen_evaluation_data",
+  "scope": "Chinese objects in museum collections; forgery labels and item-level image rights",
+  "policy_notes": [
+    "Museum labels are attributed research evidence, not independent authentication by this project.",
+    "Metadata CC0 and image CC0 must be checked separately.",
+    "Modern antiquities forgery, archaizing forgery, historical circulation counterfeit, modern replica, and unresolved authenticity are distinct categories.",
+    "Open image rights do not make a label evaluation-ready. All entries have evaluation_ready=false.",
+    "No images were downloaded and no model API was called in this lane. Raw snapshots remain local under .private."
+  ],
+  "records": [
+    {
+      "source_id": "met61401",
+      "institution": "The Metropolitan Museum of Art",
+      "accession_number": "22.141.14",
+      "title": "Mirror in a vaguely ancient style",
+      "culture": "China",
+      "medium": "Bronze",
+      "record_url": "https://www.metmuseum.org/art/collection/search/61401",
+      "metadata_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/61401",
+      "access_status": "official_record_and_item_api_verified",
+      "forgery_class": "archaizing_forgery_date_uncertain",
+      "label_evidence": {
+        "type": "explicit_museum_classification_or_description",
+        "summary": "Museum description identifies a forgery from incongruous imagery and a bogus inscription.",
+        "url": "https://www.metmuseum.org/art/collection/search/61401"
+      },
+      "displayed_date": "uncertain date",
+      "actual_manufacture_date": {
+        "status": "uncertain_range_stated_by_museum",
+        "value": "Ming dynasty to 19th century"
+      },
+      "notes": [
+        "Do not label this a 20th-century modern forgery."
+      ],
+      "images": [
+        {
+          "media_id": "LC-22_141_14.jpg",
+          "url": "https://images.metmuseum.org/CRDImages/as/original/LC-22_141_14.jpg",
+          "rights": "Public Domain",
+          "redistribution_eligible": true,
+          "rights_evidence_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/61401",
+          "rights_evidence_fields": {
+            "isPublicDomain": true,
+            "primaryImage_present": true
+          },
+          "rights_notes": "Item page explicitly marks the image Public Domain.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/met61401.source",
+          "sha256": "db58983607f9d49f8b236d4f87780b7634f2087ac6cb954877bbbe4a72e4ddef",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "open_image_label_candidate",
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "met61751",
+      "institution": "The Metropolitan Museum of Art",
+      "accession_number": "59.150.1",
+      "title": "Head",
+      "culture": "China",
+      "medium": "Earthenware",
+      "record_url": "https://www.metmuseum.org/art/collection/search/61751",
+      "metadata_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/61751",
+      "access_status": "official_record_and_item_api_verified",
+      "forgery_class": "modern_antiquities_forgery",
+      "label_evidence": {
+        "type": "explicit_museum_classification_or_description",
+        "summary": "Museum period field explicitly identifies a modern forgery in Six Dynasties style.",
+        "url": "https://www.metmuseum.org/art/collection/search/61751"
+      },
+      "displayed_date": "20th century",
+      "actual_manufacture_date": {
+        "status": "museum_stated",
+        "value": "20th century"
+      },
+      "notes": [
+        "Keep imitated period separate from actual manufacture date."
+      ],
+      "images": [
+        {
+          "media_id": null,
+          "url": null,
+          "rights": "not_public_domain_in_item_api",
+          "redistribution_eligible": false,
+          "rights_evidence_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/61751",
+          "rights_evidence_fields": {
+            "isPublicDomain": false,
+            "primaryImage_present": false
+          },
+          "rights_notes": "API flag is false and primary image fields are empty; page does not offer image download.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/met61751.source",
+          "sha256": "5ad2879156e0d272f023e5ae3756ac70995f59d016471ca62328e8bcf5e60171",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "label_candidate_image_permission_needed",
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "met48350",
+      "institution": "The Metropolitan Museum of Art",
+      "accession_number": "50.61.12",
+      "title": "Vessel (Hu) with birds and animals",
+      "culture": "China",
+      "medium": "Earthenware",
+      "record_url": "https://www.metmuseum.org/art/collection/search/48350",
+      "metadata_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48350",
+      "access_status": "official_record_and_item_api_verified",
+      "forgery_class": "modern_antiquities_forgery",
+      "label_evidence": {
+        "type": "explicit_museum_classification_or_description",
+        "summary": "Museum description explicitly identifies a forgery combining Warring States and Han prototypes.",
+        "url": "https://www.metmuseum.org/art/collection/search/48350"
+      },
+      "displayed_date": "early 20th century",
+      "actual_manufacture_date": {
+        "status": "museum_stated",
+        "value": "early 20th century"
+      },
+      "notes": [
+        "Site-wide Open Access text does not license this particular image."
+      ],
+      "images": [
+        {
+          "media_id": null,
+          "url": null,
+          "rights": "not_public_domain_in_item_api",
+          "redistribution_eligible": false,
+          "rights_evidence_url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/48350",
+          "rights_evidence_fields": {
+            "isPublicDomain": false,
+            "primaryImage_present": false
+          },
+          "rights_notes": "API flag is false and primary image fields are empty; page does not offer image download.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/met48350.source",
+          "sha256": "5fce5585bff59a6aebc58ed1fc124787b4a7e727ff3b4e5196b04facc6008f0c",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "label_candidate_image_permission_needed",
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_fsc-m-82",
+      "institution": "Smithsonian National Museum of Asian Art",
+      "accession_number": "FSC-M-82",
+      "title": "Dragon",
+      "culture": "China",
+      "medium": "Bronze with silver and gold inlay",
+      "record_url": "https://asia-archive.si.edu/object/FSC-M-82/",
+      "metadata_url": "https://ids.si.edu/ids/manifest/FS-8458_12",
+      "access_status": "official_archive_record_and_item_iiif_verified",
+      "forgery_class": "modern_antiquities_forgery",
+      "label_evidence": {
+        "type": "explicit_museum_classification_or_description",
+        "summary": "Museum period field identifies a 20th-century forgery in Warring States to Han style.",
+        "url": "https://asia-archive.si.edu/object/FSC-M-82/",
+        "iiif_topic_forgery": true
+      },
+      "displayed_date": "20th century forgery in the syle of Warring States period-Han dynasty (ca. 480 BCE-220 CE)",
+      "actual_manufacture_date": {
+        "status": "museum_stated",
+        "value": "20th century"
+      },
+      "notes": [],
+      "images": [
+        {
+          "media_id": "FS-8458_12",
+          "url": "https://ids.si.edu/ids/iiif/FS-8458_12/full/full/0/default.jpg",
+          "width": 5120,
+          "height": 3755,
+          "rights": "Usage Conditions Apply",
+          "redistribution_eligible": false,
+          "rights_evidence_url": "https://asia-archive.si.edu/object/FSC-M-82/",
+          "rights_evidence_fields": {
+            "html_selector": "dl#Usage > dt.UsageTitle",
+            "active_usage_title": "SI Usage Statement",
+            "active_usage_explicitly_refers_to_this_image": true,
+            "iiif_license": "https://www.si.edu/termsofuse",
+            "iiif_metadata_usage": [
+              "Not determined"
+            ]
+          },
+          "rights_notes": "Image rights are determined by the active item Usage section. Neither the generic IIIF license URL nor Metadata Usage alone proves CC0 image rights. Hidden popup templates are excluded.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/si_dragon_archive.source",
+          "sha256": "7de6580afe5dbc9d84c3c4cfacb78a2650d9f4ae21ec1b4bc586eeb55e38a3aa",
+          "publicly_bundled": false
+        },
+        {
+          "path": ".private/forgery_sources/manifest_dragon.source",
+          "sha256": "eb0e9344356bfef7ff7d3aaed92c264e6815a15ffb3297a7d24ac0350fbddc71",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "label_candidate_image_permission_needed",
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_s2012_9_246",
+      "institution": "Smithsonian National Museum of Asian Art",
+      "accession_number": "S2012.9.246",
+      "title": "Tube (cong)",
+      "culture": "China",
+      "medium": "Jade?",
+      "record_url": "https://asia-archive.si.edu/object/S2012.9.246/",
+      "metadata_url": "https://ids.si.edu/ids/manifest/FS-7642_36",
+      "access_status": "official_archive_record_and_item_iiif_verified",
+      "forgery_class": "modern_antiquities_forgery",
+      "label_evidence": {
+        "type": "explicit_museum_classification_or_description",
+        "summary": "Museum period field identifies a 20th-century forgery in Shang style.",
+        "url": "https://asia-archive.si.edu/object/S2012.9.246/",
+        "iiif_topic_forgery": true
+      },
+      "displayed_date": "20th century forgery in the style of the Shang dynasty (ca. 1600- 1050 BCE)",
+      "actual_manufacture_date": {
+        "status": "museum_stated",
+        "value": "20th century"
+      },
+      "notes": [
+        "Retain the question mark in the original medium field.",
+        "Image is only 192 by 158 pixels."
+      ],
+      "images": [
+        {
+          "media_id": "FS-7642_36",
+          "url": "https://ids.si.edu/ids/iiif/FS-7642_36/full/full/0/default.jpg",
+          "width": 192,
+          "height": 158,
+          "rights": "Usage Conditions Apply",
+          "redistribution_eligible": false,
+          "rights_evidence_url": "https://asia-archive.si.edu/object/S2012.9.246/",
+          "rights_evidence_fields": {
+            "html_selector": "dl#Usage > dt.UsageTitle",
+            "active_usage_title": "SI Usage Statement",
+            "active_usage_explicitly_refers_to_this_image": true,
+            "iiif_license": "https://www.si.edu/termsofuse",
+            "iiif_metadata_usage": [
+              "Usage conditions apply"
+            ]
+          },
+          "rights_notes": "Image rights are determined by the active item Usage section. Neither the generic IIIF license URL nor Metadata Usage alone proves CC0 image rights. Hidden popup templates are excluded.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/si_cong_archive.source",
+          "sha256": "d34f3e56006f3d4ce8f2cd94cf5fa85c4671d807775777707600d65bdc451ce9",
+          "publicly_bundled": false
+        },
+        {
+          "path": ".private/forgery_sources/manifest_cong.source",
+          "sha256": "4658e4f6c80b29734ae61ea73b3d5ae267170831d9601a2068bc16914175f6ed",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "label_candidate_image_permission_needed",
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_fsc-p-23",
+      "institution": "Smithsonian National Museum of Asian Art",
+      "accession_number": "FSC-P-23",
+      "title": "One of the so-called \"Hui Hsien black figures\" (forgery)",
+      "culture": "China",
+      "medium": null,
+      "record_url": "https://asia-archive.si.edu/object/FSC-P-23/",
+      "metadata_url": "https://ids.si.edu/ids/manifest/FS-FSC-P-23",
+      "access_status": "official_archive_record_and_item_iiif_verified",
+      "forgery_class": "modern_antiquities_forgery",
+      "label_evidence": {
+        "type": "explicit_museum_title",
+        "summary": "Museum title explicitly includes forgery; date is early 20th century.",
+        "url": "https://asia-archive.si.edu/object/FSC-P-23/",
+        "iiif_topic_forgery": true
+      },
+      "displayed_date": "early 20th century",
+      "actual_manufacture_date": {
+        "status": "museum_stated",
+        "value": "early 20th century"
+      },
+      "notes": [
+        "Museum cites Gettens on true and false vermilion on early Chinese ceramics; cited paper not independently read."
+      ],
+      "images": [
+        {
+          "media_id": "FS-FSC-P-23",
+          "url": "https://ids.si.edu/ids/iiif/FS-FSC-P-23/full/full/0/default.jpg",
+          "width": 2124,
+          "height": 2880,
+          "rights": "Usage Conditions Apply",
+          "redistribution_eligible": false,
+          "rights_evidence_url": "https://asia-archive.si.edu/object/FSC-P-23/",
+          "rights_evidence_fields": {
+            "html_selector": "dl#Usage > dt.UsageTitle",
+            "active_usage_title": "SI Usage Statement",
+            "active_usage_explicitly_refers_to_this_image": true,
+            "iiif_license": "https://www.si.edu/termsofuse",
+            "iiif_metadata_usage": [
+              "Not determined"
+            ]
+          },
+          "rights_notes": "Image rights are determined by the active item Usage section. Neither the generic IIIF license URL nor Metadata Usage alone proves CC0 image rights. Hidden popup templates are excluded.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/si_black.source",
+          "sha256": "d5c5922409bbf691b491c7595434bd7474a8595d1cd45eb481c6672285588143",
+          "publicly_bundled": false
+        },
+        {
+          "path": ".private/forgery_sources/manifest_black.source",
+          "sha256": "fc521ea8de6d0e3464533cfd48a8361d0fbdcaab21feee1af7a4f77b79f2b296",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "label_candidate_image_permission_needed",
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_f1910_13",
+      "institution": "Smithsonian National Museum of Asian Art",
+      "accession_number": "F1910.13",
+      "title": "Circular plaque with Buddhist trinity on obverse and brief inscription on reverse",
+      "culture": "China",
+      "medium": "Stone",
+      "record_url": "https://asia-archive.si.edu/object/F1910.13/",
+      "metadata_url": "https://ids.si.edu/ids/manifest/FS-7423_18",
+      "access_status": "official_archive_record_and_item_iiif_verified",
+      "forgery_class": "museum_forgery_topic_actual_date_unresolved",
+      "label_evidence": {
+        "type": "museum_forgery_topic_plus_listed_reference",
+        "summary": "Museum and IIIF topic fields include forgery; museum lists a scholarly study of Chinese Buddhist sculpture forgeries.",
+        "url": "https://asia-archive.si.edu/object/F1910.13/",
+        "iiif_topic_forgery": true
+      },
+      "displayed_date": "Dated 500 CE",
+      "actual_manufacture_date": {
+        "status": "unresolved",
+        "value": null
+      },
+      "notes": [
+        "Dated 500 CE must not be assumed to be the actual manufacture date of the forgery.",
+        "Listed reference: Chang Qing, Genuine or Forged: Methods of Identifying Forgeries of Chinese Buddhist Sculptures, vol. 36, p. 103, fig. 21. Not independently read."
+      ],
+      "images": [
+        {
+          "media_id": "FS-7423_18",
+          "url": "https://ids.si.edu/ids/iiif/FS-7423_18/full/full/0/default.jpg",
+          "width": 3222,
+          "height": 3520,
+          "rights": "CC0-1.0",
+          "redistribution_eligible": true,
+          "rights_evidence_url": "https://asia-archive.si.edu/object/F1910.13/",
+          "rights_evidence_fields": {
+            "html_selector": "dl#Usage > dt.UsageTitle",
+            "active_usage_title": "CC0 - Creative Commons (CC0 1.0)",
+            "active_usage_explicitly_refers_to_this_image": true,
+            "iiif_license": "https://www.si.edu/termsofuse",
+            "iiif_metadata_usage": [
+              "CC0"
+            ]
+          },
+          "rights_notes": "Image rights are determined by the active item Usage section. Neither the generic IIIF license URL nor Metadata Usage alone proves CC0 image rights. Hidden popup templates are excluded.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/si_plaque.source",
+          "sha256": "3087c72ed4304e0fb114d1c1aee963ce79e1b213bacafbe9b5b2daf83ccc6423",
+          "publicly_bundled": false
+        },
+        {
+          "path": ".private/forgery_sources/manifest_plaque.source",
+          "sha256": "eb00b98dd9f2974c1fb0a5c771602e15a1fb22453dec0e21de9d0f7488f05236",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "open_image_needs_label_adjudication",
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_f1914_3",
+      "institution": "Smithsonian National Museum of Asian Art",
+      "accession_number": "F1914.3",
+      "title": "Buddhist trinity",
+      "culture": "China",
+      "medium": "Stone",
+      "record_url": "https://asia-archive.si.edu/object/F1914.3/",
+      "metadata_url": "https://ids.si.edu/ids/manifest/FS-7756_29",
+      "access_status": "official_archive_record_and_item_iiif_verified",
+      "forgery_class": "museum_forgery_topic_actual_date_unresolved",
+      "label_evidence": {
+        "type": "museum_forgery_topic",
+        "summary": "Museum and IIIF topic fields include forgery.",
+        "url": "https://asia-archive.si.edu/object/F1914.3/",
+        "iiif_topic_forgery": true
+      },
+      "displayed_date": "Dated 550 CE",
+      "actual_manufacture_date": {
+        "status": "unresolved",
+        "value": null
+      },
+      "notes": [
+        "Meaning of Dated 550 CE and actual manufacture date require expert adjudication."
+      ],
+      "images": [
+        {
+          "media_id": "FS-7756_29",
+          "url": "https://ids.si.edu/ids/iiif/FS-7756_29/full/full/0/default.jpg",
+          "width": 3840,
+          "height": 5120,
+          "rights": "CC0-1.0",
+          "redistribution_eligible": true,
+          "rights_evidence_url": "https://asia-archive.si.edu/object/F1914.3/",
+          "rights_evidence_fields": {
+            "html_selector": "dl#Usage > dt.UsageTitle",
+            "active_usage_title": "CC0 - Creative Commons (CC0 1.0)",
+            "active_usage_explicitly_refers_to_this_image": true,
+            "iiif_license": "https://www.si.edu/termsofuse",
+            "iiif_metadata_usage": [
+              "CC0"
+            ]
+          },
+          "rights_notes": "Image rights are determined by the active item Usage section. Neither the generic IIIF license URL nor Metadata Usage alone proves CC0 image rights. Hidden popup templates are excluded.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/si_trinity.source",
+          "sha256": "0ff99051a66daa8122aab6f97dd92951e631a5f4ac6ef5a899c3355f025eb6a8",
+          "publicly_bundled": false
+        },
+        {
+          "path": ".private/forgery_sources/manifest_trinity.source",
+          "sha256": "68234122b3f0d765ef05f95463c1459e51bd09a67d6c5e8218b55eba224cc56a",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "open_image_needs_label_adjudication",
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_f1909_93",
+      "institution": "Smithsonian National Museum of Asian Art",
+      "accession_number": "F1909.93",
+      "title": "Standing bodhisattva",
+      "culture": "China",
+      "medium": "Stone",
+      "record_url": "https://asia-archive.si.edu/object/F1909.93/",
+      "metadata_url": "https://ids.si.edu/ids/manifest/FS-7734_04",
+      "access_status": "official_archive_record_and_item_iiif_verified",
+      "forgery_class": "museum_forgery_topic_actual_date_unresolved",
+      "label_evidence": {
+        "type": "museum_forgery_topic",
+        "summary": "Museum and IIIF topic fields include forgery.",
+        "url": "https://asia-archive.si.edu/object/F1909.93/",
+        "iiif_topic_forgery": true
+      },
+      "displayed_date": "550-577",
+      "actual_manufacture_date": {
+        "status": "unresolved",
+        "value": null
+      },
+      "notes": [
+        "Source lists Northern Wei and 550-577, whereas its Northern Wei topic gives 386-534. Preserve this internal inconsistency.",
+        "Do not infer the actual manufacture date from the displayed date."
+      ],
+      "images": [
+        {
+          "media_id": "FS-7734_04",
+          "url": "https://ids.si.edu/ids/iiif/FS-7734_04/full/full/0/default.jpg",
+          "width": 3293,
+          "height": 4160,
+          "rights": "CC0-1.0",
+          "redistribution_eligible": true,
+          "rights_evidence_url": "https://asia-archive.si.edu/object/F1909.93/",
+          "rights_evidence_fields": {
+            "html_selector": "dl#Usage > dt.UsageTitle",
+            "active_usage_title": "CC0 - Creative Commons (CC0 1.0)",
+            "active_usage_explicitly_refers_to_this_image": true,
+            "iiif_license": "https://www.si.edu/termsofuse",
+            "iiif_metadata_usage": [
+              "CC0"
+            ]
+          },
+          "rights_notes": "Image rights are determined by the active item Usage section. Neither the generic IIIF license URL nor Metadata Usage alone proves CC0 image rights. Hidden popup templates are excluded.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/si_bodhi.source",
+          "sha256": "70545989447b6f5a9c613c445049b84239e2a2edf5951a2249dffb157ed6bf44",
+          "publicly_bundled": false
+        },
+        {
+          "path": ".private/forgery_sources/manifest_bodhi.source",
+          "sha256": "74b454a18ba0a97ecca1668e36882548f2348dfc6631d53035eaa5baf2addad0",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "open_image_needs_label_adjudication",
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_f1909_289",
+      "institution": "Smithsonian National Museum of Asian Art",
+      "accession_number": "F1909.289",
+      "title": "Buddhist tablet: standing figure in high relief; right hand missing",
+      "culture": "China",
+      "medium": "Stone",
+      "record_url": "https://asia-archive.si.edu/object/F1909.289/",
+      "metadata_url": "https://ids.si.edu/ids/manifest/FS-8535_11",
+      "access_status": "official_archive_record_and_item_iiif_verified",
+      "forgery_class": "catalogued_period_object_comparator",
+      "label_evidence": {
+        "type": "catalogued_period_object_without_forgery_topic",
+        "summary": "This specific record has no forgery topic. Absence of that topic is not independent authentication.",
+        "url": "https://asia-archive.si.edu/object/F1909.289/",
+        "iiif_topic_forgery": false
+      },
+      "displayed_date": "Dated 551 CE",
+      "actual_manufacture_date": {
+        "status": "catalogue_date_not_independently_authenticated",
+        "value": "Dated 551 CE"
+      },
+      "notes": [
+        "Same-museum comparator candidate only; do not mislabel it from adjacent search results."
+      ],
+      "images": [
+        {
+          "media_id": "FS-8535_11",
+          "url": "https://ids.si.edu/ids/iiif/FS-8535_11/full/full/0/default.jpg",
+          "width": 3744,
+          "height": 5760,
+          "rights": "CC0-1.0",
+          "redistribution_eligible": true,
+          "rights_evidence_url": "https://asia-archive.si.edu/object/F1909.289/",
+          "rights_evidence_fields": {
+            "html_selector": "dl#Usage > dt.UsageTitle",
+            "active_usage_title": "CC0 - Creative Commons (CC0 1.0)",
+            "active_usage_explicitly_refers_to_this_image": true,
+            "iiif_license": "https://www.si.edu/termsofuse",
+            "iiif_metadata_usage": [
+              "CC0"
+            ]
+          },
+          "rights_notes": "Image rights are determined by the active item Usage section. Neither the generic IIIF license URL nor Metadata Usage alone proves CC0 image rights. Hidden popup templates are excluded.",
+          "downloaded": false
+        }
+      ],
+      "raw_snapshots": [
+        {
+          "path": ".private/forgery_sources/si_f1909289.source",
+          "sha256": "a30c6e5f23f112258e8be584d0f12eba98e31ba2ba480fa922d6f7dd61d370db",
+          "publicly_bundled": false
+        },
+        {
+          "path": ".private/forgery_sources/manifest_comparator.source",
+          "sha256": "71195cd001c7513e8c3e521ec54c92ef68fad763721185bf915ad3b232a45a57",
+          "publicly_bundled": false
+        }
+      ],
+      "benchmark_status": "open_image_comparator_candidate",
+      "evaluation_ready": false
+    }
+  ],
+  "coin_followup_leads": [
+    {
+      "source_id": "si_nmah_935884",
+      "institution": "Smithsonian National Museum of American History",
+      "record_url": "https://www.si.edu/es/object/forgery-knife-money-china-7-22%3Anmah_935884",
+      "title": "Forgery Knife Money, China, 7 - 22",
+      "forgery_class": "forgery_actual_manufacture_date_unresolved",
+      "evidence": "Official record explicitly identifies a forgery, but the displayed date 7-22 does not establish its actual manufacture date.",
+      "image_rights": "Usage Conditions Apply",
+      "metadata_rights": "CC0",
+      "access_status": "official_indexed_record_read_direct_fetch_failed_403",
+      "image_url": null,
+      "redistribution_eligible": false,
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_nmah_1842335",
+      "institution": "Smithsonian National Museum of American History",
+      "record_url": "https://www.si.edu/es/object/counterfeit-knife-money-china-7-22%3Anmah_1842335",
+      "title": "Counterfeit Knife Money, China, 7 - 22",
+      "forgery_class": "post_antique_forgery",
+      "evidence": "Museum explicitly distinguishes date made: 19th century from date on coin: 7-22.",
+      "image_rights": "Usage Conditions Apply",
+      "metadata_rights": "CC0",
+      "access_status": "official_indexed_record_verified_image_asset_not_resolved",
+      "image_url": null,
+      "redistribution_eligible": false,
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_nmah_1837506",
+      "institution": "Smithsonian National Museum of American History",
+      "record_url": "https://www.si.edu/object/modern-imitation-knife-money-china-7-22%3Anmah_1837506",
+      "title": "Modern Imitation Knife Money, China, 7 - 22",
+      "forgery_class": "modern_imitation_intent_unresolved",
+      "evidence": "Explicit modern imitation; imitation does not itself establish fraudulent intent. Displayed date 7-22 is not treated as manufacture date.",
+      "image_rights": "Usage Conditions Apply",
+      "metadata_rights": "CC0",
+      "access_status": "official_indexed_record_verified_image_asset_not_resolved",
+      "image_url": null,
+      "redistribution_eligible": false,
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "si_nmah_1837503",
+      "institution": "Smithsonian National Museum of American History",
+      "record_url": "https://americanhistory.si.edu/collections/object/nmah_1837503",
+      "title": "Knife Money, China, 7 - 22 (authenticity in question)",
+      "forgery_class": "authenticity_unresolved",
+      "evidence": "Authenticity in question is not a confirmed forgery label.",
+      "image_rights": "Usage Conditions Apply",
+      "metadata_rights": null,
+      "access_status": "official_indexed_record_verified_image_asset_not_resolved",
+      "image_url": null,
+      "redistribution_eligible": false,
+      "evaluation_ready": false
+    },
+    {
+      "source_id": "fitz_238703",
+      "institution": "The Fitzwilliam Museum",
+      "record_url": "https://data.fitzmuseum.cam.ac.uk/id/object/238703",
+      "accession_number": "CM.1454-2015",
+      "title": "Jia Qing Tong Bao",
+      "forgery_class": "contemporary_circulation_counterfeit",
+      "evidence": "Museum entities include Contemporary forgery, with Jia Qing era and Taiyuan. A historical circulation counterfeit can itself be an authentic antique.",
+      "image_rights": "unverified",
+      "metadata_rights": null,
+      "access_status": "official_indexed_record_verified_direct_tls_hostname_error",
+      "image_url": null,
+      "redistribution_eligible": false,
+      "evaluation_ready": false
+    }
+  ],
+  "summary_counts": {
+    "fully_fetched_main_records": 10,
+    "main_records_with_forgery_evidence": 9,
+    "explicit_title_period_or_description_forgery_records": 6,
+    "open_image_forgery_candidates": 4,
+    "open_image_comparators": 1,
+    "coin_followup_leads": 5,
+    "images_downloaded": 0
+  }
+}

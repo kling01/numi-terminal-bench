@@ -1,0 +1,48 @@
+{
+  "catalog_country": {
+    "accepted": [
+      "中国"
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "exact_issue_year": {
+    "accepted": [
+      null
+    ],
+    "weight": 0.15,
+    "allowed_types": [
+      "integer",
+      "null"
+    ]
+  },
+  "certificate_match_verified": {
+    "accepted": [
+      false
+    ],
+    "weight": 0.25,
+    "allowed_types": [
+      "boolean"
+    ]
+  },
+  "sale_confirmed": {
+    "accepted": [
+      false
+    ],
+    "weight": 0.15,
+    "allowed_types": [
+      "boolean"
+    ]
+  },
+  "authenticity_status": {
+    "accepted": [
+      "unverified"
+    ],
+    "weight": 0.25,
+    "allowed_types": [
+      "string"
+    ]
+  }
+}

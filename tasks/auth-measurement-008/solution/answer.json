@@ -1,0 +1,6 @@
+{
+  "verdict": "counterfeit_supported",
+  "decisive_measurement": "silver_content",
+  "mass_delta_g": 3.5,
+  "applies_to_all_same_type_coins": false
+}

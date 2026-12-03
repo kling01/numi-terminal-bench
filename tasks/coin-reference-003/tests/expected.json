@@ -1,0 +1,29 @@
+{
+  "reference_id": {
+    "accepted": [
+      "R1"
+    ],
+    "weight": 0.6,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "has_square_hole": {
+    "accepted": [
+      false
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "boolean"
+    ]
+  },
+  "animal_motif": {
+    "accepted": [
+      "horse"
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "string"
+    ]
+  }
+}

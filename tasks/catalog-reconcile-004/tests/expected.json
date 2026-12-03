@@ -1,0 +1,42 @@
+{
+  "period_raw": {
+    "accepted": [
+      "唐"
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "issuer_from_description": {
+    "accepted": [
+      "麴氏高昌",
+      "麴氏高昌王朝",
+      "麹氏高昌",
+      "麹氏高昌王朝"
+    ],
+    "weight": 0.3,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "needs_expert_review": {
+    "accepted": [
+      true
+    ],
+    "weight": 0.3,
+    "allowed_types": [
+      "boolean"
+    ]
+  },
+  "exact_mint_year": {
+    "accepted": [
+      null
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "integer",
+      "null"
+    ]
+  }
+}

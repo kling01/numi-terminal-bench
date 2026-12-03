@@ -1,0 +1,21 @@
+{
+  "inscription": {
+    "accepted": [
+      "大历元宝",
+      "大歷元寶"
+    ],
+    "weight": 0.8,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "reading_order": {
+    "accepted": [
+      "clockwise"
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "string"
+    ]
+  }
+}

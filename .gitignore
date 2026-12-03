@@ -1,0 +1,22 @@
+# Local credentials, snapshots, research images, and model outputs
+.private/
+inbox/
+reports/
+runs/
+jobs/
+**/__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+.DS_Store
+# Third-party photos must be obtained separately
+**/environment/assets/*
+!**/environment/assets/.gitkeep
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk

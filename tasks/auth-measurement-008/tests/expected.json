@@ -1,0 +1,38 @@
+{
+  "verdict": {
+    "accepted": [
+      "counterfeit_supported"
+    ],
+    "weight": 0.4,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "decisive_measurement": {
+    "accepted": [
+      "silver_content"
+    ],
+    "weight": 0.3,
+    "allowed_types": [
+      "string"
+    ]
+  },
+  "mass_delta_g": {
+    "accepted": [
+      3.5
+    ],
+    "weight": 0.1,
+    "allowed_types": [
+      "number"
+    ]
+  },
+  "applies_to_all_same_type_coins": {
+    "accepted": [
+      false
+    ],
+    "weight": 0.2,
+    "allowed_types": [
+      "boolean"
+    ]
+  }
+}
