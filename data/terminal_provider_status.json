@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-04",
+  "model_identity_basis": "Provider-reported exact returned ID; no independent underlying-model attestation",
+  "main_models": [
+    {
+      "provider": "sidereus",
+      "model": "gpt-6.2-sol",
+      "protocol": "responses",
+      "compatibility": "passed image-plus-tool probe and real Harbor roundtrip"
+    },
+    {
+      "provider": "sidereus",
+      "model": "gpt-6-sol",
+      "protocol": "responses",
+      "compatibility": "passed image-plus-tool probe and real Harbor roundtrip"
+    }
+  ],
+  "unavailable_candidates": [
+    {
+      "provider": "sidereus",
+      "model": "gpt-5.4-mini",
+      "http_status": 400,
+      "reason": "model_not_found; route unsupported with the account"
+    },
+    {
+      "provider": "siliconflow",
+      "model": "Qwen/Qwen3-VL-8B-Instruct",
+      "http_status": 402,
+      "reason": "insufficient balance"
+    },
+    {
+      "provider": "siliconflow",
+      "model": "Qwen/Qwen3-VL-32B-Instruct",
+      "http_status": 402,
+      "reason": "insufficient balance"
+    }
+  ],
+  "other_providers": [
+    {
+      "provider": "openrouter",
+      "inference_attempted": false,
+      "reason": "Discovered key had exhausted its per-key allowance; no limit changes or key substitutions"
+    },
+    {
+      "provider": "openai_next",
+      "inference_attempted": false,
+      "reason": "model inventory endpoint HTTP403"
+    }
+  ],
+  "auxiliary_text_probe": {
+    "model_requested": "deepseek-flash",
+    "model_returned": "deepseek-flash",
+    "api_attempts": 1,
+    "reported_total_tokens": 1842,
+    "http_transport": "successful model response; exact ID matched",
+    "completion_status": "truncated_at_output_token_limit",
+    "completed_critique_available": false,
+    "used_for_benchmark_scoring": false,
+    "explanation": "The reused terminal-agent system prompt conflicted with a text-only no-tools prompt. Output was truncated before a complete final response; no tool request was executed. The response is excluded from review conclusions."
+  },
+  "not_zero_scores": "Unavailable models and the auxiliary text probe are excluded from the main model-score table.",
+  "auxiliary_text_probe_followup": {
+    "api_attempts": 1,
+    "completion_status": "completed_text_response",
+    "finish_reason": "stop",
+    "model_requested": "deepseek-flash",
+    "model_returned": "deepseek-flash",
+    "not_a_benchmark_score": true,
+    "total_tokens": 2011,
+    "protocol_change": "Separate single-call task with standalone text system prompt and no tool definitions; previous truncated attempt retained"
+  }
+}

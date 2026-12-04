@@ -1,0 +1,316 @@
+{
+  "job": "stage2",
+  "disposition": "infrastructure_failure_before_model_dispatch; retained but excluded from model-score denominator; all44 task/model pairs eligible for recovery",
+  "model_http_dispatches": 0,
+  "trials": [
+    {
+      "task_id": "coin-id-022",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-011",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-010",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-009",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-017",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-013",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-022",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-006",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-019",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-002",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-012",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-007",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-001",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-004",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-016",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-018",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-023",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-008",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-005",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-004",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-017",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-015",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-006",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-005",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-023",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-015",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-008",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-019",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-001",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-011",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-012",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-021",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-009",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-014",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-020",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-013",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-002",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-010",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-018",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-007",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-016",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-014",
+      "model": "gpt-6-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-020",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    },
+    {
+      "task_id": "coin-id-021",
+      "model": "gpt-6.2-sol",
+      "exception_type": "EnvironmentStartTimeoutError",
+      "agent_started": false,
+      "response_files": 0
+    }
+  ],
+  "job_result_sha256": "04adc7852f8214a77b3693952ae8fa06eb79ea71b08225af318eb1c3d24e0725"
+}

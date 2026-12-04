@@ -1,0 +1,19 @@
+{
+  "source": "data/terminal_results.json",
+  "source_sha256": "310489156288d6dfe5e4c8c8443f39a4e65953921b224a7dbca01e8123793070",
+  "script": "tools/render_leaderboard.py",
+  "matplotlib_version": "3.9.4",
+  "size_inches": [
+    12,
+    6
+  ],
+  "png_dpi": 200,
+  "transformations": [
+    "Sum binary scores per model; divide by23",
+    "Sort by observed score descending then model ID",
+    "Show all 23 per-task scores without filtering"
+  ],
+  "uncertainty": "None: descriptive finite selected set, one run per model; no population inference",
+  "media": "GitHub and manuscript supplement; no venue-specific compliance claim",
+  "alt_text": "Two horizontal bars show exact-alias success out of23; the grid exposes each scored task. See the adjacent HTML/Markdown table for all values and submitted names."
+}

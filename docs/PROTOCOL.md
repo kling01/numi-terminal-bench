@@ -1,4 +1,6 @@
-# Numi Terminal Bench protocol
+# Research protocol and historical v0.2.1 condition
+
+**Current executed protocol:** [version 0.3.0 open-internet terminal evaluation](TERMINAL_EVALUATION.md). This document retains the research design and historical v0.2.1 conditions. Current results are in the [terminal pilot table](LEADERBOARD.md).
 
 Updated 2026-12-04. This is a development protocol, not an expert-validated or sealed benchmark.
 
@@ -19,7 +21,7 @@ The active identification pack has 23 specimens and 25 original media files. Twe
 | Measurement assisted | Images plus documented specimen-specific measurements | Interpretation of supplied measurements; not inferred XRF from pixels |
 | Source reconciliation | Catalog descriptions, conflicts and lookup observations | Evidence handling, not direct physical authentication |
 
-Current identity tasks use the first condition. Evidence cases described in `EVIDENCE_SCORING.md` are draft follow-on material; no executable secondary score is claimed. If a diagnostic feature requires a reference or edge photograph, those inputs must be present in that task's condition. Lack of a detail in one photograph does not prove its physical absence.
+Version 0.2.1 identity tasks used the first condition in their instructions. Version 0.3.0 explicitly permits public research through terminal tools; it is a distinct open-internet condition. Evidence cases described in `EVIDENCE_SCORING.md` are draft follow-on material; no executable secondary score is claimed. If a diagnostic feature requires a reference or edge photograph, those inputs must be present in that task's condition. Lack of a detail in one photograph does not prove its physical absence.
 
 ## Primary score
 
@@ -49,7 +51,7 @@ Group all views and repeat auctions of a physical object in one split. Group rel
 
 Use image-free, OCR-only, source/background and fixed-reference baselines under matched budgets. Include worn genuine coins and ordinary manufacturing variation to measure false suspicion. Compare a deliberately selected difficult subset separately from a representative sample. Public development gold makes these examples unsuitable as a sealed test set.
 
-## Execution and evidence
+## Historical v0.2.1 execution and evidence
 
 Harbor 0.27.0 provides task containers, artifact transfer and separate verification. The agent image contains no gold or reference solution. The offline profile is used for reference execution; the public-agent profile permits model API access and other internet access. Instructions prohibit source lookup, but the latter is not a firewall-enforced closed-book setting. Native traces must demonstrate actual image access before attributing a result to vision.
 

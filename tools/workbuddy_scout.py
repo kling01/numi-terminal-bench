@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Run one bounded, public-web-only WorkBuddy scout wave with exact-model receipts."""
+"""Historical personal-Harness scout; not required for benchmark evaluation.
+
+Run one bounded, public-web-only WorkBuddy wave with exact-model receipts.
+An installed external research Harness is required.
+"""
 from __future__ import annotations
 
 import argparse
@@ -16,7 +20,7 @@ import threading
 import time
 
 sys.dont_write_bytecode = True
-SOURCE = Path('/Users/likai/Desktop/iclr/research_harness/adapters/workbuddy_overnight_supervisor.py')
+SOURCE = Path(os.environ.get('NUMI_WORKBUDDY_SUPERVISOR', str(Path.home() / 'Desktop/iclr/research_harness/adapters/workbuddy_overnight_supervisor.py')))
 spec = importlib.util.spec_from_file_location('workbuddy_supervisor', SOURCE)
 base = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(base)
@@ -123,7 +127,7 @@ def prepare():
     RUN.mkdir(parents=True, exist_ok=True)
     plan = {'task_id': TASK, 'api_first': True, 'model_download_allowed': False,
             'silent_local_fallback_allowed': False,
-            'api_guide': '/Users/likai/Downloads/api/UNIFIED_API_USAGE_GUIDE.md',
+            'api_guide': str(Path.home() / 'Downloads/api/UNIFIED_API_USAGE_GUIDE.md'),
             'preflight_command': 'task-specific WorkBuddy CLI login/quota/model-equality probe',
             'created_at': base.utc_now(),
             'operations': [{'operation_id': 'MODEL-WORKBUDDY-SCOUT', 'capability': 'generation',

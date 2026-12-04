@@ -1,0 +1,291 @@
+{
+  "generator": "guwanbench-build-tasks-v1",
+  "base_image": "python:3.11.9-slim-bookworm@sha256:8fb099199b9f2d70342674bd9dbccd3ed03a258f26bbd1d556822c6dfc60c317",
+  "network_profile": "public-agent",
+  "tasks": [
+    {
+      "id": "coin-id-001",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-002",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "5905be0ecf17e700b0329677e4a9139a298e7c7cc78825e9db6841a1a9ef5d27"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-003",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "14775b969901df8da54f117b6df948c28fbe2a877c8560541dbfb6fa975424f7"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-004",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "56c869f5f91945af11b41acf0f05f05795cdc27c7f55cde1cbfd840e2e0d82ae"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-005",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "81e1b0d330bd1396b3b46ba4e576959723601335012850aee3cff80246b0286c"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-006",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "2be424e42ce83edb3016eb801ff7ae0f9cbbccebf90384701ad3900cb9fb51bd"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-007",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "9cfea9aa8747c43d5d6c22702cbccbb1e478f41d713fc1a8a678aa177e6434c0"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-008",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "e6632bbf8e9c024d9c8007d0d63c4252f950e74d0c649af31e6e765b888512f6"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-009",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "d28887a834213540bed23cec5ec11702355cb84515abc4d950d3c8bc0a207e9f"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-010",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "aafe3e7521c3861d3720c3ac4256e8390e247d7aa219a3038a527b6e25a139dc"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-011",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "63aaa79873b6c24565236ce485223a5a3dd921c3ff88093cfadcaee400a1d837"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-012",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "0d04368c3f45f5bf4074016fce53c3a0d6ea2fea385c2326cdc3aeebe7a8b3d3"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-013",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "cd6918e65392c6b61f307b6478b148af50e784c1a57c203abf9b54d69efa1939"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-014",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "ddf1f2122962015b0b924c281a4dfadff210bd7b6875aa11df3e219e95d5a9ff"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-015",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "ec63bba06b9cc7f27d93b993b5ee9b736095d304e5e2dfe26ec0679b3e6b513a"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-016",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "8719e543432eca5e2583e5c542856d661fc318ed0f586318cecf5f5bc82f1ea3"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-017",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "d9c3915d513de561213c31d99f83d5bf45218aa95810743bcdd276c905339ef1"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-018",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "345bd5547eae656059429d0397740018078741840c39db0c9ec26f386a911ac0"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-019",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "e702b30b44195d09d18ab70fbcf9eb44f0f0c96cd9a914f27be252a4136d772b"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-020",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "10f0edd8e6051c8c4d8ca6ff216f7cd50017752d4f04e2973b457ba8e27ab632"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-021",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_1.jpg",
+          "sha256": "ad0361d16567ed403e52b2f3987f3a856a45e5a41f6a0d4b3d1fddec378d9365"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-022",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_1.jpg",
+          "sha256": "1e827ff0c917374ad9b562c2db9e1b47e45511b1f26f800e083595a8d9628015"
+        },
+        {
+          "filename": "specimen_2.jpg",
+          "sha256": "dfdbc5cbb3e179045a63e7765021fef305f17ccf7884fa9210c7d894044fbc03"
+        }
+      ]
+    },
+    {
+      "id": "coin-id-023",
+      "modality": "image",
+      "status": "ready",
+      "missing_assets": [],
+      "assets": [
+        {
+          "filename": "specimen_1.jpg",
+          "sha256": "aa21a403dc8dc47b923686218a7e9045d2d5224ef5bc7811c121f49beaa96bd6"
+        },
+        {
+          "filename": "specimen_2.jpg",
+          "sha256": "cfedacb94ca5492ede891f29643681e752ec0c27e3a1db74d5055a1b144b6fc0"
+        }
+      ]
+    }
+  ]
+}

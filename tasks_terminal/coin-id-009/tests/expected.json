@@ -1,0 +1,12 @@
+{
+  "coin_type": {
+    "accepted": [
+      "宋元通宝",
+      "宋元通寶"
+    ],
+    "allowed_types": [
+      "string"
+    ],
+    "weight": 1.0
+  }
+}

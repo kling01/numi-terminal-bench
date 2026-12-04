@@ -1,5 +1,7 @@
 # API model inventory
 
+> Historical v0.2.1 record. For the current v0.3.0 protocol and full23-task pilot, see [Terminal evaluation](TERMINAL_EVALUATION.md) and [results](LEADERBOARD.md).
+
 Checked 2026-12-04. Provider: `https://codex.sidereus-ai.com`. Model IDs below are provider-advertised names; they do not independently establish the underlying model identity.
 
 The endpoint lists **31 IDs** and no Claude ID. `gpt-5.4-mini` was advertised but its actual Responses route returned HTTP 400 unsupported. A fresh inventory read confirmed the IDs without another Mini inference. `gpt-6.2-sol` succeeded in the earlier 59-token text probe, two direct-image diagnostics and three requests in a native Harbor trial. The native trial ended without an answer file after a shell-tool failure and the frozen token stop; see [observed pilot results](MODEL_PILOT.md). No model fallback or upstream retry occurred.

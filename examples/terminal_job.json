@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "job_name": "numi-terminal-example",
+  "jobs_dir": "reports/terminal/jobs",
+  "n_attempts": 1,
+  "n_concurrent_trials": 50,
+  "skip_credential_checks": true,
+  "quiet": true,
+  "retry": {"max_retries": 0},
+  "environment": {"type": "docker", "force_build": false, "delete": true},
+  "verifier": {"disable": false},
+  "agents": [
+    {
+      "import_path": "tools.numi_terminal_agent:NumiVisionTerminalAgent",
+      "model_name": "REPLACE_WITH_EXACT_MODEL_ID",
+      "skip_model_parsing": true,
+      "override_timeout_sec": 185,
+      "kwargs": {
+        "protocol": "responses",
+        "provider_label": "user-authorized",
+        "endpoint_env": "NUMI_API_BASE",
+        "api_key_env": "NUMI_API_KEY",
+        "max_requests": 6,
+        "max_output_tokens": 2048,
+        "max_total_tokens": 20000,
+        "wall_timeout_seconds": 180
+      }
+    }
+  ],
+  "datasets": [{"path": "tasks_terminal"}],
+  "tasks": []
+}

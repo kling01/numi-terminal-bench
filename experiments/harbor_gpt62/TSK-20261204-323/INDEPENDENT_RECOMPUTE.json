@@ -11,62 +11,62 @@
   "input_files": [
     {
       "role": "recovery_budget",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/native-coin-id-001-setup-recovery/budget_receipt.json",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/native-coin-id-001-setup-recovery/budget_receipt.json",
       "sha256": "1ec598ef2ce8f0d92be4e3e7612e509dcb1bb4fa76a23c2d595c388b48c11216"
     },
     {
       "role": "zero_call_budget",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/native-coin-id-001/budget_receipt.json",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/native-coin-id-001/budget_receipt.json",
       "sha256": "1fcd47005b383b75e11b17b9691514041b94d1ede8f2a82045eb0d8ea6fc1407"
     },
     {
       "role": "contract",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/TASK_CONTRACT.json",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/TASK_CONTRACT.json",
       "sha256": "ecc68067be27961b75f77a7c68af4d9684a10238a33c8eb9686b9c00554d8600"
     },
     {
       "role": "summary",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/RESULT_SUMMARY.json",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/RESULT_SUMMARY.json",
       "sha256": "68eabb5a4c2643dca316ba5ff6c77a870f7f5b1fa0979b9c67363b82604c620e"
     },
     {
       "role": "pilot",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/data/NATIVE_HARBOR_PILOT_RESULTS.json",
+      "path": "<REPOSITORY_ROOT>/data/NATIVE_HARBOR_PILOT_RESULTS.json",
       "sha256": "68eabb5a4c2643dca316ba5ff6c77a870f7f5b1fa0979b9c67363b82604c620e"
     },
     {
       "role": "native_result",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/result.json",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/result.json",
       "sha256": "76f794912004a98c93714e6b0d6fe346965b54a606705b5865f161eb130e073b"
     },
     {
       "role": "trajectory",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/agent/trajectory.json",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/agent/trajectory.json",
       "sha256": "10f535d13e18b0c3ed125cd561d194445c12fd5c1cf7cae83e43513352fad2ea"
     },
     {
       "role": "verifier_details",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/verifier/details.json",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/verifier/details.json",
       "sha256": "43573402205c8a8e2bffd41bf29a08ce317517f0b76376296ba4d515696f1596"
     },
     {
       "role": "verifier_reward",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/verifier/reward.txt",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/verifier/reward.txt",
       "sha256": "51ff0d2f0d3a5d61edec31785532ea0d570f8c348d58b15b94ff9c2ca6e926a4"
     },
     {
       "role": "artifact_manifest",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/artifacts/manifest.json",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/artifacts/manifest.json",
       "sha256": "b35208ffde108c7e7200395712e8ba9a11aea0eb247f8f98c2de0a1b0e79f7b5"
     },
     {
       "role": "trace",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/agent/sessions/2026/12/03/rollout-2026-12-03T20-47-25-01a23da9-76a6-7c30-a99c-4f277a035563.jsonl",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/agent/sessions/2026/12/03/rollout-2026-12-03T20-47-25-01a23da9-76a6-7c30-a99c-4f277a035563.jsonl",
       "sha256": "a9cafec628583e2206a333b6eb46e2f9bcfcf7826ca546cab262947d9f8fee95"
     },
     {
       "role": "image",
-      "path": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/agent/images/codex_765a175fa8a9f018.jpg",
+      "path": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323/jobs/TSK-20261204-323-coin-id-001-setup-recovery/coin-id-001__prcf8yP/agent/images/codex_765a175fa8a9f018.jpg",
       "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735"
     }
   ],

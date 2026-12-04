@@ -1,5 +1,7 @@
 # Harbor task engine
 
+> Historical v0.2.1 record. For the current v0.3.0 protocol and full23-task pilot, see [Terminal evaluation](TERMINAL_EVALUATION.md) and [results](LEADERBOARD.md).
+
 The active v0.2.1 pack checks 23 ancient-coin identity answers. Diagnostic evidence scoring is a separate draft. This engine does not establish expert gold labels or visual-authentication performance. A reference answer scoring 1.0 is an engineering consistency check; observed model pilots are reported separately in [MODEL_PILOT.md](MODEL_PILOT.md).
 
 The generator targets Harbor 0.27.0. The default image is the official `python:3.11.9-slim-bookworm`, pinned to the locally observed digest `sha256:8fb099199b9f2d70342674bd9dbccd3ed03a258f26bbd1d556822c6dfc60c317`. `--base-image` can override this explicitly. Neither Dockerfile installs packages. The verifier uses only Python's standard library.

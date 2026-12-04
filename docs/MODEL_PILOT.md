@@ -1,5 +1,7 @@
 # GPT 6.2 pilot results
 
+> Historical v0.2.1 record. For the current v0.3.0 protocol and full23-task pilot, see [Terminal evaluation](TERMINAL_EVALUATION.md) and [results](LEADERBOARD.md).
+
 Checked 2026-12-04. The selected reference route is native Harbor/Codex using provider-reported `gpt-6.2-sol`. **One native task was attempted and received reward 0 because no answer file was produced; it is an integration failure, not a valid coin-identification submission.** Two earlier direct-image diagnostics are reported separately. No leaderboard or ancient-authentication score is available.
 
 ## Native Harbor trial

@@ -5,6 +5,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import tomllib
 import unittest
 from pathlib import Path
 
@@ -219,6 +220,30 @@ print(json.dumps({
         self.assertEqual(manifest.get("network_profile"), "public-agent")
         self.assertFalse((self.out / "fixture-coin/environment/docker-compose.yaml").exists())
         self.assert_compose_network_none("tests")
+
+    def test_agent_timeout_default_and_custom_values_are_emitted_for_all_profiles(self):
+        # Catches the timeout argument being ignored or applied only to one branch.
+        for profile in ("public-agent", "offline", "provider-allowlist"):
+            for extra, want in (((), 300.0), (("--agent-timeout-sec", "180"), 180.0),
+                                (("--agent-timeout-sec", "12.5"), 12.5)):
+                with self.subTest(profile=profile, timeout=want):
+                    run = self.build([specimen_task()], "--network-profile", profile, *extra)
+                    self.assertEqual(run.returncode, 0, run.stderr)
+                    config = tomllib.loads((self.out / "fixture-coin/task.toml").read_text())
+                    self.assertEqual(config["agent"]["timeout_sec"], want)
+                    self.assertEqual(config["verifier"]["timeout_sec"], 60.0)
+                    self.assertEqual(config["environment"]["build_timeout_sec"], 300.0)
+
+    def test_invalid_agent_timeout_is_rejected_before_output_is_created(self):
+        # Nonfinite float spellings pass float() but are not valid run budgets.
+        for value in ("0", "-1", "nan", "inf", "-inf", "not-a-number"):
+            with self.subTest(value=value):
+                run = self.build([specimen_task()], "--agent-timeout-sec=" + value)
+                self.assertEqual(run.returncode, 2)
+                self.assertIn("agent-timeout-sec", run.stderr)
+                if value != "not-a-number":
+                    self.assertIn("positive finite", run.stderr)
+                self.assertFalse(self.out.exists())
 
     def assert_compose_network_none(self, context):
         docker = shutil.which("docker")

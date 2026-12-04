@@ -62,7 +62,7 @@
     "tools/build_tasks.py",
     "tools/verifier.py",
     "tools/api_smoke.py",
-    "/Users/likai/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/codex.py"
+    "<USER_HOME>/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/agents/installed/codex.py"
   ],
   "reuse_source_task_id": "TSK-20261204-320",
   "reuse_strategy": "thin_successor_adapter",
@@ -71,7 +71,7 @@
   "secondary_metric": "none; authenticity evidence-point schema under development",
   "selection_reason": "Predeclared development diagnostic: Dali long-tail specimen and Kaiyuan common-type control; not representative sampling",
   "semantic_delta": "Native terminal agent with image inspection and file output; one-point coin-type identity. Previous direct vision pilot remains separate.",
-  "storage_root": "/Users/likai/Documents/创业/古玩benchmark/reports/harbor_gpt62/TSK-20261204-323",
+  "storage_root": "<REPOSITORY_ROOT>/reports/harbor_gpt62/TSK-20261204-323",
   "successor_to": "TSK-20261204-321",
   "task_id": "TSK-20261204-323",
   "trial_retries": 0,

@@ -3,6 +3,7 @@
 import argparse
 import hashlib
 import json
+import math
 import os
 import re
 import shutil
@@ -110,7 +111,7 @@ def prepare_tasks(document, repo_root, allow_missing):
     return prepared
 
 
-def render_task(destination, task, assets, base_image, network_profile):
+def render_task(destination, task, assets, base_image, network_profile, agent_timeout_sec=300.0):
     for directory in ("environment/materials", "environment/assets", "tests", "solution"):
         (destination / directory).mkdir(parents=True, exist_ok=True)
     (destination / OWNER_FILE).write_text("guwanbench-build-tasks-v1\n", encoding="utf-8")
@@ -148,13 +149,13 @@ def render_task(destination, task, assets, base_image, network_profile):
     toml += "category = " + json.dumps(task["category"], ensure_ascii=False) + "\n"
     toml += "tags = " + json.dumps(["numisbench", "prototype", task["modality"]]) + "\n\n"
     if network_profile == "provider-allowlist":
-        toml += '[agent]\ntimeout_sec = 300.0\nnetwork_mode = "allowlist"\n'
+        toml += '[agent]\ntimeout_sec = ' + str(float(agent_timeout_sec)) + '\nnetwork_mode = "allowlist"\n'
         toml += "allowed_hosts = " + json.dumps(PROVIDER_HOSTS) + "\n\n"
         toml += '[verifier]\ntimeout_sec = 60.0\nenvironment_mode = "separate"\nnetwork_mode = "no-network"\n\n'
     else:
         toml += '# Static Docker Compose isolation is used where declared; see docker-compose.yaml.\n'
         toml += '# Harbor dynamic policy stays public because some Docker kernels lack NFT_FIB_INET.\n'
-        toml += '[agent]\ntimeout_sec = 300.0\nnetwork_mode = "public"\n\n'
+        toml += '[agent]\ntimeout_sec = ' + str(float(agent_timeout_sec)) + '\nnetwork_mode = "public"\n\n'
         toml += '[verifier]\ntimeout_sec = 60.0\nenvironment_mode = "separate"\nnetwork_mode = "public"\n\n'
     toml += '[environment]\nbuild_timeout_sec = 300.0\ncpus = 1\nmemory_mb = 1024\nstorage_mb = 2048\n'
     (destination / "task.toml").write_text(toml, encoding="utf-8")
@@ -187,11 +188,15 @@ def main(argv=None):
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--repo-root", type=Path, help="defaults to parent of spec's data directory")
     parser.add_argument("--base-image", default=DEFAULT_BASE_IMAGE)
+    parser.add_argument("--agent-timeout-sec", type=float, default=300.0,
+                        help="positive finite agent timeout in seconds (default: 300)")
     parser.add_argument("--network-profile", choices=("public-agent", "offline", "provider-allowlist"),
                         default="public-agent", help="public-agent allows model APIs but cannot enforce closed-book access; offline uses Docker network_mode:none")
     parser.add_argument("--allow-missing-assets", action="store_true")
     args = parser.parse_args(argv)
     try:
+        if not math.isfinite(args.agent_timeout_sec) or args.agent_timeout_sec <= 0:
+            raise ValueError("--agent-timeout-sec must be a positive finite number")
         if not re.fullmatch(r"python(?::[A-Za-z0-9_.-]+)?(?:@sha256:[0-9a-f]{64})?", args.base_image) or args.base_image in ("python", "python:latest"):
             raise ValueError("base image must be an explicit official python version or digest")
         spec = args.spec.resolve()
@@ -208,7 +213,8 @@ def main(argv=None):
         for task, assets in prepared:
             stage = Path(tempfile.mkdtemp(prefix=".build-", dir=str(out)))
             try:
-                entry = render_task(stage, task, assets, args.base_image, args.network_profile)
+                entry = render_task(stage, task, assets, args.base_image, args.network_profile,
+                                    args.agent_timeout_sec)
                 target = out / task["id"]
                 if target.exists():
                     shutil.rmtree(target)

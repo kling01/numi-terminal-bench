@@ -1,0 +1,43 @@
+All 46 retained trials cover distinct task--configuration pairs, and a separate recomputation agrees with every official verifier reward. Table~\ref{tab:results} reports the observed open-internet terminal-agent task success. The two configurations produce 21 valid answer files in total; 11 contain accepted names. There are no malformed or explicit \code{unknown} submissions, Harbor trial exceptions, or mismatches between requested and returned model identifiers in this retained set.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Provider-reported model & Accepted & Success & Valid files & Name misses & Missing files\\
+\midrule
+\code{gpt-6.2-sol} & 7/23 & 30.4\% & 8 & 1 & 15\\
+\code{gpt-6-sol} & 4/23 & 17.4\% & 13 & 9 & 10\\
+\bottomrule
+\end{tabular}
+\caption{One retained trial per configuration per task. ``Name misses'' are valid submitted names outside the frozen accepted set. Missing answer files remain in the 23-task denominator. Both configurations use Sidereus and the same custom Harbor agent.}
+\label{tab:results}
+\end{table}
+
+\paragraph{Submission is a major constraint.}
+Of the 35 unsuccessful trials, 25 lack the required answer file. All 25 end at the six-request limit. Thus the score differences combine answer selection with successful delivery of the artifact. They do not isolate pretrained visual knowledge or the difficulty of rare coin recognition. Termination status alone is insufficient: \code{gpt-6-sol} writes a correct answer for \code{coin-id-003} before exhausting its request budget, and receives full credit. Across all trials, 27 terminate at the request limit and one at the token threshold; the remaining 18 report normal completion.
+
+\paragraph{Submitted names.}
+Table~\ref{tab:examples} gives concrete comparisons with the frozen source labels. The \han{大历元宝} specimen produces \han{大元通宝} from \code{gpt-6-sol}, while \code{gpt-6.2-sol} leaves no answer file. For \han{天赞通宝}, both configurations submit other coin names. These observations support statements about the recorded outputs on these specimens. The \code{coin-id-023} response uses a Sasanian attribution for a source catalogued as a Termez Shah drachm; the related design tradition illustrates why attribution granularity requires specialist review. We neither add aliases nor award semantic partial credit after observing responses.
+
+\begin{table}[ht]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}rXXX@{}}
+\toprule
+ID & Frozen source label & \code{gpt-6.2-sol} output & \code{gpt-6-sol} output\\
+\midrule
+001 & \han{大历元宝} & --- & \han{大元通宝}\\
+011 & \han{天赞通宝} & \han{天眷通宝} & \han{元祐通宝}\\
+015 & \han{天德重宝} & --- & \han{天德通宝}\\
+022 & \han{喀喇汗王朝迪拉姆} & --- & Umayyad dirham\\
+023 & \han{怛密王德拉克马} & --- & \han{萨珊王朝德拉克马银币}\\
+\bottomrule
+\end{tabularx}
+\caption{Illustrative final artifacts, not intermediate guesses. A dash indicates no submitted answer file. Full task identifiers and source links appear in Appendix~\ref{app:tasks}; the repository publishes all 46 outcomes.}
+\label{tab:examples}
+\end{table}
+
+\paragraph{Execution observations.}
+The traces confirm that every trial supplies all original image files, with matching hashes, through \code{view\_image}. Explicit missing-command or missing-module messages occur in 16 of 23 \code{gpt-6.2-sol} trials and all 23 \code{gpt-6-sol} trials, including some successes. This is evidence of tool problems occurring alongside the outcomes, not a controlled causal estimate of their effect. No larger-budget or preinstalled-tool comparison is performed.
+
+The configurations make 117 and 122 HTTP dispatches, respectively. Of 239 dispatches, 231 return HTTP 200; eight encounter transport exceptions without an HTTP status. Returned usage reports total 254,027 and 210,289 tokens, respectively (464,316 combined). Usage from an unreturned response may be absent, and actual billed cost is not measured. The maximum observed overlap of HTTP request intervals is ten. These are execution diagnostics, not additional scored tasks. Compatibility probes for an additional Mini model and two Qwen-VL configurations fail at the provider-access stage and receive no benchmark score.

@@ -1,57 +1,69 @@
-# Numi Terminal Bench · Numi-TB
+# Numi Terminal Bench
 
-**Evaluating Coin Identification and Evidence-Grounded Authenticity Assessment**
+**Ancient-coin identification for multimodal terminal agents.**
 
-Harbor-compatible development benchmark for ancient coin identification and supported diagnostic observations. The primary question is **what coin is this?** The secondary question is **which visible details support concern, and what remains uncertain?** A binary genuine/forged verdict is not required for evidence-point credit.
+23 specimen groups · 25 original images · 73 accepted names · Harbor 0.27.0 · Open internet
 
-**v0.2.1 development prototype · 2026-12-04.** The active pack contains **23 source-linked specimens, 25 original image files, and 23 identity tasks**: 20 Chinese specimens before Qing and three Central Asian specimens. Images remain in a private research cache. These are development examples, with expert review and image-release permissions pending; they are not 23 scientifically qualified test items.
+Numi Terminal Bench turns source-linked ancient coins into small, reproducible terminal tasks. An agent inspects local images, uses shell tools and public references, then writes an answer file that an isolated verifier grades. The collection emphasizes regional issues, short-lived dynasties and Central Asian coins, alongside common-type controls.
 
-[Model pilot results](docs/MODEL_PILOT.md) · [Evidence-point rubric](docs/EVIDENCE_SCORING.md) · [Sources](docs/SOURCES.md) · [Validation](docs/VALIDATION.md) · [Research Page](https://chatgpt.com/space/page_c7a028a415f48191904ff9ab9d972a07)
+[Results](docs/LEADERBOARD.md) · [Every task, source and answer / 人工审核表](docs/TASK_CATALOG.md) · [Protocol](docs/TERMINAL_EVALUATION.md) · [Paper](paper/main.pdf) · [Data rights](docs/DATA_RIGHTS.md)
 
-## Current scope
+## Pilot results
 
-The collection prioritizes regional issues, small polities, short-lived dynasties and cross-script coins, alongside common-type controls. Examples include Dali Yuanbao, Jianzhong Tongbao, Khotan bilingual cash, Chu, Min/Yin, Former/Later Shu, Southern Han, Türgesh, a Qarakhanid dirham and a Termez Shah drachm. “Rare” requires a documented measure; surviving rarity does not establish historical mintage.
+![Open-internet terminal-agent task success and all 23 outcomes](assets/figures/terminal_leaderboard.png)
 
-Chinese Qing, Republican and modern collectible types are excluded from the active pack. Modern forgeries of eligible ancient types remain relevant. The original eight v0.1 tasks are preserved under `tasks/` as historical engineering fixtures; they are **not** the current evaluation set.
+<!-- LEADERBOARD:START -->
+| Provider-reported model | Correct / 23 | Task success | Valid answer files |
+|---|---:|---:|---:|
+| `gpt-6.2-sol` | 7/23 | **30.4%** | 8/23 |
+| `gpt-6-sol` | 4/23 | **17.4%** | 13/23 |
+<!-- LEADERBOARD:END -->
 
-| Track | Current implementation | Status |
-|---|---|---|
-| Identification | One `coin_type` field per specimen; frozen accepted aliases; score 0 or 1 | 23 development tasks |
-| Diagnostic evidence | Visible observation, proportionate inference, discriminating follow-up evidence | Source cases and rubric drafts; no reported model score |
-| Authenticity verdict | Separate identity, manufacturing period, copy/alteration and certainty | No ancient-coin binary test set established |
+These are **open-internet terminal-agent task success rates on 23 selected public development specimens**, using one shared custom agent. They are not estimates of unaided visual recognition, authentication accuracy, or general model quality. Model names are provider-reported. Every submitted name and outcome is available in the [full table](docs/LEADERBOARD.md) and [JSON results](data/terminal_results.json).
 
-A museum or auction attribution can support identity without establishing a genuine label. Color, patina, casting marks or rough surfaces are not universal forgery rules. Some Chinese ancient coins were cast originally. See the [protocol](docs/PROTOCOL.md).
+## What is evaluated
 
-## Run the active pack
+| Component | This release |
+|---|---|
+| Identification | 23 executable tasks, one scored `coin_type` field each |
+| Agent actions | `shell`, `view_image`, `finish`; public research allowed |
+| Output | `/app/output/answer.json`; the model must write the file |
+| Scoring | Exact accepted alias after whitespace trimming and Unicode NFC; 0 or 1 |
+| Diagnostic evidence / authenticity | Source collection and draft rubric only; no measured score |
 
-Requirements: Python 3.9+, Docker, Harbor 0.27.0. No model weights are required. Read [image rights](docs/DATA_RIGHTS.md) and source terms before retrieving third-party images.
+Examples include **大历元宝、建中通宝、天策府宝、汉佉二体钱**, Chu, Min/Yin, Former and Later Shu, Southern Han, Türgesh, a Qarakhanid dirham and a Termez Shah drachm. The 20 Chinese specimens predate Qing; three specimens represent Central Asian types. No Republican or modern collectible coin is in the active set. A regional mint does not necessarily mean an independent polity, and surviving rarity does not establish original mintage.
+
+A museum or auction catalogue supports an attribution; it does not by itself certify a specimen as genuine. The active labels remain **source-grounded development labels pending independent expert review**. See [scope and limitations](docs/TERMINAL_EVALUATION.md).
+
+## Reproduce a run
+
+Python 3.12+, Docker and Harbor 0.27.0 are required for the agent. No model weights are needed. Review source terms before retrieving third-party images.
 
 ```sh
-python3 -m unittest discover -s tests -v
+uv venv --python 3.12
+source .venv/bin/activate
+uv pip install 'harbor==0.27.0'
+python -m unittest discover -s tests -v
 python3 tools/fetch_assets.py --manifest data/active_image_manifest.json
-python3 tools/build_tasks.py --spec data/active_task_specs.json --out tasks_identity
+python3 tools/build_tasks.py --spec data/terminal_task_specs.json --out tasks_terminal --agent-timeout-sec 180
+python3 tools/run_terminal.py \
+  --model gpt-6.2-sol --protocol responses --provider sidereus \
+  --job-name numi-reproduction --dry-run
 ```
 
-For an offline engineering check:
+Set `NUMI_API_BASE` and `NUMI_API_KEY` securely in your shell, then remove `--dry-run`. Credentials remain on the host and are never written into the job configuration or task container. The [complete protocol](docs/TERMINAL_EVALUATION.md) describes budgets, API compatibility, environment capacity, and historical runs. The current shared agent is custom; this is not an official Terminal-Bench leaderboard submission or a native Codex/Terminus2 score.
 
-```sh
-python3 tools/build_tasks.py --spec data/active_task_specs.json --out reports/oracle-tasks --network-profile offline
-harbor run --path reports/oracle-tasks --agent oracle --env docker --n-concurrent 2 --max-retries 0 --jobs-dir reports/oracle
-```
+Each trial has at most 6 HTTP dispatches including retries, 2,048 requested output tokens per dispatch, a 20,000 reported-token stopping threshold and a 180-second agent loop. No answer-based reruns were used. An initial Docker startup failure issued no model requests and is retained separately in the [infrastructure record](data/terminal_infrastructure.json).
 
-The agent writes `/app/output/answer.json`; a separate verifier emits reward and field diagnostics. Gold and solutions are excluded from the agent image. The model-client network profile allows general internet access, so closed-book behavior is not firewall-enforced. Full evidence is in [Harbor notes](docs/harbor_engine.md) and [validation](docs/VALIDATION.md).
+## Audit and reuse
 
-The authoritative pilot uses the provider-reported **`gpt-6.2-sol` through native Harbor/Codex**. Direct image requests are separately labeled diagnostics, never terminal-agent scores. Mini was advertised but its actual route rejected it. No Claude model was advertised; see [API inventory](docs/API_MODELS.md) and [Claude handoff](CLAUDE.md). Paid sampling must retain its explicit request budget and all failures.
+- [Task catalogue](docs/TASK_CATALOG.md): all 23 questions, source pages, original-image links, hashes, ground truth and every accepted alias.
+- [Task specification](data/terminal_task_specs.json): version 0.3.0 public development gold and instructions.
+- [Per-trial results](data/terminal_results.json) and [tool events](data/terminal_tool_events.json): all outcomes, token usage and tool requests; image bytes and model reasoning are omitted.
+- [Provider availability](data/terminal_provider_status.json): unavailable routes are recorded, not assigned zero recognition scores.
+- [Independent recomputation](tools/recompute_terminal_results.py), [agent](tools/numi_terminal_agent.py), [scorer](tools/verifier.py) and [figure generator](tools/render_leaderboard.py): reusable evaluation components.
+- [Evidence rubric](docs/EVIDENCE_SCORING.md) and [related work](docs/RELATED_WORK.md): planned diagnostic track and research context.
 
-## Data and research use
+The original eight tasks in `tasks/` and version 0.2.1 in `tasks_identity/` are historical fixtures and conditions. They are excluded from this table. Public gold, source concentration, possible prior image exposure, finite alias lists and single-run budgets limit interpretation. Terminal packaging alone does not establish long-horizon agent ability or a new general reasoning capability.
 
-- `data/active_task_specs.json`, `tasks_identity/`: current development tasks, including gold. **Not a sealed split.**
-- `data/active_image_manifest.json`, `data/IDENTITY_ANNOTATIONS.json`: exact media hashes, source mapping and review status.
-- `data/regional_expansion_candidates.json`: 49 regional source/object candidates; not 49 independent validated tasks.
-- `data/authenticity_evidence_candidates.json`: ancient-type forgery, alteration and replica cases with evidential limits.
-- `data/MODEL_PILOT_RESULTS.json`, `docs/MODEL_PILOT.md`: observed model results and their limits.
-- `docs/RELATED_WORK.md`, `paper/`: related work and a protocol manuscript; not a submission-ready benchmark paper.
-
-The research target is evidence-grounded identification and diagnosis under controlled evidence conditions. Adding obscure types or a terminal interface alone does not establish novelty, and current single-image tasks do not demonstrate long-horizon agent ability. A publishable study needs independent numismatic review, matched controls, source/object/family-separated splits and meaningful baselines.
-
-The private repository is maintained for `kling01`. No public code/data license has been granted. Image redistribution, training and commercial use are tracked separately; local availability is not a commercial license. No arXiv submission has occurred.
+This repository publishes research code, metadata and a pilot report. It does **not redistribute third-party coin photographs or source books**. Images can be retrieved separately using the pinned source manifest. No general code/data license or commercial image-use permission is granted by this release; consult [data rights](docs/DATA_RIGHTS.md). The preprint's submission status is recorded in [paper/README.md](paper/README.md).

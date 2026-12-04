@@ -44,7 +44,7 @@
   "forgery_scope": "Targets must be eligible premodern coin types; the forgery itself may have been made recently.",
   "historical_fixture_count": 8,
   "new_candidates": "data/regional_expansion_candidates.json",
-  "note": "Source records are not a count of unique adjudicated specimens. Original files are retained as historical evidence, not the default evaluation set.",
+  "note": "One task per declared specimen group; coin-id-004 photograph/rubbing physical pairing remains unverified. Historical files are retained separately.",
   "retained_original_source_ids": [
     "NMC-DALI",
     "NMC-JIANZHONG",
@@ -77,11 +77,12 @@
   "comparative_research_source_ids": [
     "ALSAAD-2020-23"
   ],
-  "protocol_version": "0.2.1",
+  "protocol_version": "0.3.0",
   "active_specimen_count": 23,
   "active_image_file_count": 25,
-  "active_task_root": "tasks_identity",
-  "active_spec": "data/active_task_specs.json",
+  "active_task_root": "tasks_terminal",
+  "active_spec": "data/terminal_task_specs.json",
   "active_manifest": "data/active_image_manifest.json",
-  "secondary_evaluation": "evidence-grounded diagnostic observations; no forced binary authenticity label; no runnable secondary tasks yet"
+  "secondary_evaluation": "evidence-grounded diagnostic observations; no forced binary authenticity label; no runnable secondary tasks yet",
+  "active_declared_specimen_group_count": 23
 }

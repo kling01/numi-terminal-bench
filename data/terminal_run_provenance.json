@@ -1,0 +1,50 @@
+{
+  "protocol_version": "0.3.0",
+  "harbor_version": "0.27.0",
+  "primary_runs": [
+    "stage1",
+    "stage2-recovery"
+  ],
+  "source_result_hashes": {
+    "stage1": "537503d96cea4b03425b6ae731598df1f65e6c178ef4a743a6f3610c64f44dac",
+    "stage2": "04adc7852f8214a77b3693952ae8fa06eb79ea71b08225af318eb1c3d24e0725",
+    "stage2-recovery": "041eb5a8c12e8989509fef72c1fc79d5c54e9a5b9414dbfe11f2159ea5e39f2c"
+  },
+  "pre_model_infrastructure_failures": 44,
+  "pre_model_failed_dispatches": 0,
+  "retained_model_trials": 46,
+  "launch_target_concurrency": 50,
+  "environment_admission_capacity": 2,
+  "observed_peak_http_intervals": 10,
+  "capacity_summary": {
+    "environment_capacity": 2,
+    "peak_active": 2,
+    "active": 0,
+    "waiting": 0,
+    "acquisitions": 88,
+    "total_admission_wait_seconds": 46153.36971795943
+  },
+  "source_files": {
+    "tools/numi_terminal_agent.py": "e72493dd83b115f699cbc6e181cf9bb89c4f2cec3bfe4f488e5e28b0ec95c6f9",
+    "tools/harbor_capacity_run.py": "b84d8132ba3741f4f7b1b6675856cf914c33367a2d5b42bce16fe6ce7ec53a53",
+    "tools/run_terminal.py": "6b68442791132fd52dc357620a4bbaf5cee105c755569ee3d98e6448f501a1e9",
+    "tools/build_tasks.py": "07547b2e9c5523cee763f3f6ab27779c4504aadfc9778f95769870721a233690",
+    "tools/recompute_terminal_results.py": "ecac95de9295d03da1d9c64fae3c990ec7214bdc9ddfa8ffdec23201ededad2a",
+    "data/terminal_task_specs.json": "fd78daf1d295df05915aa0c8ea1f51fcaab46237592f370a6710e5f7730d795f"
+  },
+  "tests": {
+    "suite": "python -m unittest discover -s tests -v",
+    "environment": "Python3.12 with Harbor0.27.0 installed",
+    "tests_run": 56,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "receipt_sha256": "93d69d0b4b733c33efcde8d8749bd1c8f69cd91002c9cea54a0b7ff45a2fb781"
+  },
+  "publication_boundaries": [
+    "No original coin photographs or source PDFs",
+    "No API credentials",
+    "No model reasoning or full request image bytes"
+  ],
+  "model_identity": "Provider-reported exact IDs only"
+}
