@@ -2,19 +2,19 @@ cff-version: 1.2.0
 message: "If you use this testbed, cite this repository or its accompanying technical report."
 type: software
 title: "Numi Terminal Bench: An Ancient-Coin Identification Testbed for Terminal Agents"
-version: 0.4.0
+version: 0.4.1
 date-released: 2026-12-04
 url: "https://github.com/kling01/numi-terminal-bench"
 repository-code: "https://github.com/kling01/numi-terminal-bench"
 authors:
-  - family-names: "王"
-    given-names: "栎凯"
-  - family-names: "苏"
-    given-names: "德昭"
-  - family-names: "胡"
-    given-names: "金"
-  - family-names: "万"
-    given-names: "云云"
+  - family-names: "Wang"
+    given-names: "Likai"
+  - family-names: "Su"
+    given-names: "Dezhao"
+  - family-names: "Hu"
+    given-names: "Jing"
+  - family-names: "Wan"
+    given-names: "Yunyun"
 abstract: >-
   A source-linked ancient-coin identification development testbed for multimodal
   terminal agents, with 22 scored coin types, 24 original image files,

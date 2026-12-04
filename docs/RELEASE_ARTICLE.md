@@ -194,4 +194,4 @@ The historical v0.3 record used a continuation-defective adapter, a bare environ
 
 LLM tools assisted curation, software preparation, and drafting. Separate deterministic recomputation and review by distinct agent instances checked the frozen contract and artifacts; these checks are not expert human authentication of the pictured coins. Independent numismatic review, broader source coverage, repeated runs, and controlled comparisons are needed for stronger conclusions. A future authenticity extension would require object-level evidence and expert-supported diagnostic criteria of its own.
 
-**Authors:** 王栎凯 · 苏德昭 · 胡金 · 万云云. **Release:** 0.4.0, December 4, 2026. [Repository](https://github.com/kling01/numi-terminal-bench) · [Manuscript](../paper/main.pdf) · [Source bundle](../paper/numi-terminal-bench-source.tar.gz).
+**Authors:** Likai Wang · Dezhao Su · Jing Hu · Yunyun Wan. **Evaluation:** v0.4.0, December 4, 2026. **Manuscript revision:** v0.4.1. [Repository](https://github.com/kling01/numi-terminal-bench) · [Manuscript](../paper/main.pdf) · [Source bundle](../paper/numi-terminal-bench-source.tar.gz).

@@ -20,7 +20,7 @@ Configuration & Submitted name & Credit & File outcome & Agent ending\\
 \bottomrule
 \end{tabularx}
 \end{center}
-\paragraph{Observable actions.} For \code{gpt-6.2-sol}, tool step 3 returned a Tang-coinage page containing “Da Li yuan bao” / “\han{大曆元寶}”; the command at that step already contained that candidate name. Step 4 returned the Chinese article title, and step 8 wrote \han{大历元宝}. The run used nine logical calls and ten HTTP attempts. Astra instead submitted \han{大晋元宝}; three other configurations submitted \han{大元通宝}, and two produced no file.
+\paragraph{Observable actions.} For \code{gpt-6.2-sol}, tool step 3 returned a Tang-coinage page containing “Da Li yuan bao” / “\han{大{\numifallback 曆}元寶}”; the command at that step already contained that candidate name. Step 4 returned the Chinese article title, and step 8 wrote \han{大历元宝}. The run used nine logical calls and ten HTTP attempts. Astra instead submitted \han{大晋元宝}; three other configurations submitted \han{大元通宝}, and two produced no file.
 
 \paragraph{Interpretation and limit.} This records a successful lookup followed by an accepted final answer. It does not show that the lookup introduced the candidate, was necessary, or caused the correct answer. These are different submitted names and delivery outcomes on one source image, not a controlled comparison of retrieval strategies.
 

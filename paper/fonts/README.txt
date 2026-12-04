@@ -1,0 +1,1 @@
+NumiNotoFallback.ttf is a small subset of Noto Serif SC requested from Google Fonts for two characters. It is supplied with the SIL Open Font License in OFL.txt. The WOFF2 transport was converted losslessly to TrueType for XeLaTeX. Font project: https://fonts.google.com/noto/specimen/Noto+Serif+SC

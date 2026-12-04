@@ -4,6 +4,7 @@
 \setmainfont{lmroman10-regular.otf}[BoldFont=lmroman10-bold.otf,ItalicFont=lmroman10-italic.otf,BoldItalicFont=lmroman10-bolditalic.otf]
 \IfFontExistsTF{FandolSong-Regular.otf}{\newfontfamily\cjkfont{FandolSong-Regular.otf}}{\IfFontExistsTF{Noto Serif CJK SC}{\newfontfamily\cjkfont{Noto Serif CJK SC}}{\newfontfamily\cjkfont{Songti SC}}}
 \newcommand{\han}[1]{{\cjkfont #1}}
+\newfontfamily\numifallback{NumiNotoFallback.ttf}[Path=fonts/]
 \usepackage{microtype}
 \usepackage{booktabs,tabularx,array,longtable}
 \usepackage{xcolor}
@@ -21,6 +22,7 @@
 \newcommand{\code}[1]{\texttt{#1}}
 \newcommand{\NumiDeck}{A public testbed of ancient-coin identification that connects source images, tool use, and a verifiable answer file.}
 \input{authors.tex}
+\hypersetup{pdfauthor={\NumiAuthorNames}}
 \title{\textbf{Numi Terminal Bench:}\\Identifying Ancient Coins\\with Tools and Evidence}
 \author{\NumiAuthors}
 \date{December 4, 2026}
