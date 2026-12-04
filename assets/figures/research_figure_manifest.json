@@ -1,0 +1,23 @@
+{
+  "source": "data/research_results.json",
+  "version": "0.4.0",
+  "matplotlib_version": "3.9.4",
+  "transformations": [
+    "sort descending correct count, then model name",
+    "success=correct/22",
+    "one category per saved answer; unknown categories rendered invalid"
+  ],
+  "uncertainty": "none; one trial for each of 22 selected coin types",
+  "formats": [
+    "PNG 220 DPI",
+    "SVG paths",
+    "PDF embedded TrueType"
+  ],
+  "paper_leaderboard_inches": [
+    6.74,
+    4.3
+  ],
+  "paper_leaderboard_min_font_points": 8.5,
+  "original_images_included": false,
+  "publisher_layout_claim": "general repository and preprint figures; no venue compliance claim"
+}

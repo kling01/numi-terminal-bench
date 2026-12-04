@@ -1,0 +1,1017 @@
+{
+  "primary_metric": "Exact coin type identification; one point per physical specimen",
+  "protocol_version": "0.4.0",
+  "status": "public development labels;22 scored catalogue groups;004 excluded before dispatch",
+  "tasks": [
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "大历元宝",
+            "大歷元寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-001",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-dali.jpg",
+          "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735",
+          "source_id": "NMC-DALI",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301456754083555.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "大历元宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-DALI"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "建中通宝",
+            "建中通寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-002",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-jianzhong.jpg",
+          "sha256": "5905be0ecf17e700b0329677e4a9139a298e7c7cc78825e9db6841a1a9ef5d27",
+          "source_id": "NMC-JIANZHONG",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026605008277020.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "建中通宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-JIANZHONG"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "开元通宝",
+            "開元通寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-003",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-kaiyuan-turpan.jpg",
+          "sha256": "14775b969901df8da54f117b6df948c28fbe2a877c8560541dbfb6fa975424f7",
+          "source_id": "NMC-KAIYUAN-TURPAN",
+          "url": "https://www.chnmuseum.cn/zp/zpml/201812/P020181218748787621456.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "开元通宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-KAIYUAN-TURPAN"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "一刀平五千",
+            "错金刀",
+            "錯金刀",
+            "金错刀",
+            "金錯刀",
+            "金刀"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-005",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-knife5000.jpg",
+          "sha256": "81e1b0d330bd1396b3b46ba4e576959723601335012850aee3cff80246b0286c",
+          "source_id": "NMC-KNIFE5000",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202208/P020220906373835729918.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "一刀平五千"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-KNIFE5000"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "大布黄千",
+            "大布黃千"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-006",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-dabu.jpg",
+          "sha256": "2be424e42ce83edb3016eb801ff7ae0f9cbbccebf90384701ad3900cb9fb51bd",
+          "source_id": "NMC-DABU",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202106/P020220906374910576968.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "大布黄千"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-DABU"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "国宝金匮直万",
+            "國寶金匱直萬"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-007",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-guobao.jpg",
+          "sha256": "9cfea9aa8747c43d5d6c22702cbccbb1e478f41d713fc1a8a678aa177e6434c0",
+          "source_id": "NMC-GUOBAO",
+          "url": "https://www.chnmuseum.cn/zp/zpml/201812/P020220906376229016882.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "国宝金匮直万"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-GUOBAO"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "大泉五千"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-008",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-daquan5000.jpg",
+          "sha256": "e6632bbf8e9c024d9c8007d0d63c4252f950e74d0c649af31e6e765b888512f6",
+          "source_id": "NMC-DAQUAN5000",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202202/P020220906380784235645.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "大泉五千"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-DAQUAN5000"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "宋元通宝",
+            "宋元通寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-009",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-songyuan.jpg",
+          "sha256": "d28887a834213540bed23cec5ec11702355cb84515abc4d950d3c8bc0a207e9f",
+          "source_id": "NMC-SONGYUAN",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202202/P020221028312829712369.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "宋元通宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-SONGYUAN"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "洪武通宝",
+            "洪武通寶",
+            "洪武通宝背京",
+            "洪武通寶背京",
+            "洪武通宝（背京）",
+            "洪武通寶（背京）"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-010",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-hongwu-jing.jpg",
+          "sha256": "aafe3e7521c3861d3720c3ac4256e8390e247d7aa219a3038a527b6e25a139dc",
+          "source_id": "NMC-HONGWU-JING",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202106/P020220906612912894838.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "洪武通宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-HONGWU-JING"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "天赞通宝",
+            "天贊通寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-011",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-tianzan.jpg",
+          "sha256": "63aaa79873b6c24565236ce485223a5a3dd921c3ff88093cfadcaee400a1d837",
+          "source_id": "NMC-TIANZAN",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220906597281034790.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "天赞通宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-TIANZAN"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "天策府宝",
+            "天策府寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-012",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-tiance.jpg",
+          "sha256": "0d04368c3f45f5bf4074016fce53c3a0d6ea2fea385c2326cdc3aeebe7a8b3d3",
+          "source_id": "NMC-TIANCE",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220906578554591823.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "天策府宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-TIANCE"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "保大元宝",
+            "保大元寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-013",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-baoda.jpg",
+          "sha256": "cd6918e65392c6b61f307b6478b148af50e784c1a57c203abf9b54d69efa1939",
+          "source_id": "NMC-BAODA",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026589143319846.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "保大元宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-BAODA"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "广政通宝",
+            "廣政通寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-014",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-guangzheng.jpg",
+          "sha256": "ddf1f2122962015b0b924c281a4dfadff210bd7b6875aa11df3e219e95d5a9ff",
+          "source_id": "NMC-GUANGZHENG",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026589360672834.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "广政通宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-GUANGZHENG"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "天德重宝",
+            "天德重寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-015",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-tiande-z.jpg",
+          "sha256": "ec63bba06b9cc7f27d93b993b5ee9b736095d304e5e2dfe26ec0679b3e6b513a",
+          "source_id": "NMC-TIANDE-Z",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301496590593714.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "天德重宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-TIANDE-Z"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "天德通宝",
+            "天德通寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-016",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-tiande-t.jpg",
+          "sha256": "8719e543432eca5e2583e5c542856d661fc318ed0f586318cecf5f5bc82f1ea3",
+          "source_id": "NMC-TIANDE-T",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301496253868792.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "天德通宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-TIANDE-T"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "咸康元宝",
+            "咸康元寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-017",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-xiankang.jpg",
+          "sha256": "d9c3915d513de561213c31d99f83d5bf45218aa95810743bcdd276c905339ef1",
+          "source_id": "NMC-XIANKANG",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026590423291850.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "咸康元宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-XIANKANG"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "光天元宝",
+            "光天元寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-018",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-guangtian.jpg",
+          "sha256": "345bd5547eae656059429d0397740018078741840c39db0c9ec26f386a911ac0",
+          "source_id": "NMC-GUANGTIAN",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026590620163822.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "光天元宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-GUANGTIAN"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "天汉元宝",
+            "天漢元寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-019",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-tianhan.jpg",
+          "sha256": "e702b30b44195d09d18ab70fbcf9eb44f0f0c96cd9a914f27be252a4136d772b",
+          "source_id": "NMC-TIANHAN",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026590812006406.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "天汉元宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-TIANHAN"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "乾亨重宝",
+            "乾亨重寶"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-020",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "path": ".private/assets/identity_nmc-qianheng.jpg",
+          "sha256": "10f0edd8e6051c8c4d8ca6ff216f7cd50017752d4f04e2973b457ba8e27ab632",
+          "source_id": "NMC-QIANHENG",
+          "url": "https://www.chnmuseum.cn/zp/zpml/201812/P020181218715702021849.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Public development source; not a sealed test sample",
+        "Image rights and independent domain review pending",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "乾亨重宝"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "NMC-QIANHENG"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "突骑施钱",
+            "突骑施铜钱",
+            "突骑施汗国方孔钱",
+            "突騎施錢",
+            "Türgesh cash",
+            "Turgesh cash",
+            "Anonymous Türgesh khagan cash-type bronze"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-021",
+      "image_assets": [
+        {
+          "filename": "specimen_1.jpg",
+          "path": ".private/assets/identity_ca-02_1.jpg",
+          "sha256": "ad0361d16567ed403e52b2f3987f3a856a45e5a41f6a0d4b3d1fddec378d9365",
+          "source_id": "CA-02",
+          "url": "https://cngcoins.com/Photos.AM/4-LO2GO8/4-LO4IPL.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "The ruler is anonymous; do not silently identify it as Sulu.",
+        "Reference and inscription readings are catalogue claims, not an independent reading.",
+        "Multilingual aliases are provisional; unlisted valid wording may be rejected",
+        "Source-grounded type attribution, not expert-adjudicated visual sufficiency or authenticity",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "突骑施钱"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "CA-02"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "喀喇汗王朝迪拉姆",
+            "喀喇汗迪拉姆",
+            "Qarakhanid dirham",
+            "Qarākhānid dirham",
+            "Yūsuf Qadir Khān dirham",
+            "Yusuf Qadir Khan dirham",
+            "Yūsuf Qadir Khān dirham of Kāshghar"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-022",
+      "image_assets": [
+        {
+          "filename": "specimen_1.jpg",
+          "path": ".private/assets/identity_ca-05_1.jpg",
+          "sha256": "1e827ff0c917374ad9b562c2db9e1b47e45511b1f26f800e083595a8d9628015",
+          "source_id": "CA-05",
+          "url": "https://hcr.ashmus.ox.ac.uk/images/coin/14514of.jpg"
+        },
+        {
+          "filename": "specimen_2.jpg",
+          "path": ".private/assets/identity_ca-05_2.jpg",
+          "sha256": "dfdbc5cbb3e179045a63e7765021fef305f17ccf7884fa9210c7d894044fbc03",
+          "source_id": "CA-05",
+          "url": "https://hcr.ashmus.ox.ac.uk/images/coin/14514rf.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Museum transcription and calendrical conversion accepted provisionally; no independent epigraphic check.",
+        "Noncommercial-use wording does not automatically authorise unrestricted public dataset distribution.",
+        "Multilingual aliases are provisional; unlisted valid wording may be rejected",
+        "Source-grounded type attribution, not expert-adjudicated visual sufficiency or authenticity",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "喀喇汗王朝迪拉姆"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "CA-05"
+      ],
+      "title": "古钱类型识别"
+    },
+    {
+      "answer_schema": {
+        "coin_type": "string: 标准币种名称；无法识别填写 unknown"
+      },
+      "category": "identity",
+      "expected": {
+        "coin_type": {
+          "accepted": [
+            "怛密王德拉克马",
+            "怛密王打兰",
+            "Termez Shah drachm",
+            "Termez Shah billon drachm",
+            "Termes drachm",
+            "Drachm of the ruler of Termes"
+          ],
+          "allowed_types": [
+            "string"
+          ],
+          "weight": 1.0
+        }
+      },
+      "id": "coin-id-023",
+      "image_assets": [
+        {
+          "filename": "specimen_1.jpg",
+          "path": ".private/assets/identity_ca-09_1.jpg",
+          "sha256": "aa21a403dc8dc47b923686218a7e9045d2d5224ef5bc7811c121f49beaa96bd6",
+          "source_id": "CA-09",
+          "url": "https://data1.geo.univie.ac.at/projects/dasantlitzdesfremden/sites/default/files/images/coins/08a_288_MK_GR_040052_01.jpg"
+        },
+        {
+          "filename": "specimen_2.jpg",
+          "path": ".private/assets/identity_ca-09_2.jpg",
+          "sha256": "cfedacb94ca5492ede891f29643681e752ec0c27e3a1db74d5055a1b144b6fc0",
+          "source_id": "CA-09",
+          "url": "https://data1.geo.univie.ac.at/projects/dasantlitzdesfremden/sites/default/files/images/coins/08b_288_MK_GR_040052_02.jpg"
+        }
+      ],
+      "instruction": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "limitations": [
+        "Termez mint has a question mark; exact mint not established.",
+        "The ruler title is a catalogue classification; the unclear legend should not become an exact reading task.",
+        "MK_GR_040052 is observed only in image filenames.",
+        "Multilingual aliases are provisional; unlisted valid wording may be rejected",
+        "Source-grounded type attribution, not expert-adjudicated visual sufficiency or authenticity",
+        "Open internet permitted; one run per model; catalog identity labels not specimen authenticity certification."
+      ],
+      "materials": [],
+      "modality": "image",
+      "oracle_answer": {
+        "coin_type": "怛密王德拉克马"
+      },
+      "scientific_status": "source_grounded_development_candidate_not_expert_adjudicated",
+      "source_ids": [
+        "CA-09"
+      ],
+      "title": "古钱类型识别"
+    }
+  ]
+}

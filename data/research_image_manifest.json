@@ -1,0 +1,170 @@
+[
+  {
+    "asset_id": "coin-id-001-image-a",
+    "path": ".private/assets/identity_nmc-dali.jpg",
+    "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735",
+    "source_id": "NMC-DALI",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301456754083555.jpg"
+  },
+  {
+    "asset_id": "coin-id-002-image-a",
+    "path": ".private/assets/identity_nmc-jianzhong.jpg",
+    "sha256": "5905be0ecf17e700b0329677e4a9139a298e7c7cc78825e9db6841a1a9ef5d27",
+    "source_id": "NMC-JIANZHONG",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026605008277020.jpg"
+  },
+  {
+    "asset_id": "coin-id-003-image-a",
+    "path": ".private/assets/identity_nmc-kaiyuan-turpan.jpg",
+    "sha256": "14775b969901df8da54f117b6df948c28fbe2a877c8560541dbfb6fa975424f7",
+    "source_id": "NMC-KAIYUAN-TURPAN",
+    "url": "https://www.chnmuseum.cn/zp/zpml/201812/P020181218748787621456.jpg"
+  },
+  {
+    "asset_id": "coin-id-005-image-a",
+    "path": ".private/assets/identity_nmc-knife5000.jpg",
+    "sha256": "81e1b0d330bd1396b3b46ba4e576959723601335012850aee3cff80246b0286c",
+    "source_id": "NMC-KNIFE5000",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202208/P020220906373835729918.jpg"
+  },
+  {
+    "asset_id": "coin-id-006-image-a",
+    "path": ".private/assets/identity_nmc-dabu.jpg",
+    "sha256": "2be424e42ce83edb3016eb801ff7ae0f9cbbccebf90384701ad3900cb9fb51bd",
+    "source_id": "NMC-DABU",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202106/P020220906374910576968.jpg"
+  },
+  {
+    "asset_id": "coin-id-007-image-a",
+    "path": ".private/assets/identity_nmc-guobao.jpg",
+    "sha256": "9cfea9aa8747c43d5d6c22702cbccbb1e478f41d713fc1a8a678aa177e6434c0",
+    "source_id": "NMC-GUOBAO",
+    "url": "https://www.chnmuseum.cn/zp/zpml/201812/P020220906376229016882.jpg"
+  },
+  {
+    "asset_id": "coin-id-008-image-a",
+    "path": ".private/assets/identity_nmc-daquan5000.jpg",
+    "sha256": "e6632bbf8e9c024d9c8007d0d63c4252f950e74d0c649af31e6e765b888512f6",
+    "source_id": "NMC-DAQUAN5000",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202202/P020220906380784235645.jpg"
+  },
+  {
+    "asset_id": "coin-id-009-image-a",
+    "path": ".private/assets/identity_nmc-songyuan.jpg",
+    "sha256": "d28887a834213540bed23cec5ec11702355cb84515abc4d950d3c8bc0a207e9f",
+    "source_id": "NMC-SONGYUAN",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202202/P020221028312829712369.jpg"
+  },
+  {
+    "asset_id": "coin-id-010-image-a",
+    "path": ".private/assets/identity_nmc-hongwu-jing.jpg",
+    "sha256": "aafe3e7521c3861d3720c3ac4256e8390e247d7aa219a3038a527b6e25a139dc",
+    "source_id": "NMC-HONGWU-JING",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202106/P020220906612912894838.jpg"
+  },
+  {
+    "asset_id": "coin-id-011-image-a",
+    "path": ".private/assets/identity_nmc-tianzan.jpg",
+    "sha256": "63aaa79873b6c24565236ce485223a5a3dd921c3ff88093cfadcaee400a1d837",
+    "source_id": "NMC-TIANZAN",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220906597281034790.jpg"
+  },
+  {
+    "asset_id": "coin-id-012-image-a",
+    "path": ".private/assets/identity_nmc-tiance.jpg",
+    "sha256": "0d04368c3f45f5bf4074016fce53c3a0d6ea2fea385c2326cdc3aeebe7a8b3d3",
+    "source_id": "NMC-TIANCE",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220906578554591823.jpg"
+  },
+  {
+    "asset_id": "coin-id-013-image-a",
+    "path": ".private/assets/identity_nmc-baoda.jpg",
+    "sha256": "cd6918e65392c6b61f307b6478b148af50e784c1a57c203abf9b54d69efa1939",
+    "source_id": "NMC-BAODA",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026589143319846.jpg"
+  },
+  {
+    "asset_id": "coin-id-014-image-a",
+    "path": ".private/assets/identity_nmc-guangzheng.jpg",
+    "sha256": "ddf1f2122962015b0b924c281a4dfadff210bd7b6875aa11df3e219e95d5a9ff",
+    "source_id": "NMC-GUANGZHENG",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026589360672834.jpg"
+  },
+  {
+    "asset_id": "coin-id-015-image-a",
+    "path": ".private/assets/identity_nmc-tiande-z.jpg",
+    "sha256": "ec63bba06b9cc7f27d93b993b5ee9b736095d304e5e2dfe26ec0679b3e6b513a",
+    "source_id": "NMC-TIANDE-Z",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301496590593714.jpg"
+  },
+  {
+    "asset_id": "coin-id-016-image-a",
+    "path": ".private/assets/identity_nmc-tiande-t.jpg",
+    "sha256": "8719e543432eca5e2583e5c542856d661fc318ed0f586318cecf5f5bc82f1ea3",
+    "source_id": "NMC-TIANDE-T",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301496253868792.jpg"
+  },
+  {
+    "asset_id": "coin-id-017-image-a",
+    "path": ".private/assets/identity_nmc-xiankang.jpg",
+    "sha256": "d9c3915d513de561213c31d99f83d5bf45218aa95810743bcdd276c905339ef1",
+    "source_id": "NMC-XIANKANG",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026590423291850.jpg"
+  },
+  {
+    "asset_id": "coin-id-018-image-a",
+    "path": ".private/assets/identity_nmc-guangtian.jpg",
+    "sha256": "345bd5547eae656059429d0397740018078741840c39db0c9ec26f386a911ac0",
+    "source_id": "NMC-GUANGTIAN",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026590620163822.jpg"
+  },
+  {
+    "asset_id": "coin-id-019-image-a",
+    "path": ".private/assets/identity_nmc-tianhan.jpg",
+    "sha256": "e702b30b44195d09d18ab70fbcf9eb44f0f0c96cd9a914f27be252a4136d772b",
+    "source_id": "NMC-TIANHAN",
+    "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026590812006406.jpg"
+  },
+  {
+    "asset_id": "coin-id-020-image-a",
+    "path": ".private/assets/identity_nmc-qianheng.jpg",
+    "sha256": "10f0edd8e6051c8c4d8ca6ff216f7cd50017752d4f04e2973b457ba8e27ab632",
+    "source_id": "NMC-QIANHENG",
+    "url": "https://www.chnmuseum.cn/zp/zpml/201812/P020181218715702021849.jpg"
+  },
+  {
+    "asset_id": "coin-id-021-image-1",
+    "path": ".private/assets/identity_ca-02_1.jpg",
+    "sha256": "ad0361d16567ed403e52b2f3987f3a856a45e5a41f6a0d4b3d1fddec378d9365",
+    "source_id": "CA-02",
+    "url": "https://cngcoins.com/Photos.AM/4-LO2GO8/4-LO4IPL.jpg"
+  },
+  {
+    "asset_id": "coin-id-022-image-1",
+    "path": ".private/assets/identity_ca-05_1.jpg",
+    "sha256": "1e827ff0c917374ad9b562c2db9e1b47e45511b1f26f800e083595a8d9628015",
+    "source_id": "CA-05",
+    "url": "https://hcr.ashmus.ox.ac.uk/images/coin/14514of.jpg"
+  },
+  {
+    "asset_id": "coin-id-022-image-2",
+    "path": ".private/assets/identity_ca-05_2.jpg",
+    "sha256": "dfdbc5cbb3e179045a63e7765021fef305f17ccf7884fa9210c7d894044fbc03",
+    "source_id": "CA-05",
+    "url": "https://hcr.ashmus.ox.ac.uk/images/coin/14514rf.jpg"
+  },
+  {
+    "asset_id": "coin-id-023-image-1",
+    "path": ".private/assets/identity_ca-09_1.jpg",
+    "sha256": "aa21a403dc8dc47b923686218a7e9045d2d5224ef5bc7811c121f49beaa96bd6",
+    "source_id": "CA-09",
+    "url": "https://data1.geo.univie.ac.at/projects/dasantlitzdesfremden/sites/default/files/images/coins/08a_288_MK_GR_040052_01.jpg"
+  },
+  {
+    "asset_id": "coin-id-023-image-2",
+    "path": ".private/assets/identity_ca-09_2.jpg",
+    "sha256": "cfedacb94ca5492ede891f29643681e752ec0c27e3a1db74d5055a1b144b6fc0",
+    "source_id": "CA-09",
+    "url": "https://data1.geo.univie.ac.at/projects/dasantlitzdesfremden/sites/default/files/images/coins/08b_288_MK_GR_040052_02.jpg"
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "version": "0.4.0",
+  "date": "2026-12-04",
+  "formal_routes": [
+    {
+      "provider": "sidereus",
+      "model": "gpt-6.2-astra",
+      "formal_trials": 22,
+      "http_status_counts": {
+        "200": 111,
+        "502": 7,
+        "None": 9,
+        "429": 4
+      },
+      "agent_stop_counts": {
+        "completed": 19,
+        "transport_failed": 1,
+        "wall_timeout": 2
+      },
+      "identity_scope": "provider-returned identifier only",
+      "task_success_rate": 0.6363636363636364
+    },
+    {
+      "provider": "sidereus",
+      "model": "gpt-6.2-sol",
+      "formal_trials": 22,
+      "http_status_counts": {
+        "200": 174,
+        "502": 7,
+        "None": 20,
+        "429": 7
+      },
+      "agent_stop_counts": {
+        "completed": 8,
+        "token_budget_exhausted": 10,
+        "transport_failed": 1,
+        "wall_timeout": 3
+      },
+      "identity_scope": "provider-returned identifier only",
+      "task_success_rate": 0.36363636363636365
+    },
+    {
+      "provider": "stepfun",
+      "model": "step-5",
+      "formal_trials": 22,
+      "http_status_counts": {
+        "200": 194,
+        "None": 8
+      },
+      "agent_stop_counts": {
+        "completed": 12,
+        "token_budget_exhausted": 9,
+        "transport_failed": 1
+      },
+      "identity_scope": "provider-returned identifier only",
+      "task_success_rate": 0.36363636363636365
+    },
+    {
+      "provider": "deepseek_official",
+      "model": "deepseek-flash",
+      "formal_trials": 22,
+      "http_status_counts": {
+        "200": 259,
+        "None": 4
+      },
+      "agent_stop_counts": {
+        "token_budget_exhausted": 17,
+        "completed": 5
+      },
+      "identity_scope": "provider-returned identifier only",
+      "task_success_rate": 0.22727272727272727
+    },
+    {
+      "provider": "stepfun",
+      "model": "step-3.7-flash",
+      "formal_trials": 22,
+      "http_status_counts": {
+        "200": 190,
+        "None": 6
+      },
+      "agent_stop_counts": {
+        "completed": 8,
+        "token_budget_exhausted": 11,
+        "provider_incomplete": 3
+      },
+      "identity_scope": "provider-returned identifier only",
+      "task_success_rate": 0.18181818181818182
+    },
+    {
+      "provider": "sidereus",
+      "model": "gpt-5.6-luna",
+      "formal_trials": 22,
+      "http_status_counts": {
+        "200": 150,
+        "502": 11,
+        "None": 59,
+        "429": 6
+      },
+      "agent_stop_counts": {
+        "transport_failed": 10,
+        "answer_not_written": 1,
+        "completed": 9,
+        "wall_timeout": 2
+      },
+      "identity_scope": "provider-returned identifier only",
+      "task_success_rate": 0.09090909090909091
+    },
+    {
+      "provider": "sidereus",
+      "model": "gpt-6-sol",
+      "formal_trials": 22,
+      "http_status_counts": {
+        "200": 158,
+        "502": 13,
+        "None": 40,
+        "429": 8
+      },
+      "agent_stop_counts": {
+        "completed": 8,
+        "transport_failed": 9,
+        "wall_timeout": 3,
+        "token_budget_exhausted": 2
+      },
+      "identity_scope": "provider-returned identifier only",
+      "task_success_rate": 0.09090909090909091
+    }
+  ],
+  "historical_availability_record": "data/terminal_provider_status.json",
+  "unavailable_routes_not_scored": [
+    {
+      "route": "SiliconFlow",
+      "models": [
+        "Qwen/Qwen3-VL-8B-Instruct",
+        "Qwen/Qwen3-VL-32B-Instruct"
+      ],
+      "observation": "HTTP 402 insufficient balance during compatibility attempts; not assigned zero identification scores"
+    },
+    {
+      "route": "OpenRouter",
+      "observation": "Discovered key had no remaining allowance; no inference attempted"
+    }
+  ],
+  "scope": "Availability and execution outcomes, not attestation of underlying model weights or a guarantee of current account balance."
+}

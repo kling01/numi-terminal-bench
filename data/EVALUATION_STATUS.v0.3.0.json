@@ -1,0 +1,33 @@
+{
+  "checked_date": "2026-12-04",
+  "protocol_version": "0.3.0",
+  "release_stage": "development_pilot_with_observed_runs",
+  "active_development_task_count": 23,
+  "active_declared_specimen_groups": 23,
+  "active_original_image_files": 25,
+  "frozen_accepted_aliases": 73,
+  "active_task_root": "tasks_terminal",
+  "active_spec": "data/terminal_task_specs.json",
+  "scientifically_qualified_task_count": 0,
+  "independent_numismatic_adjudication": "pending",
+  "descriptive_pilot_results_available": true,
+  "population_model_ranking_supported": false,
+  "authenticity_model_score_available": false,
+  "reported_model_count": 2,
+  "model_trials": 46,
+  "http_dispatches": 239,
+  "reported_total_tokens": 464316,
+  "artifact_recomputation": "PASS_RECOMPUTATION",
+  "primary_metric": "Open-internet terminal-agent exact-alias task success",
+  "results": "data/terminal_results.json",
+  "source_review": "docs/TASK_CATALOG.md",
+  "provider_availability": "data/terminal_provider_status.json",
+  "historical_v021_status": "data/EVALUATION_STATUS.v0.2.1.json",
+  "limits": [
+    "Provider-reported model IDs, underlying model identity not independently verified",
+    "Exact-alias misses can include acceptable unlisted synonyms",
+    "No repeat-run uncertainty or population ranking claim",
+    "Public images and gold are not a sealed test",
+    "No authenticity evaluation was run"
+  ]
+}

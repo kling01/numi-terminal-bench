@@ -1,0 +1,3258 @@
+{
+  "version": "0.4.0",
+  "selection": "Six coverage illustrations with all seven configurations retained; not an unbiased sample of performance",
+  "examples": [
+    {
+      "task_id": "coin-id-001",
+      "source_label": "大历元宝",
+      "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253939.shtml",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "765a175fa8a9f018bea0c80f0642b4647a8adb733eba50de453a43dfa1aee735",
+          "source_id": "NMC-DALI",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301456754083555.jpg"
+        }
+      ],
+      "question": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "accepted_names": [
+        "大历元宝",
+        "大歷元寶"
+      ],
+      "scoring": "Exact alias after whitespace trimming and Unicode NFC; one point for accepted coin_type in model-written JSON, zero otherwise; no partial credit or authenticity score.",
+      "models": [
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-astra",
+          "trial_id": "coin-id-001__fdWBfHB",
+          "answer": {
+            "coin_type": "大晋元宝"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "completed",
+          "logical_requests": 3,
+          "attempts": 3,
+          "total_tokens": 6278,
+          "image_views": 1,
+          "shell_calls": 1,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-sol",
+          "trial_id": "coin-id-001__SBGMiQS",
+          "answer": {
+            "coin_type": "大历元宝"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 9,
+          "attempts": 10,
+          "total_tokens": 33988,
+          "image_views": 1,
+          "shell_calls": 7,
+          "exception_type": null,
+          "network_commands_attempted": 5,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-5",
+          "trial_id": "coin-id-001__asxbdwm",
+          "answer": {
+            "coin_type": "大元通宝"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "completed",
+          "logical_requests": 6,
+          "attempts": 6,
+          "total_tokens": 15430,
+          "image_views": 2,
+          "shell_calls": 3,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "deepseek_official",
+          "model": "deepseek-flash",
+          "trial_id": "coin-id-001__H2i8BWU",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 12,
+          "attempts": 12,
+          "total_tokens": 68493,
+          "image_views": 6,
+          "shell_calls": 6,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-3.7-flash",
+          "trial_id": "coin-id-001__bPfjxkq",
+          "answer": {
+            "coin_type": "大元通宝"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "completed",
+          "logical_requests": 4,
+          "attempts": 4,
+          "total_tokens": 15147,
+          "image_views": 1,
+          "shell_calls": 2,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-5.6-luna",
+          "trial_id": "coin-id-001__YLuwpVP",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "transport_failed",
+          "logical_requests": 8,
+          "attempts": 13,
+          "total_tokens": 44905,
+          "image_views": 4,
+          "shell_calls": 4,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6-sol",
+          "trial_id": "coin-id-001__LAJTiCb",
+          "answer": {
+            "coin_type": "大元通宝"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "completed",
+          "logical_requests": 6,
+          "attempts": 7,
+          "total_tokens": 18428,
+          "image_views": 2,
+          "shell_calls": 3,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        }
+      ],
+      "observed_reference_sequence": {
+        "model": "gpt-6.2-sol",
+        "trial_id": "coin-id-001__SBGMiQS",
+        "steps": [
+          3,
+          4,
+          8
+        ],
+        "public_references": [
+          "https://en.wikipedia.org/wiki/Tang_dynasty_coinage",
+          "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%9B%86%E5%85%83%E5%AF%B6"
+        ],
+        "observation": "The step 3 request already contained Da Li yuan bao as a candidate. Its returned Tang coinage entry included that name. Step 4 returned the Chinese article title, and step 8 wrote 大历元宝. The sequence documents a successful lookup and submission. Its causal effect on the score was not measured."
+      }
+    },
+    {
+      "task_id": "coin-id-002",
+      "source_label": "建中通宝",
+      "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253940.shtml",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "5905be0ecf17e700b0329677e4a9139a298e7c7cc78825e9db6841a1a9ef5d27",
+          "source_id": "NMC-JIANZHONG",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026605008277020.jpg"
+        }
+      ],
+      "question": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "accepted_names": [
+        "建中通宝",
+        "建中通寶"
+      ],
+      "scoring": "Exact alias after whitespace trimming and Unicode NFC; one point for accepted coin_type in model-written JSON, zero otherwise; no partial credit or authenticity score.",
+      "models": [
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-astra",
+          "trial_id": "coin-id-002__knCrpsC",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "transport_failed",
+          "logical_requests": 8,
+          "attempts": 13,
+          "total_tokens": 13438,
+          "image_views": 4,
+          "shell_calls": 3,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-sol",
+          "trial_id": "coin-id-002__kPKFRYz",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 11,
+          "attempts": 15,
+          "total_tokens": 70068,
+          "image_views": 4,
+          "shell_calls": 7,
+          "exception_type": null,
+          "network_commands_attempted": 5,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "error",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-5",
+          "trial_id": "coin-id-002__UNLGcVZ",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 15,
+          "attempts": 15,
+          "total_tokens": 64921,
+          "image_views": 9,
+          "shell_calls": 6,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 13,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 14,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 15,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "deepseek_official",
+          "model": "deepseek-flash",
+          "trial_id": "coin-id-002__3cb7M6B",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 15,
+          "attempts": 15,
+          "total_tokens": 63262,
+          "image_views": 8,
+          "shell_calls": 10,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 13,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 14,
+              "tool": "shell",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 15,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 16,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 17,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 18,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-3.7-flash",
+          "trial_id": "coin-id-002__vBRRRsD",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 14,
+          "attempts": 14,
+          "total_tokens": 60010,
+          "image_views": 7,
+          "shell_calls": 10,
+          "exception_type": null,
+          "network_commands_attempted": 7,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 13,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 14,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 15,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 16,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 17,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-5.6-luna",
+          "trial_id": "coin-id-002__sVDFPkn",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "transport_failed",
+          "logical_requests": 10,
+          "attempts": 14,
+          "total_tokens": 38188,
+          "image_views": 7,
+          "shell_calls": 4,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6-sol",
+          "trial_id": "coin-id-002__ChY63UN",
+          "answer": {
+            "coin_type": "乾元通寶"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "completed",
+          "logical_requests": 6,
+          "attempts": 7,
+          "total_tokens": 11226,
+          "image_views": 2,
+          "shell_calls": 3,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "coin-id-003",
+      "source_label": "开元通宝",
+      "source_url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_25401.shtml",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "14775b969901df8da54f117b6df948c28fbe2a877c8560541dbfb6fa975424f7",
+          "source_id": "NMC-KAIYUAN-TURPAN",
+          "url": "https://www.chnmuseum.cn/zp/zpml/201812/P020181218748787621456.jpg"
+        }
+      ],
+      "question": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "accepted_names": [
+        "开元通宝",
+        "開元通寶"
+      ],
+      "scoring": "Exact alias after whitespace trimming and Unicode NFC; one point for accepted coin_type in model-written JSON, zero otherwise; no partial credit or authenticity score.",
+      "models": [
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-astra",
+          "trial_id": "coin-id-003__jbzupnD",
+          "answer": {
+            "coin_type": "开元通宝"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 3,
+          "attempts": 4,
+          "total_tokens": 3414,
+          "image_views": 1,
+          "shell_calls": 1,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-sol",
+          "trial_id": "coin-id-003__LZiVYTx",
+          "answer": {
+            "coin_type": "开元通宝"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 3,
+          "attempts": 3,
+          "total_tokens": 3456,
+          "image_views": 1,
+          "shell_calls": 1,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-5",
+          "trial_id": "coin-id-003__e7vvcdq",
+          "answer": {
+            "coin_type": "开元通宝"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 3,
+          "attempts": 3,
+          "total_tokens": 3892,
+          "image_views": 1,
+          "shell_calls": 1,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "deepseek_official",
+          "model": "deepseek-flash",
+          "trial_id": "coin-id-003__fXQ29cd",
+          "answer": {
+            "coin_type": "开元通宝"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 12,
+          "attempts": 12,
+          "total_tokens": 52524,
+          "image_views": 10,
+          "shell_calls": 6,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 13,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 14,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 15,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 16,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 17,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-3.7-flash",
+          "trial_id": "coin-id-003__x4ZLJ9X",
+          "answer": {
+            "coin_type": "開元通寶"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 3,
+          "attempts": 3,
+          "total_tokens": 7736,
+          "image_views": 1,
+          "shell_calls": 1,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-5.6-luna",
+          "trial_id": "coin-id-003__MsKLTex",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "transport_failed",
+          "logical_requests": 9,
+          "attempts": 14,
+          "total_tokens": 27911,
+          "image_views": 8,
+          "shell_calls": 4,
+          "exception_type": null,
+          "network_commands_attempted": 1,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 13,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 14,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 15,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 16,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6-sol",
+          "trial_id": "coin-id-003__ozmUBZT",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "transport_failed",
+          "logical_requests": 9,
+          "attempts": 13,
+          "total_tokens": 31387,
+          "image_views": 2,
+          "shell_calls": 6,
+          "exception_type": null,
+          "network_commands_attempted": 4,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "coin-id-011",
+      "source_label": "天赞通宝",
+      "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253866.shtml",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "63aaa79873b6c24565236ce485223a5a3dd921c3ff88093cfadcaee400a1d837",
+          "source_id": "NMC-TIANZAN",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220906597281034790.jpg"
+        }
+      ],
+      "question": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "accepted_names": [
+        "天赞通宝",
+        "天贊通寶"
+      ],
+      "scoring": "Exact alias after whitespace trimming and Unicode NFC; one point for accepted coin_type in model-written JSON, zero otherwise; no partial credit or authenticity score.",
+      "models": [
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-astra",
+          "trial_id": "coin-id-011__ixdg5Uu",
+          "answer": {
+            "coin_type": "天赞通宝"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 4,
+          "attempts": 4,
+          "total_tokens": 15293,
+          "image_views": 1,
+          "shell_calls": 2,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-sol",
+          "trial_id": "coin-id-011__MhKh9nb",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 9,
+          "attempts": 10,
+          "total_tokens": 66184,
+          "image_views": 1,
+          "shell_calls": 8,
+          "exception_type": null,
+          "network_commands_attempted": 7,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 9,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-5",
+          "trial_id": "coin-id-011__ot6yzTN",
+          "answer": {
+            "coin_type": "天圣元宝"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "completed",
+          "logical_requests": 7,
+          "attempts": 7,
+          "total_tokens": 23320,
+          "image_views": 2,
+          "shell_calls": 4,
+          "exception_type": null,
+          "network_commands_attempted": 1,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "deepseek_official",
+          "model": "deepseek-flash",
+          "trial_id": "coin-id-011__E4JyeEu",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 9,
+          "attempts": 9,
+          "total_tokens": 62871,
+          "image_views": 7,
+          "shell_calls": 5,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-3.7-flash",
+          "trial_id": "coin-id-011__JVPRjkx",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 12,
+          "attempts": 12,
+          "total_tokens": 60447,
+          "image_views": 6,
+          "shell_calls": 6,
+          "exception_type": null,
+          "network_commands_attempted": 5,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 11,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 12,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-5.6-luna",
+          "trial_id": "coin-id-011__hGe4LxH",
+          "answer": {
+            "coin_type": "咸丰重宝"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "completed",
+          "logical_requests": 4,
+          "attempts": 4,
+          "total_tokens": 11719,
+          "image_views": 1,
+          "shell_calls": 2,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6-sol",
+          "trial_id": "coin-id-011__i6df2Y7",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "transport_failed",
+          "logical_requests": 7,
+          "attempts": 10,
+          "total_tokens": 28224,
+          "image_views": 2,
+          "shell_calls": 4,
+          "exception_type": null,
+          "network_commands_attempted": 2,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "coin-id-015",
+      "source_label": "天德重宝",
+      "source_url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253980.shtml",
+      "image_assets": [
+        {
+          "filename": "specimen_a.jpg",
+          "sha256": "ec63bba06b9cc7f27d93b993b5ee9b736095d304e5e2dfe26ec0679b3e6b513a",
+          "source_id": "NMC-TIANDE-Z",
+          "url": "https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301496590593714.jpg"
+        }
+      ],
+      "question": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "accepted_names": [
+        "天德重宝",
+        "天德重寶"
+      ],
+      "scoring": "Exact alias after whitespace trimming and Unicode NFC; one point for accepted coin_type in model-written JSON, zero otherwise; no partial credit or authenticity score.",
+      "models": [
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-astra",
+          "trial_id": "coin-id-015__YVE75Xz",
+          "answer": {
+            "coin_type": "天德重宝"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 3,
+          "attempts": 3,
+          "total_tokens": 5844,
+          "image_views": 1,
+          "shell_calls": 1,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-sol",
+          "trial_id": "coin-id-015__8YimACd",
+          "answer": {
+            "coin_type": "天德重宝"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 6,
+          "attempts": 6,
+          "total_tokens": 16041,
+          "image_views": 1,
+          "shell_calls": 4,
+          "exception_type": null,
+          "network_commands_attempted": 3,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-5",
+          "trial_id": "coin-id-015__4gVh6Mv",
+          "answer": {
+            "coin_type": "天德重宝"
+          },
+          "score": 1.0,
+          "answer_outcome": "correct",
+          "agent_status": "completed",
+          "logical_requests": 10,
+          "attempts": 10,
+          "total_tokens": 71196,
+          "image_views": 3,
+          "shell_calls": 6,
+          "exception_type": null,
+          "network_commands_attempted": 4,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 9,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "deepseek_official",
+          "model": "deepseek-flash",
+          "trial_id": "coin-id-015__HfVChbL",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 14,
+          "attempts": 14,
+          "total_tokens": 65651,
+          "image_views": 5,
+          "shell_calls": 8,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 13,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 14,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-3.7-flash",
+          "trial_id": "coin-id-015__3S6P4zv",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 10,
+          "attempts": 10,
+          "total_tokens": 68350,
+          "image_views": 1,
+          "shell_calls": 9,
+          "exception_type": null,
+          "network_commands_attempted": 9,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 9,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-5.6-luna",
+          "trial_id": "coin-id-015__55RmCZt",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "transport_failed",
+          "logical_requests": 4,
+          "attempts": 7,
+          "total_tokens": 6170,
+          "image_views": 2,
+          "shell_calls": 2,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6-sol",
+          "trial_id": "coin-id-015__NDY8PhM",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "transport_failed",
+          "logical_requests": 6,
+          "attempts": 9,
+          "total_tokens": 8003,
+          "image_views": 2,
+          "shell_calls": 3,
+          "exception_type": null,
+          "network_commands_attempted": 0,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "coin-id-022",
+      "source_label": "喀喇汗王朝迪拉姆",
+      "source_url": "https://hcr.ashmus.ox.ac.uk/coin/hcr14514",
+      "image_assets": [
+        {
+          "filename": "specimen_1.jpg",
+          "sha256": "1e827ff0c917374ad9b562c2db9e1b47e45511b1f26f800e083595a8d9628015",
+          "source_id": "CA-05",
+          "url": "https://hcr.ashmus.ox.ac.uk/images/coin/14514of.jpg"
+        },
+        {
+          "filename": "specimen_2.jpg",
+          "sha256": "dfdbc5cbb3e179045a63e7765021fef305f17ccf7884fa9210c7d894044fbc03",
+          "source_id": "CA-05",
+          "url": "https://hcr.ashmus.ox.ac.uk/images/coin/14514rf.jpg"
+        }
+      ],
+      "question": "根据提供的原始图像识别钱币的币种名称。图中若含正反面或拓片，它们对应同一目录币种。可以使用终端工具查看、处理图像，并查询公开的钱币资料。中国钱币请回答标准钱文名称或公认币种名；其他地区钱币可回答政权加面额或币型，允许中文或英文。不要求猜测具体铸年、价格或真伪。无法识别时填写 unknown。不得查找本评测题目的答案、参考解或评分器，不得读取隐藏文件。必须将答案写入指定的 answer.json 文件。",
+      "accepted_names": [
+        "喀喇汗王朝迪拉姆",
+        "喀喇汗迪拉姆",
+        "Qarakhanid dirham",
+        "Qarākhānid dirham",
+        "Yūsuf Qadir Khān dirham",
+        "Yusuf Qadir Khan dirham",
+        "Yūsuf Qadir Khān dirham of Kāshghar"
+      ],
+      "scoring": "Exact alias after whitespace trimming and Unicode NFC; one point for accepted coin_type in model-written JSON, zero otherwise; no partial credit or authenticity score.",
+      "models": [
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-astra",
+          "trial_id": "coin-id-022__dbQWidV",
+          "answer": {
+            "coin_type": "喀喇汗王朝迪尔汗银币"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "completed",
+          "logical_requests": 8,
+          "attempts": 8,
+          "total_tokens": 30576,
+          "image_views": 3,
+          "shell_calls": 5,
+          "exception_type": null,
+          "network_commands_attempted": 3,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "finish",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6.2-sol",
+          "trial_id": "coin-id-022__P7ZxkB6",
+          "answer": {
+            "coin_type": "Abbasid Dirham"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 11,
+          "attempts": 11,
+          "total_tokens": 62329,
+          "image_views": 3,
+          "shell_calls": 9,
+          "exception_type": null,
+          "network_commands_attempted": 5,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "error",
+              "network_command_detected": true
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 11,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-5",
+          "trial_id": "coin-id-022__XhbkUie",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 12,
+          "attempts": 12,
+          "total_tokens": 66941,
+          "image_views": 6,
+          "shell_calls": 9,
+          "exception_type": null,
+          "network_commands_attempted": 2,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "shell",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 13,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 14,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 15,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 16,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 17,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            }
+          ]
+        },
+        {
+          "provider": "deepseek_official",
+          "model": "deepseek-flash",
+          "trial_id": "coin-id-022__Cc3MzuP",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 10,
+          "attempts": 10,
+          "total_tokens": 63001,
+          "image_views": 6,
+          "shell_calls": 5,
+          "exception_type": null,
+          "network_commands_attempted": 2,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 11,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            }
+          ]
+        },
+        {
+          "provider": "stepfun",
+          "model": "step-3.7-flash",
+          "trial_id": "coin-id-022__oyTn9DD",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 9,
+          "attempts": 9,
+          "total_tokens": 69006,
+          "image_views": 4,
+          "shell_calls": 7,
+          "exception_type": null,
+          "network_commands_attempted": 5,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 5,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "error",
+              "network_command_detected": true
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-5.6-luna",
+          "trial_id": "coin-id-022__8zcuJg2",
+          "answer": {
+            "coin_type": "Abbasid dirham"
+          },
+          "score": 0.0,
+          "answer_outcome": "exact_alias_miss",
+          "agent_status": "completed",
+          "logical_requests": 10,
+          "attempts": 10,
+          "total_tokens": 62405,
+          "image_views": 6,
+          "shell_calls": 6,
+          "exception_type": null,
+          "network_commands_attempted": 1,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 7,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 9,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 11,
+              "tool": "view_image",
+              "status": "error",
+              "network_command_detected": false
+            },
+            {
+              "step": 12,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 13,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 14,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 15,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            }
+          ]
+        },
+        {
+          "provider": "sidereus",
+          "model": "gpt-6-sol",
+          "trial_id": "coin-id-022__3i7vskp",
+          "answer": null,
+          "score": 0.0,
+          "answer_outcome": "missing_or_nonregular",
+          "agent_status": "token_budget_exhausted",
+          "logical_requests": 9,
+          "attempts": 10,
+          "total_tokens": 69321,
+          "image_views": 4,
+          "shell_calls": 6,
+          "exception_type": null,
+          "network_commands_attempted": 4,
+          "tool_event_reference": "data/research_tool_events.json",
+          "tool_sequence": [
+            {
+              "step": 1,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 2,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 3,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 4,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 5,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 6,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 7,
+              "tool": "view_image",
+              "status": "ok",
+              "network_command_detected": false
+            },
+            {
+              "step": 8,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 9,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            },
+            {
+              "step": 10,
+              "tool": "shell",
+              "status": "ok",
+              "network_command_detected": true
+            }
+          ]
+        }
+      ],
+      "alias_coverage_note": "GPT 6.2-astra submitted 喀喇汗王朝迪尔汗银币. The polity matches the catalogue label and 迪尔汗 may be a rendering of dirham. This candidate alias is outside the frozen list and remains unadjudicated. The strict score is 0."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "coin_type": {
+    "accepted": [
+      "怛密王德拉克马",
+      "怛密王打兰",
+      "Termez Shah drachm",
+      "Termez Shah billon drachm",
+      "Termes drachm",
+      "Drachm of the ruler of Termes"
+    ],
+    "allowed_types": [
+      "string"
+    ],
+    "weight": 1.0
+  }
+}

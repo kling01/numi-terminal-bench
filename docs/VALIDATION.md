@@ -1,46 +1,45 @@
 # Validation and research readiness
 
-Checked 2026-12-04. **The active 23-specimen pack is a development resource. It has no expert-adjudicated release set, ancient-authentication accuracy or model leaderboard.** Current version is 0.2.1; frozen v0.2 audit findings and all pilot failures are retained.
+The current v0.4.0 release reports descriptive terminal-agent results on 22 public development tasks. Independent numerical verification does not replace expert numismatic label adjudication, which remains pending.
 
-## Engineering and audit evidence
+## Current checks
 
-| Check | Observed result | Interpretation |
-|---|---|---|
-| Repository unit tests | 34/34 pass | Builder, strict scorer, schemas, image/secret boundaries and direct-diagnostic logic |
-| Budget proxy integration tests | 11/11 pass, including published copy | Loopback fixtures verify persistent 4-per-trial/8-total caps, duplicate reservations, crash handling, model mismatch, deadline and received-token latch |
-| Independent engineering CLI checks | 745 actual verifier invocations across 23 tasks | Canonical answers pass; wrong/malformed variants behave as specified; explicit source aliases exposed two fairness failures |
-| Independent science checks | 78 actual scorer CLI invocations; 25 media hashes and 23 source links checked | Source mapping and simple priors; not expert authentication or model calibration |
-| Independent task reviews | 46 recorded reviews, 10 criteria each, from two fresh contexts | Two contexts of the same assistant system, not two vendor models or domain experts |
-| v0.2.1 alias correction | Seven formerly rejected source-backed names now earn 1; two revised native oracle tasks each earn 1 with no exception | Only `coin-id-004/tests/expected.json` and `coin-id-005/tests/expected.json` changed; frozen pilot task bytes unchanged |
-| Native offline oracle | 23/23 reward 1.0, zero exceptions; revised 004/005 separately rechecked | Engineering execution only; 23 physical specimens, not 25 |
-| Native GPT 6.2 trial | One attempted task, reward 0, missing answer and agent exception | Budget-limited integration failure, not valid-submission identification accuracy |
-| Independent native recomputation | 24 checks agree; 12 input artifact hashes unchanged | Requests, usage, delivered-image hash, output failure, reward and budget stop independently reconciled |
-| Manuscript | Six-page PDF compiled, visually checked on all pages; source archive matches | Protocol/development draft, authors pending; no third-party image figures |
+- All 154 formal trial outputs were independently rescored from the saved answer files. The saved-file scores, original separate-verifier rewards, schema outcomes, model/provider attribution, request counts and returned token totals agree. One auxiliary end-of-run existence flag disagrees with a documented correct saved file; it is retained and disclosed in the [diagnostic record](../data/research_diagnostics.json), with no score change.
+- Each of seven provider/model routes completed a separate multi-round image/tool/file compatibility fixture. These synthetic checks are not coin-recognition scores.
+- The frozen public source pack can be rebuilt locally: 310 compared task files match the formal profile, and the published dry-run launcher selects 22 tasks and excludes coin-id-004. This reproduction check called no model and started no Docker workload.
+- The full repository test suite passed 95 tests after the research-profile adapter, launcher and public-result exporter were added. It covers state continuation, bounded retries, grading and complete/sanitized result export; it is not a scientific validity certificate.
+- The public export retains 154 unique provider/model/task records, validates the independent QA bindings, and exports only selected answer, usage and tool-event metadata. It omits original images, request bodies, private reasoning and source-page contents.
 
-The full 23-task native offline oracle result is recorded in `data/ORACLE_VALIDATION.json`. It is an execution check, not a model score. Its agent environment adds the documented offline Docker Compose overlay to the public-agent task files; the task-file binding and that difference are retained. Earlier v0.1 native oracle/nop evidence is historical and is not added to the current sample count.
+See the [run provenance](../data/research_run_provenance.json), [public results](../data/research_results.json), [tool-event metadata](../data/research_tool_events.json), [protocol](RESEARCH_PROTOCOL.md) and [every source/ground-truth entry](TASK_CATALOG.md). The independent arithmetic tool is [recompute_terminal_results.py](../tools/recompute_terminal_results.py).
 
-Harbor 0.27.0, Docker Engine 27.5.1 and pinned `python:3.11.9-slim-bookworm@sha256:8fb099199b9f2d70342674bd9dbccd3ed03a258f26bbd1d556822c6dfc60c317` were used. The default agent profile permits general internet access. The separate verifier is statically offline. Task files keep gold outside the agent build context, but adversarial isolation and source/background controls are not claimed complete.
+## Interpretation
 
-## Frozen audit and source-backed correction
+This remains a small, purposefully selected, public development collection. It has no sealed test split, independent domain-expert adjudication or repeated-run variance estimate. Nineteen scored entries come from one museum. Different scripts and regions use different naming granularity. Exact aliases can reject valid unlisted synonyms. A correct name does not authenticate a specimen.
 
-The frozen v0.2 audit concluded `needs_revision` for 004/005 and `needs_evidence` for the other 21 tasks. It found false negatives for explicitly documented aliases: 和阗马钱 and 错金刀／金错刀／金刀. Version 0.2.1 adds these and their listed traditional-script forms. Before/after receipts and the original judgments remain separate. No judged model response drove the amendment.
+The score includes image inspection, tool use, internet access, API reliability, budget management and answer-file delivery. A missing file is not evidence of a wrong identification. Runtime and HTTP failures remain visible, including when an earlier saved answer earns credit.
 
-Open naming questions include whether the historical reading 宋通元宝 counts as a current type name, and the acceptable granularity of names such as 大泉五千铜钱. International issuer/denomination/type depth also requires expert agreement. Exact aliases do not accept every semantically correct paraphrase.
+## Historical evidence
 
-The audit's built-in runtime adapter supports a different Sparkflare contract; all 23 actual built-in probes returned unsupported, so `runtime_checks_complete=false` remains. Custom CLI and native Harbor evidence are attached separately. No automated audit all-clear, scientific pass or release qualification is claimed.
+The [v0.2.1 engineering and data audit](VALIDATION_v0.2.1.md) and [v0.3.0 results](LEADERBOARD_v0.3.0.md) remain separate. The original six-request adapter omitted returned continuation state; see [evaluation status](KNOWN_ISSUES.md). The current profile changes several factors together, so score differences cannot identify the effect of one repair. No outcome-based reruns or post-result alias changes were used.
 
-`data/AUDIT_SUMMARY.json` is the current compact summary. The prior summary is retained as `data/AUDIT_SUMMARY.v0.1.json`. Raw snapshots, role-specific sources, cited evidence and sealed review records remain in private local storage.
+## Recheck the public saved-answer scores
 
-## Model evidence and cost
+The public JSON contains every submitted `coin_type` that is safe to publish, the frozen alias lists and each recorded score. Recompute these without an API or Docker:
 
-[MODEL_PILOT.md](MODEL_PILOT.md) distinguishes the two direct-image diagnostics from the native Codex attempt. Both direct diagnostics produced valid but wrong v0.1 answers. In the native attempt the model inspected the exact original JPEG, tried an unavailable shell command and failed to write its required answer. After three requests, 41,545 received tokens exceeded the frozen future-dispatch stop threshold; the later request and common control were not forwarded. Reward 0 is a missing-output result, not pure visual accuracy.
+```sh
+python3 - <<'PY'
+import json
+from pathlib import Path
+from tools.verifier import grade_answer
+results = json.loads(Path('data/research_results.json').read_text())
+specs = {t['id']: t for t in json.loads(Path('data/research_task_specs.json').read_text())['tasks']}
+for row in results['trials']:
+    if row['answer_redacted']:
+        raise SystemExit('An answer is redacted; this row requires the retained private audit.')
+    reward = grade_answer(specs[row['task_id']]['expected'], row['answer'])['reward']
+    assert reward == row['score'], (row['model'], row['task_id'])
+print('All 154 published saved-answer scores agree.')
+PY
+```
 
-There were no upstream retries or model switches. The initial setup failure had zero model requests and was repaired with the same pinned official client package. Model-capability metadata defaults and public networking are documented limitations. Actual provider billing is unknown; Harbor's USD 0.0740884 figure is an estimate. The host proxy has been stopped.
-
-Mini was advertised but rejected by the actual route; no repeat inference was made merely because inventory still listed it. Claude was not listed and was not tested. WorkBuddy authentication had failed; zero WorkBuddy scout outputs are counted. Completed source searches and native research/audit contexts supplied the actual materials.
-
-## Remaining research requirements
-
-Independent numismatic labels and image-sufficiency judgments, source diversity, rights-cleared media, matched normal/uncertain controls, source/object/forgery-family splits and adequately calibrated baselines remain pending. The 12 diagnostic source cases and two teaching keys are not executable tests. Generic caution, source forgery labels and museum membership do not substitute for observable diagnostic evidence.
-
-Local task contracts use reserved research IDs. The general Harness validator does not recognize this task-specific provider preflight or the local-only task registration; no global Harness READY or scientific-claim promotion is asserted. This bookkeeping limit did not change the user-authorized route, sealed-data boundary or observed local execution evidence.
+This checks the published answers against the published gold, not the underlying provider identity, original task execution or label quality. The full private raw-artifact audit also reconciles original verifier output, requests and tool traces; its bindings are in the public provenance.

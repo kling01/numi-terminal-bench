@@ -1,6 +1,7 @@
 """Offline wire-level tests for the bounded Harbor image/terminal adapter."""
 import asyncio
 import base64
+import contextvars
 import json
 import os
 from pathlib import Path
@@ -135,14 +136,51 @@ class TerminalAgentTests(unittest.TestCase):
         self.assertIn('data:image/png;base64,', json.dumps(messages[assistant_pos + 3:]))
 
     def test_siliconflow_dispatch_throttle_is_shared_between_agents(self):
+        from tools import numi_terminal_agent as adapter
+
+        caller = contextvars.ContextVar('throttle_test_agent')
+        reservations, dispatches = [], []
+        original_throttle = adapter.siliconflow_start_throttle
+        original_post = adapter.httpx.AsyncClient.post
+
+        async def observe_reservation():
+            await original_throttle()
+            # This value is the real monotonic admission slot, written under
+            # the shared lock. Reading it here adds no yield or fake clock.
+            reservations.append((caller.get(), adapter._SILICONFLOW_LAST_START))
+
+        async def observe_dispatch(client, *args, **kwargs):
+            dispatches.append((caller.get(), time.monotonic()))
+            # Delivery can lag differently for each request. Exercise that
+            # boundary deliberately while still making both real HTTP calls.
+            if len(dispatches) == 1:
+                await asyncio.sleep(0.2)
+            return await original_post(client, *args, **kwargs)
+
+        async def run_one(index, agent):
+            caller.set(index)
+            await agent.run('Write answer file.', self.env, SimpleNamespace())
+
         async def run_pair():
             agents = [NumiVisionTerminalAgent(logs_dir=self.logs / str(i), model_name='test-vision', protocol='responses', endpoint_env='TEST_NUMI_ENDPOINT', api_key_env='TEST_NUMI_KEY', provider_label='siliconflow', max_requests=1) for i in range(2)]
-            await asyncio.gather(*(a.run('Write answer file.', self.env, SimpleNamespace()) for a in agents))
+            await asyncio.gather(*(run_one(i, agent) for i, agent in enumerate(agents)))
         with ScriptServer([response_call('finish', {}), response_call('finish', {})]) as server:
-            with patch.dict(os.environ, {'TEST_NUMI_ENDPOINT': server.url, 'TEST_NUMI_KEY': 'offline-test'}):
+            with patch.dict(os.environ, {'TEST_NUMI_ENDPOINT': server.url, 'TEST_NUMI_KEY': 'offline-test'}), \
+                    patch.object(adapter, 'siliconflow_start_throttle', observe_reservation), \
+                    patch.object(adapter.httpx.AsyncClient, 'post', observe_dispatch):
                 asyncio.run(run_pair())
-        self.assertEqual(len(server.request_times), 2)
-        self.assertGreaterEqual(server.request_times[1] - server.request_times[0], 0.98)
+        self.assertEqual(len(server.requests), 2)
+        self.assertEqual(len(reservations), 2)
+        self.assertEqual(len(dispatches), 2)
+        self.assertEqual({index for index, _ in reservations}, {0, 1})
+        self.assertEqual({index for index, _ in dispatches}, {0, 1})
+        slots = sorted(timestamp for _, timestamp in reservations)
+        self.assertGreaterEqual(slots[1] - slots[0], 1.0)
+        for index, dispatched_at in dispatches:
+            self.assertGreaterEqual(dispatched_at, dict(reservations)[index])
+            record = json.loads((self.logs / str(index) / 'requests/01/response.json').read_text())
+            self.assertTrue(record['http_dispatch_started'])
+            self.assertEqual(record['http_status'], 200)
 
     def test_model_mismatch_never_executes_returned_command(self):
         with ScriptServer([response_call('shell', {'command': 'touch /app/should-not-exist'}, model='wrong-model')]) as server:

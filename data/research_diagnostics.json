@@ -1,0 +1,43 @@
+{
+  "version": "0.4.0",
+  "auxiliary_presence_disagreements": [
+    {
+      "trial_id": "coin-id-005__QfrRkdH",
+      "task": "coin-id-005",
+      "model": "gpt-5.6-luna",
+      "provider": "sidereus",
+      "raw_metadata": {
+        "answer_file_present": false,
+        "agent_status": "answer_not_written"
+      },
+      "collected_artifact": {
+        "is_regular_file": true,
+        "is_symlink": false,
+        "size_bytes": 32,
+        "sha256": "a14d16fa8f9c7d3072aef26c8aa547dfc544589978b12724e8c1038f6d77dffe",
+        "answer": {
+          "coin_type": "一刀平五千"
+        },
+        "manifest_status": "ok"
+      },
+      "write_evidence": {
+        "tool_step": 4,
+        "api_attempt": 4,
+        "tool": "shell",
+        "synchronous_write_then_cat": true,
+        "shell_return_code": 0,
+        "stdout_exactly_matches_collected_answer": true,
+        "later_tool_calls": 0
+      },
+      "grading": {
+        "original_separate_verifier": 1.0,
+        "independent_strict_recompute": 1.0,
+        "schema_valid": true,
+        "score_change": false
+      },
+      "interpretation": "Final auxiliary presence flag is a false negative relative to the documented synchronous write, successful artifact collection and independent verifier. The raw flag/status must remain unchanged and be disclosed separately from answer_outcome and score.",
+      "root_cause": "Unresolved: the final presence check has a five-second timeout and suppresses exceptions, but no event records whether this check timed out, returned nonzero, or otherwise failed. Do not assert a timeout occurred.",
+      "qa_handling": "Explicitly disclosed auxiliary telemetry disagreement; original flag, status, answer and score retained."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "coin_type": {
+    "accepted": [
+      "突骑施钱",
+      "突骑施铜钱",
+      "突骑施汗国方孔钱",
+      "突騎施錢",
+      "Türgesh cash",
+      "Turgesh cash",
+      "Anonymous Türgesh khagan cash-type bronze"
+    ],
+    "allowed_types": [
+      "string"
+    ],
+    "weight": 1.0
+  }
+}

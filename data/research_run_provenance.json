@@ -1,0 +1,117 @@
+{
+  "version": "0.4.0",
+  "task_id": "TSK-20261204-333",
+  "harbor_version": "0.27.0",
+  "formal_trials": 154,
+  "models": [
+    {
+      "arm": "gpt62_sol",
+      "provider": "sidereus",
+      "model": "gpt-6.2-sol",
+      "protocol": "responses"
+    },
+    {
+      "arm": "gpt62_astra",
+      "provider": "sidereus",
+      "model": "gpt-6.2-astra",
+      "protocol": "responses"
+    },
+    {
+      "arm": "gpt6_sol",
+      "provider": "sidereus",
+      "model": "gpt-6-sol",
+      "protocol": "responses"
+    },
+    {
+      "arm": "gpt56_luna",
+      "provider": "sidereus",
+      "model": "gpt-5.6-luna",
+      "protocol": "responses"
+    },
+    {
+      "arm": "deepseek_flash",
+      "provider": "deepseek_official",
+      "model": "deepseek-flash",
+      "protocol": "chat"
+    },
+    {
+      "arm": "step5",
+      "provider": "stepfun",
+      "model": "step-5",
+      "protocol": "chat"
+    },
+    {
+      "arm": "step37",
+      "provider": "stepfun",
+      "model": "step-3.7-flash",
+      "protocol": "chat"
+    }
+  ],
+  "scored_tasks": [
+    "coin-id-001",
+    "coin-id-002",
+    "coin-id-003",
+    "coin-id-005",
+    "coin-id-006",
+    "coin-id-007",
+    "coin-id-008",
+    "coin-id-009",
+    "coin-id-010",
+    "coin-id-011",
+    "coin-id-012",
+    "coin-id-013",
+    "coin-id-014",
+    "coin-id-015",
+    "coin-id-016",
+    "coin-id-017",
+    "coin-id-018",
+    "coin-id-019",
+    "coin-id-020",
+    "coin-id-021",
+    "coin-id-022",
+    "coin-id-023"
+  ],
+  "exclusions": [
+    {
+      "task_id": "coin-id-004",
+      "reason": "unverified physical pairing of photograph and rubbing; excluded before successor dispatch independent of model outcomes; source-backed coin-type label retained",
+      "status": "unscored catalogue example"
+    }
+  ],
+  "source_sha256": {
+    "tools/numi_terminal_agent.py": "e72493dd83b115f699cbc6e181cf9bb89c4f2cec3bfe4f488e5e28b0ec95c6f9",
+    "tools/numi_terminal_agent_v2.py": "18e11118614cbb05d39391114b06c1abd7d669d850593eec47cccd414005e990",
+    "tools/numi_terminal_agent_v3.py": "90ff0f9f0c4eae2589b8023238ca911b00a0871f58eb28d32e2bac0c5935a285",
+    "tools/harbor_capacity_run.py": "b84d8132ba3741f4f7b1b6675856cf914c33367a2d5b42bce16fe6ce7ec53a53",
+    "tools/build_research_tasks.py": "15860796b35a2e67f4fff93c35b38462a078fb03142dee04689eea53dc091212"
+  },
+  "formal_config_sha256": "b6109dade19ea447daa4d89318fec2c196357c610282bd1a28ad2f5657d573a7",
+  "independent_qa": {
+    "status": "PASS_INDEPENDENT_NUMERIC_QA",
+    "recomputation_sha256": "f9811620219008669af93399e8195887d1f4cd0dd904b7a762a452533ccb8bd5",
+    "verdict_sha256": "532f8905157d75bb36c5661f86b968d4bebcd877cd9a3a019e67641386058e07",
+    "errors": []
+  },
+  "launch_target_concurrency": 50,
+  "environment_admission_capacity": 2,
+  "observed_peak_http_intervals": 25,
+  "network_implementation": "public terminal HTTP access; no provider-native web_search connector supplied",
+  "host_execution": {
+    "DOCKER_BUILDKIT": "0",
+    "model_fallback": false,
+    "model_weights_downloaded": false
+  },
+  "protocol_limits": {
+    "attempts_per_task": 1,
+    "max_logical_requests": 24,
+    "max_transport_attempts": 30,
+    "max_transient_retries_per_logical_request": 3,
+    "max_output_tokens_per_request": 4096,
+    "reported_total_token_stop": 60000,
+    "agent_timeout_seconds": 480,
+    "harbor_agent_timeout_seconds": 485
+  },
+  "scope": "Exact-alias file-delivery task success on selected public development images; not underlying weight attestation or expert authenticity review.",
+  "diagnostics": "data/research_diagnostics.json",
+  "qa_presence_exception": "One auxiliary false-negative flag; saved file and both grades agree; original status preserved."
+}

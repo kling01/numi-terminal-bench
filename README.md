@@ -1,71 +1,87 @@
 # Numi Terminal Bench
 
-> **Evaluation notice (4 December 2026):** the historical results below are affected by a continuation-state defect and restrictive execution limits. They must not be interpreted as coin-recognition accuracy or a clean model-capability comparison. See [evaluation status](docs/KNOWN_ISSUES.md). Corrected, separately versioned measurements are in progress.
+**Identifying ancient coins with terminal tools and public references.**
 
-**Ancient-coin identification for multimodal terminal agents.**
+22 scored coin types · 24 original images · 7 configurations · Harbor 0.27.0 · v0.4.0
 
-23 specimen groups · 25 original images · 73 accepted names · Harbor 0.27.0 · Open internet
+An ancient coin can be easy to describe and difficult to name. Worn inscriptions, unfamiliar scripts and similar coin legends make exact identification a useful test of how an agent inspects evidence and delivers a checkable answer.
 
-Numi Terminal Bench turns source-linked ancient coins into small, reproducible terminal tasks. An agent inspects local images, uses shell tools and public references, then writes an answer file that an isolated verifier grades. The collection emphasizes regional issues, short-lived dynasties and Central Asian coins, alongside common-type controls.
+Numi Terminal Bench supplies source-linked photographs in an isolated task environment. An agent can inspect and process the images, consult public references, and write a coin name to a JSON file. A separate verifier grades the saved answer against frozen accepted names.
 
-[Results](docs/LEADERBOARD.md) · [Every task, source and answer / 人工审核表](docs/TASK_CATALOG.md) · [Protocol](docs/TERMINAL_EVALUATION.md) · [Paper](paper/main.pdf) · [Data rights](docs/DATA_RIGHTS.md)
+The collection emphasizes Chinese coins before the Qing dynasty and Central Asian types. Its 23-entry catalogue retains every source and accepted name; 22 entries are scored, with one photograph/rubbing entry excluded before the current evaluation while its physical pairing is reviewed.
 
-## Pilot results
+Across 154 trials, 43 submitted names earned credit and 71 trials delivered a valid answer file. 83 trials had no regular answer file. These selected public development examples measure task success under the stated tool and budget contract; they do not estimate general model quality or authenticity expertise.
 
-![Open-internet terminal-agent task success and all 23 outcomes](assets/figures/terminal_leaderboard.png)
+[Release article](docs/RELEASE_ARTICLE.md) · [Full results](docs/LEADERBOARD.md) · [Questions, sources and ground truth / 人工审核表](docs/TASK_CATALOG.md) · [Paper](paper/main.pdf)
 
-<!-- LEADERBOARD:START -->
-| Provider-reported model | Correct / 23 | Task success | Valid answer files |
-|---|---:|---:|---:|
-| `gpt-6.2-sol` | 7/23 | **30.4%** | 8/23 |
-| `gpt-6-sol` | 4/23 | **17.4%** | 13/23 |
-<!-- LEADERBOARD:END -->
+## Results across seven configurations
 
-These are **open-internet terminal-agent task success rates on 23 selected public development specimens**, using one shared custom agent. They are not estimates of unaided visual recognition, authentication accuracy, or general model quality. Model names are provider-reported. Every submitted name and outcome is available in the [full table](docs/LEADERBOARD.md) and [JSON results](data/terminal_results.json).
+![Task success for all seven configurations](assets/figures/research_leaderboard.png)
 
-## What is evaluated
+| Provider-reported model | Correct / 22 | Task success | Valid files | Unaccepted names | Unknown | Missing / invalid |
+|---|---:|---:|---:|---:|---:|---:|
+| `gpt-6.2-astra` | 14/22 | 63.6% | 19/22 | 3 | 2 | 3 / 0 |
+| `gpt-6.2-sol` | 8/22 | 36.4% | 9/22 | 1 | 0 | 13 / 0 |
+| `step-5` | 8/22 | 36.4% | 12/22 | 4 | 0 | 10 / 0 |
+| `deepseek-flash` | 5/22 | 22.7% | 5/22 | 0 | 0 | 17 / 0 |
+| `step-3.7-flash` | 4/22 | 18.2% | 8/22 | 4 | 0 | 14 / 0 |
+| `gpt-5.6-luna` | 2/22 | 9.1% | 10/22 | 8 | 0 | 12 / 0 |
+| `gpt-6-sol` | 2/22 | 9.1% | 8/22 | 6 | 0 | 14 / 0 |
 
-| Component | This release |
+All models ran once on the same 22 tasks. GPT identifiers are reported by Sidereus; DeepSeek and StepFun use official routes. Provider-returned names do not independently verify the underlying weights. Unavailable routes are not assigned zero recognition scores.
+
+![All 154 outcomes with correct, unaccepted, unknown, missing and invalid answers distinguished](assets/figures/research_outcomes.png)
+
+[Per-trial answers and scores](data/research_results.json) and [tool-event metadata](data/research_tool_events.json) retain every outcome. A missing answer is distinct from a submitted incorrect name. Stop status, API failures, token use and valid-file counts accompany the [full table](docs/LEADERBOARD.md).
+
+## Six examples to inspect
+
+The [six detailed cases](docs/RESEARCH_EXAMPLES.md) include the exact task, source page and original-image links, all accepted answers, every model's submitted name, and recorded tool actions:
+
+1. **大历元宝 / Dali yuanbao** — the regional Tang issue that motivated this pilot.
+2. **建中通宝 / Jianzhong tongbao** — another regional Tang type with a different inscription.
+3. **开元通宝 / Kaiyuan tongbao** — a familiar-type control.
+4. **天赞通宝 / Tianzan tongbao** — identifying a particular inscription rather than a similar name.
+5. **天德重宝 / Tiande zhongbao** — distinguishing 重宝 from 通宝.
+6. **喀喇汗王朝迪拉姆 / Qarakhanid dirham** — a Central Asian polity-and-denomination target.
+
+These cases illustrate coverage and outcomes; they are not a balanced sample of successes and failures. The complete catalogue and all 154 outcomes are available alongside them.
+
+## What agents do
+
+| Component | Research profile |
 |---|---|
-| Identification | 23 executable tasks, one scored `coin_type` field each |
-| Agent actions | `shell`, `view_image`, `finish`; public research allowed |
-| Output | `/app/output/answer.json`; the model must write the file |
-| Scoring | Exact accepted alias after whitespace trimming and Unicode NFC; 0 or 1 |
-| Diagnostic evidence / authenticity | Source collection and draft rubric only; no measured score |
+| Input | Local original image files and a shared identification instruction |
+| Tools | `shell`, `view_image`, `finish`; public internet research allowed |
+| Environment | curl, ImageMagick, Pillow, requests and Beautiful Soup preinstalled |
+| Output | Model-written `/app/output/answer.json` with one `coin_type` string |
+| Scoring | Exact accepted alias after surrounding whitespace trimming and Unicode NFC |
+| Budget | 24 logical requests, 30 HTTP attempts, 4,096 output tokens per call, 480 seconds |
+| Token stop | 60,000 reported cumulative tokens, checked after each response |
+| Authenticity | No validated genuine/forged scoring set in this release |
 
-Examples include **大历元宝、建中通宝、天策府宝、汉佉二体钱**, Chu, Min/Yin, Former and Later Shu, Southern Han, Türgesh, a Qarakhanid dirham and a Termez Shah drachm. The 20 Chinese specimens predate Qing; three specimens represent Central Asian types. No Republican or modern collectible coin is in the active set. A regional mint does not necessarily mean an independent polity, and surviving rarity does not establish original mintage.
+Retries use the same payload and consume HTTP attempts and wall time, but not another logical turn. A final response may cross the cumulative-token threshold. Image bytes reach the model only after `view_image`; final chat text is not converted into an answer file. Public retrieval uses terminal commands; no provider-native `web_search` connector is supplied. This is a custom Harbor agent, not an official Terminal-Bench submission or a native Codex/Terminus2 score.
 
-A museum or auction catalogue supports an attribution; it does not by itself certify a specimen as genuine. The active labels remain **source-grounded development labels pending independent expert review**. See [scope and limitations](docs/TERMINAL_EVALUATION.md).
+## Run the research profile
 
-## Reproduce a run
-
-Python 3.12+, Docker and Harbor 0.27.0 are required for the agent. No model weights are needed. Review source terms before retrieving third-party images.
+Use Python 3.12+, Docker and Harbor 0.27.0. Review source terms before retrieving third-party images. No model weights are required.
 
 ```sh
 uv venv --python 3.12
 source .venv/bin/activate
 uv pip install 'harbor==0.27.0'
-python -m unittest discover -s tests -v
 python3 tools/fetch_assets.py --manifest data/active_image_manifest.json
-python3 tools/build_tasks.py --spec data/terminal_task_specs.json --out tasks_terminal --agent-timeout-sec 180
-python3 tools/run_terminal.py \
-  --model gpt-6.2-sol --protocol responses --provider sidereus \
-  --job-name numi-reproduction --dry-run
+python3 tools/build_tasks.py --spec data/terminal_task_specs.json --out runs/source_tasks --agent-timeout-sec 180
+python3 tools/build_research_tasks.py --source runs/source_tasks --out runs/research_tasks
+python3 tools/run_research.py --tasks-dir runs/research_tasks --model gpt-6.2-sol --protocol responses --provider sidereus --job-name numi-reproduction --dry-run
 ```
 
-Set `NUMI_API_BASE` and `NUMI_API_KEY` securely in your shell, then remove `--dry-run`. Credentials remain on the host and are never written into the job configuration or task container. The [complete protocol](docs/TERMINAL_EVALUATION.md) describes budgets, API compatibility, environment capacity, and historical runs. The current shared agent is custom; this is not an official Terminal-Bench leaderboard submission or a native Codex/Terminus2 score.
+Set `NUMI_API_BASE` and `NUMI_API_KEY` securely in the host shell, then remove `--dry-run`. The launcher accepts exact compatible model identifiers and `responses` or `chat` routes. Credentials remain on the host. See the [complete protocol](docs/RESEARCH_PROTOCOL.md) for limits, image acquisition and reproduction details.
 
-Each trial has at most 6 HTTP dispatches including retries, 2,048 requested output tokens per dispatch, a 20,000 reported-token stopping threshold and a 180-second agent loop. No answer-based reruns were used. An initial Docker startup failure issued no model requests and is retained separately in the [infrastructure record](data/terminal_infrastructure.json).
+## Scope and reuse
 
-## Audit and reuse
+The images and catalogue labels are public, with unknown prior model exposure. Most examples come from one museum. Labels await independent expert review, the accepted-name lists are finite, and each task has only one trial per model. Chinese inscriptions and Central Asian polity/type labels have different taxonomic depth. Identification does not certify authenticity, original mintage or market value.
 
-- [Task catalogue](docs/TASK_CATALOG.md): all 23 questions, source pages, original-image links, hashes, ground truth and every accepted alias.
-- [Task specification](data/terminal_task_specs.json): version 0.3.0 public development gold and instructions.
-- [Per-trial results](data/terminal_results.json) and [tool events](data/terminal_tool_events.json): all outcomes, token usage and tool requests; image bytes and model reasoning are omitted.
-- [Provider availability](data/terminal_provider_status.json): unavailable routes are recorded, not assigned zero recognition scores.
-- [Independent recomputation](tools/recompute_terminal_results.py), [agent](tools/numi_terminal_agent.py), [scorer](tools/verifier.py) and [figure generator](tools/render_leaderboard.py): reusable evaluation components.
-- [Evidence rubric](docs/EVIDENCE_SCORING.md) and [related work](docs/RELATED_WORK.md): planned diagnostic track and research context.
+The repository provides code, metadata, [audit details](docs/VALIDATION.md), a [source-linked catalogue](docs/TASK_CATALOG.md), [related work](docs/RELATED_WORK.md) and a [draft evidence rubric](docs/EVIDENCE_SCORING.md). The [historical six-request results](docs/LEADERBOARD_v0.3.0.md) remain available with their [evaluation notice](docs/KNOWN_ISSUES.md). Differences between versions combine several protocol changes and cannot isolate one cause.
 
-The original eight tasks in `tasks/` and version 0.2.1 in `tasks_identity/` are historical fixtures and conditions. They are excluded from this table. Public gold, source concentration, possible prior image exposure, finite alias lists and single-run budgets limit interpretation. Terminal packaging alone does not establish long-horizon agent ability or a new general reasoning capability.
-
-This repository publishes research code, metadata and a pilot report. It does **not redistribute third-party coin photographs or source books**. Images can be retrieved separately using the pinned source manifest. No general code/data license or commercial image-use permission is granted by this release; consult [data rights](docs/DATA_RIGHTS.md). The preprint's submission status is recorded in [paper/README.md](paper/README.md).
+Third-party coin photographs and source books are not redistributed. Retrieve images separately according to the [data-rights notes](docs/DATA_RIGHTS.md). No commercial image-use permission or general code/data license is granted by this release. The [manuscript status](paper/README.md) distinguishes a prepared PDF from a completed arXiv submission.
