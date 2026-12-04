@@ -1,36 +1,22 @@
-# Numi Terminal Bench manuscript
+# Numi Terminal Bench preprint
 
-The manuscript describes the active 23-task ancient-coin identification pack, its 25 original image files, and 73 frozen accepted answer strings. The study reports **open-internet terminal-agent task success** under the same custom Harbor BaseAgent for provider-reported `gpt-6.2-sol` and `gpt-6-sol`, accessed through Sidereus Responses. Historical direct-image diagnostics are not pooled into that leaderboard.
+The v0.4.0 preprint reports 154 Harbor trials across seven configurations and 22 scored coin types. Its appendix links all 23 catalogue entries, including the unscored photograph-and-rubbing entry. The six illustrated cases link the grading targets to the names actually submitted and recorded tool actions.
 
-The source is split into four files:
+[PDF](main.pdf) · [LaTeX source bundle](numi-terminal-bench-source.tar.gz) · [Release article](../docs/RELEASE_ARTICLE.md) · [Scores and diagnostic notes](../docs/LEADERBOARD.md)
 
-- `main.tex`: task collection, grading, limitations, related work, and complete task inventory.
-- `authors.tex`: author names and any verified affiliations/contact information.
-- `run_protocol.tex`: exact agent, model, network, budget, and execution conditions.
-- `results.tex`: results from independently checked per-trial artifacts.
-
-The execution protocol is populated from the frozen run contract, adapter, and documented infrastructure recovery. Results use all 46 retained trials and a separate deterministic recomputation: `gpt-6.2-sol` succeeds on 7/23 tasks (30.4%) and `gpt-6-sol` on 4/23 (17.4%). Valid answer-file counts are 8 and 13; missing files are 15 and 10. These are terminal task outcomes, not pure-vision recognition accuracy.
-
-The four Chinese author names appear in the order supplied directly by the user. The designated author-metadata PDF is anonymous; no affiliations or contact details have been invented. The manuscript discloses LLM-assisted curation, code preparation, drafting, and the meaning of separate verification. Expert numismatic adjudication remains pending. Preparation of this source package does not mean that an arXiv submission has been completed.
+The score records whether the agent delivered a saved coin name on the frozen alias list. Across all trials, 43 names earned credit, 26 fell outside the lists, two explicitly abstained, and 83 trials ended without an answer file. The source labels await independent assessment by numismatic experts. The [validation notes](../docs/VALIDATION.md) explain the scope of the deterministic recomputation.
 
 ## Build
+
+Extract the source bundle into a working directory, or run these commands from `paper/` in the repository:
 
 ```sh
 xelatex -interaction=nonstopmode -halt-on-error main.tex
 xelatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-For arXiv, select **XeLaTeX / TeX Live 2025**. arXiv has supported XeLaTeX since November 2025 and requires filename-based font loading. The source uses Latin Modern font filenames and prefers `FandolSong-Regular.otf`, which is listed in arXiv's TeX Live 2025 font inventory. Local macOS fallback fonts are not included in the source archive.
+For arXiv, use XeLaTeX with TeX Live 2025. The source loads Latin Modern and Fandol by font filename. The bundle contains the LaTeX inputs and the result figure referenced by the manuscript. It uses source links for third-party coin images. [arXiv TeX Live guidance](https://info.arxiv.org/help/faq/texlive.html)
 
-Official references:
+## Submission status
 
-- [arXiv TeX Live and processors](https://info.arxiv.org/help/faq/texlive.html)
-- [arXiv TeX Live 2025 font inventory](https://info.arxiv.org/help/faq/font-info-tl2025.html)
-
-The source bundle must contain `main.tex`, `authors.tex`, `run_protocol.tex`, `results.tex`, and this README, plus any final figure files explicitly included by the source. It must exclude private photographs, original author-source papers, credentials, local logs, auxiliary files, and unreviewed run outputs.
-
-The PDF is a separately compiled review artifact. Final delivery checks source compilation, every rendered page, references, and consistency with the scored run. The repository's wide leaderboard graphic is linked through the repository but is not embedded here: at this manuscript's text width its smallest labels would be approximately five points. The paper instead includes a readable count table and concrete submitted-answer examples.
-
-## Evaluation notice
-
-The v0.3.0 PDF is a historical draft. A continuation-state defect was subsequently found in its custom agent, alongside restrictive execution limits. Its scores must not be cited as coin-recognition accuracy or a clean capability comparison. See [evaluation status](../docs/KNOWN_ISSUES.md). A corrected manuscript and separately versioned evaluation are in preparation; no arXiv submission has been completed.
+The source bundle and PDF are available for review. The arXiv submission remains pending. The historical manuscript is attached to the [v0.3.0 release](https://github.com/kling01/numi-terminal-bench/releases/tag/v0.3.0).

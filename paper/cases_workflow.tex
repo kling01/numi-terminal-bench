@@ -1,0 +1,81 @@
+\subsection{Case 4: Tianzan Tongbao: inspect the submitted inscription}
+\label{case:coin-id-011}
+\paragraph{Task and evidence.} \code{coin-id-011} asks the agent to identify the pictured coin type from the original image(s) and write \code{coin\_type} to the required JSON file. Evidence links: \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301\_253866.shtml}{source catalogue}; \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220906597281034790.jpg}{original image 1}. The full original prompt is retained in the \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_examples.json}{case data}.
+
+\paragraph{Scoring target.} \han{天赞通宝}. Accepted strings: \han{天赞通宝}; \han{天贊通寶}. A valid file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero.
+
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcll@{}}
+\toprule
+Configuration & Submitted name & Credit & File outcome & Agent ending\\
+\midrule
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L12449}{\code{gpt-6.2-astra}} & \han{天赞通宝} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L14965}{\code{gpt-6.2-sol}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L22453}{\code{step-5}} & \han{天圣元宝} & 0 & Alias miss & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L2007}{\code{deepseek-flash}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L18507}{\code{step-3.7-flash}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L6468}{\code{gpt-5.6-luna}} & \han{咸丰重宝} & 0 & Alias miss & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L9708}{\code{gpt-6-sol}} & --- & 0 & No file & Transport failure\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\paragraph{Observable actions.} Astra submitted \han{天赞通宝} after one image view, two shell operations, and a finish event. Step-5 submitted \han{天圣元宝}, while Luna submitted \han{咸丰重宝}. Four configurations left no file: three at the token threshold and one after transport failure.
+
+\paragraph{Interpretation and limit.} The three files support a direct comparison with the frozen target. Their final names alone do not locate an error in character reading, historical knowledge, or the choice among candidate types. The four missing files are a separate outcome.
+
+
+\subsection{Case 5: Tiande Zhongbao: accepted answers and missing artifacts}
+\label{case:coin-id-015}
+\paragraph{Task and evidence.} \code{coin-id-015} asks the agent to identify the pictured coin type from the original image(s) and write \code{coin\_type} to the required JSON file. Evidence links: \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301\_253980.shtml}{source catalogue}; \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301496590593714.jpg}{original image 1}. The full original prompt is retained in the \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_examples.json}{case data}.
+
+\paragraph{Scoring target.} \han{天德重宝}. Accepted strings: \han{天德重宝}; \han{天德重寶}. A valid file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero.
+
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcll@{}}
+\toprule
+Configuration & Submitted name & Credit & File outcome & Agent ending\\
+\midrule
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L12847}{\code{gpt-6.2-astra}} & \han{天德重宝} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L15626}{\code{gpt-6.2-sol}} & \han{天德重宝} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L23144}{\code{step-5}} & \han{天德重宝} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L3074}{\code{deepseek-flash}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L19078}{\code{step-3.7-flash}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L6898}{\code{gpt-5.6-luna}} & --- & 0 & No file & Transport failure\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L10176}{\code{gpt-6-sol}} & --- & 0 & No file & Transport failure\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\paragraph{Observable actions.} Astra, Sol 6.2, and Step-5 all submitted \han{天德重宝}, using three, six, and ten logical calls respectively. Their public summaries contain zero, three, and four detected network commands. The other four configurations left no file; two ended at the token threshold and two with transport failures.
+
+\paragraph{Interpretation and limit.} Every submitted name in this case earns credit. Network-command indicators establish attempted activity, not successful retrieval, evidence use, or a benefit from browsing. The zero-credit rows reflect missing submissions rather than submitted alternative inscriptions.
+
+
+\subsection{Case 6: A Qarakhanid dirham: the limits of a finite alias list}
+\label{case:coin-id-022}
+\paragraph{Task and evidence.} \code{coin-id-022} asks the agent to identify the pictured coin type from the original image(s) and write \code{coin\_type} to the required JSON file. Evidence links: \href{https://hcr.ashmus.ox.ac.uk/coin/hcr14514}{source catalogue}; \href{https://hcr.ashmus.ox.ac.uk/images/coin/14514of.jpg}{original image 1}; \href{https://hcr.ashmus.ox.ac.uk/images/coin/14514rf.jpg}{original image 2}. The full original prompt is retained in the \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_examples.json}{case data}.
+
+\paragraph{Scoring target.} \han{喀喇汗王朝迪拉姆}.
+\par\noindent Accepted strings: \han{喀喇汗王朝迪拉姆}; \han{喀喇汗迪拉姆}; Qarakhanid dirham; Qarākhānid dirham; Yūsuf Qadir Khān dirham; Yusuf Qadir Khan dirham; Yūsuf Qadir Khān dirham of Kāshghar. A valid file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero.
+
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcll@{}}
+\toprule
+Configuration & Submitted name & Credit & File outcome & Agent ending\\
+\midrule
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L13493}{\code{gpt-6.2-astra}} & \han{喀喇汗王朝迪尔汗银币} & 0 & Alias miss & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L16726}{\code{gpt-6.2-sol}} & Abbasid Dirham & 0 & Alias miss & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L24607}{\code{step-5}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L4684}{\code{deepseek-flash}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L20600}{\code{step-3.7-flash}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L8099}{\code{gpt-5.6-luna}} & Abbasid dirham & 0 & Alias miss & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L11287}{\code{gpt-6-sol}} & --- & 0 & No file & Token stop\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\paragraph{Observable actions.} Astra supplied \han{喀喇汗王朝迪尔汗银币}, naming the same dynasty with wording not included in the frozen list. Sol 6.2 wrote \code{Abbasid Dirham}, and Luna wrote \code{Abbasid dirham}. The four remaining configurations left no file. Astra’s trace contains three successful image-view operations and five shell operations before finishing.
+
+\paragraph{Interpretation and limit.} Astra’s description may be an unlisted synonym, but this pilot has no specialist adjudication resolving that question. Its strict score remains zero. This example flags a possible label-coverage limitation; it should not be used as clean evidence that the model failed to identify the coin. No aliases or scores were changed after seeing the answer.
+

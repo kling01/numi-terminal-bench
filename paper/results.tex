@@ -1,43 +1,61 @@
-All 46 retained trials cover distinct task--configuration pairs, and a separate recomputation agrees with every official verifier reward. Table~\ref{tab:results} reports the observed open-internet terminal-agent task success. The two configurations produce 21 valid answer files in total; 11 contain accepted names. There are no malformed or explicit \code{unknown} submissions, Harbor trial exceptions, or mismatches between requested and returned model identifiers in this retained set.
+\paragraph{Observed outcomes.}
+All 154 planned task--configuration pairs have a recorded trial and original verifier result. Independent recomputation agrees with all 154 original scores. There are no Harbor exceptions or returned-model mismatches. Table~\ref{tab:results} and Figure~\ref{fig:leaderboard} report open-internet terminal-agent exact-alias task success.
 
-\begin{table}[ht]
+\begin{table}[htbp]
 \centering\small
-\begin{tabular}{@{}lrrrrr@{}}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrrrr@{}}
 \toprule
-Provider-reported model & Accepted & Success & Valid files & Name misses & Missing files\\
+Configuration & Accepted & Success & Valid & Alias miss & Unknown & Missing\\
 \midrule
-\code{gpt-6.2-sol} & 7/23 & 30.4\% & 8 & 1 & 15\\
-\code{gpt-6-sol} & 4/23 & 17.4\% & 13 & 9 & 10\\
+\code{gpt-6.2-astra} & 14/22 & 63.6\% & 19 & 3 & 2 & 3\\
+\code{gpt-6.2-sol} & 8/22 & 36.4\% & 9 & 1 & 0 & 13\\
+\code{step-5} & 8/22 & 36.4\% & 12 & 4 & 0 & 10\\
+\code{deepseek-flash} & 5/22 & 22.7\% & 5 & 0 & 0 & 17\\
+\code{step-3.7-flash} & 4/22 & 18.2\% & 8 & 4 & 0 & 14\\
+\code{gpt-5.6-luna} & 2/22 & 9.1\% & 10 & 8 & 0 & 12\\
+\code{gpt-6-sol} & 2/22 & 9.1\% & 8 & 6 & 0 & 14\\
+\midrule
+All trials & 43/154 & & 71 & 26 & 2 & 83\\
 \bottomrule
-\end{tabular}
-\caption{One retained trial per configuration per task. ``Name misses'' are valid submitted names outside the frozen accepted set. Missing answer files remain in the 23-task denominator. Both configurations use Sidereus and the same custom Harbor agent.}
+\end{tabularx}
+\caption{One attempt on each of 22 selected tasks per configuration. Valid files include accepted names, alias misses, and explicit unknown answers. No collected file is malformed. The seven rows use the providers in Table~\ref{tab:models}; provider-reported identities are not independently attested weights.}
 \label{tab:results}
 \end{table}
 
-\paragraph{Submission is a major constraint.}
-Of the 35 unsuccessful trials, 25 lack the required answer file. All 25 end at the six-request limit. Thus the score differences combine answer selection with successful delivery of the artifact. They do not isolate pretrained visual knowledge or the difficulty of rare coin recognition. Termination status alone is insufficient: \code{gpt-6-sol} writes a correct answer for \code{coin-id-003} before exhausting its request budget, and receives full credit. Across all trials, 27 terminate at the request limit and one at the token threshold; the remaining 18 report normal completion.
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/research_leaderboard_paper.pdf}
+\caption{Exact-alias task success on the fixed development subset. One task changes the rate by about 4.55 percentage points. No repeat-run uncertainty or population ranking is inferred.}
+\label{fig:leaderboard}
+\end{figure}
 
-\paragraph{Submitted names.}
-Table~\ref{tab:examples} gives concrete comparisons with the frozen source labels. The \han{大历元宝} specimen produces \han{大元通宝} from \code{gpt-6-sol}, while \code{gpt-6.2-sol} leaves no answer file. For \han{天赞通宝}, both configurations submit other coin names. These observations support statements about the recorded outputs on these specimens. The \code{coin-id-023} response uses a Sasanian attribution for a source catalogued as a Termez Shah drachm; the related design tradition illustrates why attribution granularity requires specialist review. We neither add aliases nor award semantic partial credit after observing responses.
+The most frequent file outcome is a missing answer (83/154); this prevents treating the table as visual identification accuracy. Agent endings are recorded separately: 69 completed, 49 reached the reported-token threshold, 22 ended with transport failures, ten reached a wall-time limit, three received an incomplete provider response, and one has an auxiliary \code{answer\_not\_written} status. A valid file can exist when a budget or another status ends the trial. Likewise, a name outside the frozen aliases need not be a specialist-confirmed misidentification.
 
-\begin{table}[ht]
+\paragraph{An auxiliary flag disagrees with its collected artifact.}
+For \code{coin-id-005} and \code{gpt-5.6-luna}, the end-of-run metadata reports \code{answer\_file\_present=false}. The synchronous shell write and subsequent read returned code zero, and the collected regular file contains \han{一刀平五千}. Both the original verifier and independent recomputation award one point. We retain that score and the raw flag; the mechanism of the false-negative flag remains unresolved. We do not attribute it to a timeout. The public \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_diagnostics.json}{diagnostic record} preserves the distinction.
+
+\paragraph{Usage and transport.}
+The run records 1,267 logical requests and 1,445 model-API HTTP attempts: 1,236 returned HTTP 200, 25 returned 429, 38 returned 502, and 146 ended in transport exceptions without an HTTP status. Reported usage totals 5,130,419 input tokens and 283,770 output tokens, or 5,414,189 tokens. Repeated context is included. The peak of overlapping HTTP-request intervals is 25, against a launch target of 50. Unreturned responses may omit usage; these counters do not establish actual billed cost.
+
+\begin{table}[htbp]
 \centering\small
-\begin{tabularx}{\linewidth}{@{}rXXX@{}}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
 \toprule
-ID & Frozen source label & \code{gpt-6.2-sol} output & \code{gpt-6-sol} output\\
+Configuration & Logical calls & HTTP attempts & Output tokens & Output/task\\
 \midrule
-001 & \han{大历元宝} & --- & \han{大元通宝}\\
-011 & \han{天赞通宝} & \han{天眷通宝} & \han{元祐通宝}\\
-015 & \han{天德重宝} & --- & \han{天德通宝}\\
-022 & \han{喀喇汗王朝迪拉姆} & --- & Umayyad dirham\\
-023 & \han{怛密王德拉克马} & --- & \han{萨珊王朝德拉克马银币}\\
+\code{gpt-6.2-astra} & 114 & 131 & 12,404 & 563.8\\
+\code{gpt-6.2-sol} & 177 & 208 & 27,495 & 1,249.8\\
+\code{step-5} & 195 & 202 & 46,659 & 2,120.9\\
+\code{deepseek-flash} & 259 & 263 & 74,407 & 3,382.1\\
+\code{step-3.7-flash} & 190 & 196 & 72,674 & 3,303.4\\
+\code{gpt-5.6-luna} & 162 & 226 & 30,400 & 1,381.8\\
+\code{gpt-6-sol} & 170 & 219 & 19,731 & 896.9\\
 \bottomrule
 \end{tabularx}
-\caption{Illustrative final artifacts, not intermediate guesses. A dash indicates no submitted answer file. Full task identifiers and source links appear in Appendix~\ref{app:tasks}; the repository publishes all 46 outcomes.}
-\label{tab:examples}
+\caption{Provider-reported output usage and request accounting. Output/task divides returned output tokens by all 22 scheduled tasks, including those with incomplete transport records. These descriptive counters are not a controlled efficiency comparison.}
+\label{tab:usage}
 \end{table}
 
-\paragraph{Execution observations.}
-The traces confirm that every trial supplies all original image files, with matching hashes, through \code{view\_image}. Explicit missing-command or missing-module messages occur in 16 of 23 \code{gpt-6.2-sol} trials and all 23 \code{gpt-6-sol} trials, including some successes. This is evidence of tool problems occurring alongside the outcomes, not a controlled causal estimate of their effect. No larger-budget or preinstalled-tool comparison is performed.
-
-The configurations make 117 and 122 HTTP dispatches, respectively. Of 239 dispatches, 231 return HTTP 200; eight encounter transport exceptions without an HTTP status. Returned usage reports total 254,027 and 210,289 tokens, respectively (464,316 combined). Usage from an unreturned response may be absent, and actual billed cost is not measured. The maximum observed overlap of HTTP request intervals is ten. These are execution diagnostics, not additional scored tasks. Compatibility probes for an additional Mini model and two Qwen-VL configurations fail at the provider-access stage and receive no benchmark score.
+The \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_results.json}{complete result matrix} and \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json}{public tool events} connect the aggregate table to per-trial files, outcomes, counters, and observable actions. The following six cases retain all seven configurations for each selected task.
