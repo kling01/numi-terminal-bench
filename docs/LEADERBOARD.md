@@ -1,5 +1,7 @@
 # Terminal-agent pilot · 4 December 2026
 
+> **Evaluation notice (4 December 2026):** the historical results below are affected by a continuation-state defect and restrictive execution limits. They must not be interpreted as coin-recognition accuracy or a clean model-capability comparison. See [evaluation status](KNOWN_ISSUES.md). Corrected, separately versioned measurements are in progress.
+
 The primary metric is exact-alias task success under the stated open-internet terminal protocol. Each model ran once on all 23 specimens. Counts below describe this selected development set; they are not estimates of general model quality.
 
 ![Pilot scores and all task outcomes](../assets/figures/terminal_leaderboard.png)

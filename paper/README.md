@@ -30,3 +30,7 @@ Official references:
 The source bundle must contain `main.tex`, `authors.tex`, `run_protocol.tex`, `results.tex`, and this README, plus any final figure files explicitly included by the source. It must exclude private photographs, original author-source papers, credentials, local logs, auxiliary files, and unreviewed run outputs.
 
 The PDF is a separately compiled review artifact. Final delivery checks source compilation, every rendered page, references, and consistency with the scored run. The repository's wide leaderboard graphic is linked through the repository but is not embedded here: at this manuscript's text width its smallest labels would be approximately five points. The paper instead includes a readable count table and concrete submitted-answer examples.
+
+## Evaluation notice
+
+The v0.3.0 PDF is a historical draft. A continuation-state defect was subsequently found in its custom agent, alongside restrictive execution limits. Its scores must not be cited as coin-recognition accuracy or a clean capability comparison. See [evaluation status](../docs/KNOWN_ISSUES.md). A corrected manuscript and separately versioned evaluation are in preparation; no arXiv submission has been completed.

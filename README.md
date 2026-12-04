@@ -1,5 +1,7 @@
 # Numi Terminal Bench
 
+> **Evaluation notice (4 December 2026):** the historical results below are affected by a continuation-state defect and restrictive execution limits. They must not be interpreted as coin-recognition accuracy or a clean model-capability comparison. See [evaluation status](docs/KNOWN_ISSUES.md). Corrected, separately versioned measurements are in progress.
+
 **Ancient-coin identification for multimodal terminal agents.**
 
 23 specimen groups · 25 original images · 73 accepted names · Harbor 0.27.0 · Open internet
