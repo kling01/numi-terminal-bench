@@ -1,6 +1,6 @@
 # Numi Terminal Bench preprint
 
-The v0.4.1 manuscript reports the v0.4.0 evaluation, which contains 154 Harbor trials across seven configurations and 22 scored coin types. Its appendix links all 23 catalogue entries, including the unscored photograph-and-rubbing entry. The six illustrated cases link the grading targets to the names actually submitted and recorded tool actions.
+The v0.4.2 manuscript reports the v0.4.0 evaluation, which contains 154 Harbor trials across seven configurations and 22 scored coin types. Its appendix links all 23 catalogue entries, including the unscored photograph-and-rubbing entry. Each case pairs its outcome table with a reference coin photograph or a historical catalogue illustration. The case text links the exact evaluation photos, submitted names and recorded tool actions.
 
 [PDF](main.pdf) · [LaTeX source bundle](numi-terminal-bench-source.tar.gz) · [Release article](../docs/RELEASE_ARTICLE.md) · [Scores and diagnostic notes](../docs/LEADERBOARD.md)
 
@@ -15,7 +15,7 @@ xelatex -interaction=nonstopmode -halt-on-error main.tex
 xelatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
-For arXiv, use XeLaTeX with TeX Live 2025. The source loads Latin Modern and Fandol by font filename. The bundle contains the LaTeX inputs, result figure and licensed supplemental font for two rare characters. It uses source links for third-party coin images. [arXiv TeX Live guidance](https://info.arxiv.org/help/faq/texlive.html)
+For arXiv, use XeLaTeX with TeX Live 2025. The source loads Latin Modern and Fandol by font filename. The bundle includes the LaTeX inputs, a supplemental font for two rare characters, the results figure and the licensed reference images. [Image credits](figures/specimens/README.md) · [arXiv TeX Live guidance](https://info.arxiv.org/help/faq/texlive.html)
 
 ## Submission status
 

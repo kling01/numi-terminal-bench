@@ -1,0 +1,14 @@
+\newenvironment{caseblock}{%
+  \par\addvspace{0.6em}\noindent\begin{minipage}{\linewidth}%
+}{\end{minipage}\par\addvspace{0.4em}}
+
+\newcommand{\casephoto}[2][]{%
+  \includegraphics[width=\linewidth,height=1.00in,keepaspectratio,#1]{figures/specimens/#2.jpg}%
+}
+\newcommand{\casevisual}[2]{%
+  \begin{minipage}[t]{0.30\linewidth}\vspace{0pt}\centering
+  #1\par\smallskip
+  {\footnotesize\raggedright #2\par}
+  \end{minipage}%
+}
+\newcommand{\figurecredits}{\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.2/paper/figures/specimens/README.md}{Image credits}}

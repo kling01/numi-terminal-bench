@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this testbed, cite this repository or its accompanying technical report."
 type: software
 title: "Numi Terminal Bench: An Ancient-Coin Identification Testbed for Terminal Agents"
-version: 0.4.1
+version: 0.4.2
 date-released: 2026-12-04
 url: "https://github.com/kling01/numi-terminal-bench"
 repository-code: "https://github.com/kling01/numi-terminal-bench"
@@ -19,7 +19,7 @@ abstract: >-
   A source-linked ancient-coin identification development testbed for multimodal
   terminal agents, with 22 scored coin types, 24 original image files,
   deterministic exact-alias grading, and a seven-configuration open-internet Harbor pilot.
-  Original third-party photographs are not redistributed.
+  The case gallery uses separately licensed reference images.
 keywords:
   - numismatics
   - ancient coins

@@ -9,7 +9,7 @@
 \usepackage{booktabs,tabularx,array,longtable}
 \usepackage{xcolor}
 \usepackage{amsmath}
-\usepackage{graphicx}
+\usepackage{graphicx,caption}
 \usepackage{hyperref}
 \definecolor{ink}{HTML}{16354A}
 \definecolor{accent}{HTML}{167D8D}
@@ -58,7 +58,7 @@ Selection emphasizes regional issues and less familiar names alongside more fami
 
 Each task supplies image files under \path{/app/assets/} and asks the agent to write one UTF-8 JSON object to \path{/app/output/answer.json}:
 \begin{center}\code{\{"coin\_type": "..."\}}\end{center}
-For Chinese specimens, the requested value is an accepted inscription or coin-type name. For the other regional specimens, a polity plus denomination or type is accepted in Chinese or English. The task does not request an exact mint date, price, or authenticity verdict. The full original Chinese prompt, per-task source links, and final outputs are retained in the \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_examples.json}{public case data}. An explicit \code{unknown} is allowed and earns zero identification credit.
+For Chinese specimens, the requested value is an accepted inscription or coin-type name. For the other regional specimens, a polity plus denomination or type is accepted in Chinese or English. The task does not request an exact mint date, price, or authenticity verdict. The full original Chinese prompt, per-task source links, and final outputs are retained in the \href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_examples.json}{public case data}. An explicit \code{unknown} is allowed and earns zero identification credit.
 
 \paragraph{Frozen scoring contract.}
 The separate verifier accepts exactly one string field, strips surrounding whitespace, applies Unicode NFC normalization, and compares the result with the task's frozen alias list. An accepted name receives one point. An unaccepted name receives zero, with no fuzzy matching, inferred synonym, or partial credit. Malformed JSON, duplicate keys, nonfinite values, undeclared fields, and wrong value types invalidate the submission. A statement in a model response or tool event does not replace the required file. Original URLs, file bindings, and existing SHA-256 records support input verification. Source attribution supplies the scoring labels; independent specialist adjudication remains pending.
@@ -68,12 +68,11 @@ The separate verifier accepts exactly one string field, strips surrounding white
 \input{run_protocol.tex}
 \input{results.tex}
 
+\input{case_gallery.tex}
 \section{Reading the submitted names}
-The three cases in this section compare actual final answer files with their source-catalogue targets. Case selection is illustrative. It does not estimate the prevalence of a behavior across ancient coinage or impose a quota of model improvements.
+The three cases in this section compare actual final answer files with their source-catalogue targets. The case images are references. The case links identify the exact evaluation images. Each case uses the shared instruction from Section 1 and the alias rule above. The \href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_examples.json}{case data} preserve each full prompt and tool summary.
 \input{cases_names.tex}
 
-\section{From tools to a submitted file}
-The next three cases connect public tool events to final artifacts. A requested image, retrieved page, or search term must be distinguished from evidence actually available before a later model call and from the final graded submission. The command-text detector can miss commands within shell loops. A zero count leaves actual network access undetermined.
 \input{cases_workflow.tex}
 
 \section{Scope, known issues, and reuse}
@@ -94,7 +93,6 @@ LLM tools supported source curation, software preparation, and drafting. Separat
 \paragraph{Reuse.}
 The package connects each reported outcome to its task, source-catalogue target, final answer, and observable tool events. Independent domain review, additional sources, repeated runs, and controlled comparisons are needed for broader conclusions. The present release supports inspection and reuse of a bounded identification workflow.
 
-\input{bibliography.tex}
-\clearpage
+{\small\input{bibliography.tex}}
 \input{catalogue.tex}
 \end{document}

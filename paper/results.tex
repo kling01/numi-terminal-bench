@@ -25,7 +25,7 @@ All trials & 43/154 & & 71 & 26 & 2 & 83\\
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=\linewidth]{figures/research_leaderboard_paper.pdf}
+\includegraphics[width=0.92\linewidth]{figures/research_leaderboard_paper.pdf}
 \caption{Exact-alias task success on the fixed development subset. One task changes the rate by about 4.55 percentage points. No repeat-run uncertainty or population ranking is inferred.}
 \label{fig:leaderboard}
 \end{figure}
@@ -33,12 +33,14 @@ All trials & 43/154 & & 71 & 26 & 2 & 83\\
 The most frequent file outcome is a missing answer (83/154); this prevents treating the table as visual identification accuracy. Agent endings are recorded separately: 69 completed, 49 reached the reported-token threshold, 22 ended with transport failures, ten reached a wall-time limit, three received an incomplete provider response, and one has an auxiliary \code{answer\_not\_written} status. A valid file can exist when a budget or another status ends the trial. Likewise, a name outside the frozen aliases need not be a specialist-confirmed misidentification.
 
 \paragraph{An auxiliary flag disagrees with its collected artifact.}
-For \code{coin-id-005} and \code{gpt-5.6-luna}, the end-of-run metadata reports \code{answer\_file\_present=false}. The synchronous shell write and subsequent read returned code zero, and the collected regular file contains \han{一刀平五千}. Both the original verifier and independent recomputation award one point. We retain that score and the raw flag; the mechanism of the false-negative flag remains unresolved. We do not attribute it to a timeout. The public \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_diagnostics.json}{diagnostic record} preserves the distinction.
+For \code{coin-id-005} and \code{gpt-5.6-luna}, the end-of-run metadata reports \code{answer\_file\_present=false}. The synchronous shell write and subsequent read returned code zero, and the collected regular file contains \han{一刀平五千}. Both the original verifier and independent recomputation award one point. We retain that score and the raw flag; the mechanism of the false-negative flag remains unresolved. We do not attribute it to a timeout. The public \href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_diagnostics.json}{diagnostic record} preserves the distinction.
 
 \paragraph{Usage and transport.}
 The run records 1,267 logical requests and 1,445 model-API HTTP attempts: 1,236 returned HTTP 200, 25 returned 429, 38 returned 502, and 146 ended in transport exceptions without an HTTP status. Reported usage totals 5,130,419 input tokens and 283,770 output tokens, or 5,414,189 tokens. Repeated context is included. The peak of overlapping HTTP-request intervals is 25, against a launch target of 50. Unreturned responses may omit usage; these counters do not establish actual billed cost.
 
-\begin{table}[htbp]
+\par\medskip\noindent
+\begin{minipage}{\linewidth}
+\begingroup
 \centering\small
 \setlength{\tabcolsep}{4pt}
 \begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
@@ -54,8 +56,9 @@ Configuration & Logical calls & HTTP attempts & Output tokens & Output/task\\
 \code{gpt-6-sol} & 170 & 219 & 19,731 & 896.9\\
 \bottomrule
 \end{tabularx}
-\caption{Provider-reported output usage and request accounting. Output/task divides returned output tokens by all 22 scheduled tasks, including those with incomplete transport records. These descriptive counters are not a controlled efficiency comparison.}
+\captionsetup{hypcap=false}\captionof{table}{Provider-reported output usage and request accounting. Output/task divides returned output tokens by all 22 scheduled tasks, including those with incomplete transport records. These descriptive counters are not a controlled efficiency comparison.}
 \label{tab:usage}
-\end{table}
+\par\endgroup
+\end{minipage}
 
-The \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_results.json}{complete result matrix} and \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json}{public tool events} connect the aggregate table to per-trial files, outcomes, counters, and observable actions. The following six cases retain all seven configurations for each selected task.
+The \href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_results.json}{complete result matrix} and \href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json}{public tool events} connect the aggregate table to per-trial files, outcomes, counters, and observable actions. The following six cases retain all seven configurations for each selected task.

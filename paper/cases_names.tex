@@ -1,80 +1,80 @@
-\subsection{Case 1: Dali Yuanbao: a returned reference before a correct submission}
+\begin{caseblock}
+\subsection{Case 1: Dali Yuanbao}
 \label{case:coin-id-001}
-\paragraph{Task and evidence.} \code{coin-id-001} asks the agent to identify the pictured coin type from the original image(s) and write \code{coin\_type} to the required JSON file. Evidence links: \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301\_253939.shtml}{source catalogue}; \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301456754083555.jpg}{original image 1}. The full original prompt is retained in the \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_examples.json}{case data}.
+\noindent \code{coin-id-001} · \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301\_253939.shtml}{source catalogue} · \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301456754083555.jpg}{original image 1}.
 
-\paragraph{Scoring target.} \han{大历元宝}. Accepted strings: \han{大历元宝}; \han{大歷元寶}. A valid file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero.
+\paragraph{Scoring target.} \han{大历元宝}. Accepted strings: \han{大历元宝}; \han{大歷元寶}.
 
-\begin{center}
-\small\setlength{\tabcolsep}{4pt}
+\par\smallskip\noindent
+\casevisual{\casephoto{dali-yuanbao}}{Reference specimen catalogued as a Kucha-area issue. Scott Semans World Coins. CC BY 3.0. \figurecredits.}\hfill
+\begin{minipage}[t]{0.68\linewidth}\vspace{0pt}\footnotesize\setlength{\tabcolsep}{3pt}
 \begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcll@{}}
 \toprule
-Configuration & Submitted name & Credit & File outcome & Agent ending\\
+Configuration & Submitted name & Score & File & Stop\\
 \midrule
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L11734}{\code{gpt-6.2-astra}} & \han{大晋元宝} & 0 & Alias miss & Completed\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L13834}{\code{gpt-6.2-sol}} & \han{大历元宝} & 1 & Accepted & Completed\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L21048}{\code{step-5}} & \han{大元通宝} & 0 & Alias miss & Completed\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L15}{\code{deepseek-flash}} & --- & 0 & No file & Token stop\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L17194}{\code{step-3.7-flash}} & \han{大元通宝} & 0 & Alias miss & Completed\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L5166}{\code{gpt-5.6-luna}} & --- & 0 & No file & Transport failure\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L8669}{\code{gpt-6-sol}} & \han{大元通宝} & 0 & Alias miss & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L11734}{\code{gpt-6.2-astra}} & \han{大晋元宝} & 0 & Alias miss & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L13834}{\code{gpt-6.2-sol}} & \han{大历元宝} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L21048}{\code{step-5}} & \han{大元通宝} & 0 & Alias miss & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L15}{\code{deepseek-flash}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L17194}{\code{step-3.7-flash}} & \han{大元通宝} & 0 & Alias miss & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L5166}{\code{gpt-5.6-luna}} & --- & 0 & No file & Transport failure\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L8669}{\code{gpt-6-sol}} & \han{大元通宝} & 0 & Alias miss & Completed\\
 \bottomrule
 \end{tabularx}
-\end{center}
-\paragraph{Observable actions.} For \code{gpt-6.2-sol}, tool step 3 returned a Tang-coinage page containing “Da Li yuan bao” / “\han{大{\numifallback 曆}元寶}”; the command at that step already contained that candidate name. Step 4 returned the Chinese article title, and step 8 wrote \han{大历元宝}. The run used nine logical calls and ten HTTP attempts. Astra instead submitted \han{大晋元宝}; three other configurations submitted \han{大元通宝}, and two produced no file.
+\end{minipage}\par\medskip
+\noindent\textbf{Observation.} \code{gpt-6.2-sol} used nine logical calls and ten HTTP attempts. Its step 3 query already contained the correct candidate when the retrieved page returned the name. Step 4 returned the Chinese article title, and step 8 saved \han{大历元宝}. The trace establishes that sequence. The run contains no controlled comparison of retrieval.
+\end{caseblock}
 
-\paragraph{Interpretation and limit.} This records a successful lookup followed by an accepted final answer. It does not show that the lookup introduced the candidate, was necessary, or caused the correct answer. These are different submitted names and delivery outcomes on one source image, not a controlled comparison of retrieval strategies.
-
-
-\subsection{Case 2: Jianzhong Tongbao: zero credit has two meanings}
+\begin{caseblock}
+\subsection{Case 2: Jianzhong Tongbao}
 \label{case:coin-id-002}
-\paragraph{Task and evidence.} \code{coin-id-002} asks the agent to identify the pictured coin type from the original image(s) and write \code{coin\_type} to the required JSON file. Evidence links: \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301\_253940.shtml}{source catalogue}; \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026605008277020.jpg}{original image 1}. The full original prompt is retained in the \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_examples.json}{case data}.
+\noindent \code{coin-id-002} · \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301\_253940.shtml}{source catalogue} · \href{https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026605008277020.jpg}{original image 1}.
 
-\paragraph{Scoring target.} \han{建中通宝}. Accepted strings: \han{建中通宝}; \han{建中通寶}. A valid file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero.
+\paragraph{Scoring target.} \han{建中通宝}. Accepted strings: \han{建中通宝}; \han{建中通寶}.
 
-\begin{center}
-\small\setlength{\tabcolsep}{4pt}
+\par\smallskip\noindent
+\casevisual{\casephoto{jianzhong-tongbao}}{Reference specimen H 14.133A. Scott Semans World Coins. CC BY 3.0. \figurecredits.}\hfill
+\begin{minipage}[t]{0.68\linewidth}\vspace{0pt}\footnotesize\setlength{\tabcolsep}{3pt}
 \begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcll@{}}
 \toprule
-Configuration & Submitted name & Credit & File outcome & Agent ending\\
+Configuration & Submitted name & Score & File & Stop\\
 \midrule
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L11791}{\code{gpt-6.2-astra}} & --- & 0 & No file & Transport failure\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L14003}{\code{gpt-6.2-sol}} & --- & 0 & No file & Token stop\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L21156}{\code{step-5}} & --- & 0 & No file & Token stop\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L230}{\code{deepseek-flash}} & --- & 0 & No file & Token stop\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L17268}{\code{step-3.7-flash}} & --- & 0 & No file & Token stop\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L5312}{\code{gpt-5.6-luna}} & --- & 0 & No file & Transport failure\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L8779}{\code{gpt-6-sol}} & \han{乾元通寶} & 0 & Alias miss & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L11791}{\code{gpt-6.2-astra}} & --- & 0 & No file & Transport failure\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L14003}{\code{gpt-6.2-sol}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L21156}{\code{step-5}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L230}{\code{deepseek-flash}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L17268}{\code{step-3.7-flash}} & --- & 0 & No file & Token stop\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L5312}{\code{gpt-5.6-luna}} & --- & 0 & No file & Transport failure\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L8779}{\code{gpt-6-sol}} & \han{乾元通寶} & 0 & Alias miss & Completed\\
 \bottomrule
 \end{tabularx}
-\end{center}
-\paragraph{Observable actions.} \code{gpt-6-sol} submitted \han{乾元通寶}, outside the two accepted strings. The other six configurations produced no answer file: four ended at the reported-token threshold and two with transport failures. The tool summaries record repeated image-view requests in those trials; request counts alone do not establish what the models recognized.
+\end{minipage}\par\medskip
+\noindent\textbf{Observation.} The only saved name was \han{乾元通寶}. Of six trials without a file, four reached the token threshold and two ended after transport failures. The missing files leave identification unresolved.
+\end{caseblock}
 
-\paragraph{Interpretation and limit.} All seven receive zero credit, but only one leaves a submitted name to compare with the target. The six missing files cannot be converted into six visual misidentifications. The record also does not predict whether a longer or differently configured run would succeed.
-
-
-\subsection{Case 3: Kaiyuan Tongbao: matching names through different executions}
+\begin{caseblock}
+\subsection{Case 3: Kaiyuan Tongbao}
 \label{case:coin-id-003}
-\paragraph{Task and evidence.} \code{coin-id-003} asks the agent to identify the pictured coin type from the original image(s) and write \code{coin\_type} to the required JSON file. Evidence links: \href{https://www.chnmuseum.cn/zp/zpml/201812/t20181218\_25401.shtml}{source catalogue}; \href{https://www.chnmuseum.cn/zp/zpml/201812/P020181218748787621456.jpg}{original image 1}. The full original prompt is retained in the \href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_examples.json}{case data}.
+\noindent \code{coin-id-003} · \href{https://www.chnmuseum.cn/zp/zpml/201812/t20181218\_25401.shtml}{source catalogue} · \href{https://www.chnmuseum.cn/zp/zpml/201812/P020181218748787621456.jpg}{original image 1}.
 
-\paragraph{Scoring target.} \han{开元通宝}. Accepted strings: \han{开元通宝}; \han{開元通寶}. A valid file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero.
+\paragraph{Scoring target.} \han{开元通宝}. Accepted strings: \han{开元通宝}; \han{開元通寶}.
 
-\begin{center}
-\small\setlength{\tabcolsep}{4pt}
+\par\smallskip\noindent
+\casevisual{\casephoto{kaiyuan-tongbao}}{Reference specimen photographed at the Japanese Currency Museum. PHGCOM. CC BY-SA 3.0. \figurecredits.}\hfill
+\begin{minipage}[t]{0.68\linewidth}\vspace{0pt}\footnotesize\setlength{\tabcolsep}{3pt}
 \begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xcll@{}}
 \toprule
-Configuration & Submitted name & Credit & File outcome & Agent ending\\
+Configuration & Submitted name & Score & File & Stop\\
 \midrule
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L11921}{\code{gpt-6.2-astra}} & \han{开元通宝} & 1 & Accepted & Completed\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L14210}{\code{gpt-6.2-sol}} & \han{开元通宝} & 1 & Accepted & Completed\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L21422}{\code{step-5}} & \han{开元通宝} & 1 & Accepted & Completed\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L546}{\code{deepseek-flash}} & \han{开元通宝} & 1 & Accepted & Completed\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L17582}{\code{step-3.7-flash}} & \han{開元通寶} & 1 & Accepted & Completed\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L5510}{\code{gpt-5.6-luna}} & --- & 0 & No file & Transport failure\\
-\href{https://github.com/kling01/numi-terminal-bench/blob/main/data/research\_tool\_events.json\#L8889}{\code{gpt-6-sol}} & --- & 0 & No file & Transport failure\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L11921}{\code{gpt-6.2-astra}} & \han{开元通宝} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L14210}{\code{gpt-6.2-sol}} & \han{开元通宝} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L21422}{\code{step-5}} & \han{开元通宝} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L546}{\code{deepseek-flash}} & \han{开元通宝} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L17582}{\code{step-3.7-flash}} & \han{開元通寶} & 1 & Accepted & Completed\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L5510}{\code{gpt-5.6-luna}} & --- & 0 & No file & Transport failure\\
+\href{https://github.com/kling01/numi-terminal-bench/blob/v0.4.0/data/research\_tool\_events.json\#L8889}{\code{gpt-6-sol}} & --- & 0 & No file & Transport failure\\
 \bottomrule
 \end{tabularx}
-\end{center}
-\paragraph{Observable actions.} Five configurations submitted an accepted name. Astra, Sol 6.2, Step-5, and Step-3.7 Flash each used three logical calls with an image-view, a shell operation, and a finish event; Astra required one additional HTTP attempt. DeepSeek Flash reached the same accepted type after twelve logical calls and ten successful image-view operations. Luna and GPT-6 Sol ended with transport failures and no file.
-
-\paragraph{Interpretation and limit.} The case distinguishes equal naming credit from different execution histories. It does not establish a general efficiency ordering or imply that the two missing submissions contain wrong identifications.
-
+\end{minipage}\par\medskip
+\noindent\textbf{Observation.} Five configurations saved an accepted name. Four used three logical calls each. DeepSeek Flash used 12 calls and ten successful image views. Luna and GPT-6 Sol had transport failures. Equal credit here coexists with different tool histories.
+\end{caseblock}

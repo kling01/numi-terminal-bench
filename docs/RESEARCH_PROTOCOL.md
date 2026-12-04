@@ -10,6 +10,30 @@ Agents receive neutral local image paths and the question. They may inspect imag
 
 A correct accepted name earns one point. `unknown`, an unaccepted name, a malformed file and a missing file earn no credit, with their distinct outcomes retained. A final chat message or a search query is not a submitted answer. The exact-name rubric has different taxonomic depth for Chinese inscription names and Central Asian polity/type names; the collection is not an expert-adjudicated authentication dataset.
 
+## Harbor task layout
+
+Each coin type is a Harbor v1.0 directory task. The [example job](../examples/research_job.json) configures the adapter and task list for the [v0.4.0 run](../data/research_run_provenance.json).
+
+```text
+tasks_research/coin-id-001/
+├── instruction.md                 # prompt and required response file
+├── task.toml                      # timeouts, resources and artifact collection
+├── environment/
+│   ├── Dockerfile                 # agent image and tools
+│   └── assets/                    # local source photograph(s)
+├── solution/
+│   ├── solve.sh                   # oracle entry point
+│   └── answer.json                # reference answer for the oracle
+└── tests/
+    ├── Dockerfile                 # separate verifier image
+    ├── docker-compose.yaml        # verifier network_mode: none
+    ├── expected.json              # accepted names
+    ├── test.sh                    # verifier entry point
+    └── verifier.py                # strict JSON and exact-alias grading
+```
+
+The adapter is `tools.numi_terminal_agent_v3:NumiVisionTerminalAgentV3`. The task environment requests 1 CPU, 1,024 MB RAM and 2,048 MB storage. The image build limit is 300 seconds and the verifier execution limit is 60 seconds. `task.toml` leaves the verifier's Harbor dynamic network setting public for Docker kernel compatibility. The separate verifier actually runs with networking disabled by `tests/docker-compose.yaml`.
+
 ## Tools and limits
 
 The agent can call `shell`, `view_image` and `finish`. Public retrieval runs through commands in the task container; the scaffold does not supply a provider-native `web_search` tool or a managed search API. Website reachability and retrieved content vary, so permission to access the internet is not a guarantee of successful search. Original image bytes enter the model context after a successful `view_image` call. The environment includes curl, CA certificates, ImageMagick, Pillow 12.0.0, requests 2.32.5 and beautifulsoup4 4.14.2. These tools support public retrieval and image inspection without spending task turns installing them.
@@ -26,6 +50,8 @@ The agent can call `shell`, `view_image` and `finish`. Public retrieval runs thr
 | Harbor outer agent timeout | 485 seconds |
 | Concurrent-trial launch target | 50 |
 | Concurrent environment setup / verifier phases | 2 |
+
+The completed run observed a peak of 25 overlapping HTTP request intervals. This is a different measure from the configured pool of 50 trials. The job makes one attempt per model and task and disables trial-level retries. The transient HTTP retries in the table are internal to an individual trial.
 
 Transport retries preserve the payload and do not consume additional logical turns. A failed HTTP attempt still consumes the separate transport-attempt limit and wall time. Each HTTP request retains the original 60-second timeout ceiling. Authentication, quota and model-identity errors do not silently switch providers or models. The token threshold is checked after a response, so one response can cross it. Reported cumulative tokens include repeated context; they are not unique text tokens or a currency invoice.
 

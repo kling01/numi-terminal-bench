@@ -1,6 +1,6 @@
 # Image and data rights
 
-This prototype keeps third-party images out of Git. Its manifest contains links, source IDs, hashes, and observed rights status. Local copies were obtained in a limited research inspection and are not a commercial image library.
+Scored specimen photos stay outside Git. The task manifest records their links, source IDs and hashes. The article and paper include separately licensed reference photographs and public-domain catalogue plates. Their [image credits](../paper/figures/specimens/README.md) identify the roles, sources and reuse terms for each file.
 
 | Source | Observed status | Project treatment |
 |---|---|---|

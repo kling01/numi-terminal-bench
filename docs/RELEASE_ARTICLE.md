@@ -22,6 +22,10 @@ The scored subset uses 24 original image files for 22 specimen groups. A second 
 | KHM-led exhibition | 1 | 2 |
 | Total | 22 | 24 |
 
+<img src="../paper/figures/specimens/yidao-ping-wuqian.jpg" width="155" alt="A knife-shaped Yidao Ping Wuqian coin with a square hole and traces of gold inlay">
+
+*One of the coin types in the task catalogue is Yidao Ping Wuqian, a knife-shaped issue. This photograph shows a reference specimen. [Image sources and reuse terms](../paper/figures/specimens/README.md).*
+
 The task asks for a coin type from the provided images and one UTF-8 JSON object, `{"coin_type": "..."}`, written to `/app/output/answer.json`. Chinese specimens accept a standard inscription or type name; other regional specimens can accept a polity and denomination or type. Exact mint date, price, and authenticity are not requested.
 
 There are 65 frozen accepted strings across the scored subset. A separate verifier trims surrounding whitespace, normalizes Unicode to NFC, and compares the submitted string with that task’s list. An accepted name earns one point. Other names and explicit `unknown` answers earn zero; malformed or missing files also receive no credit and are recorded separately. Source-catalogue names supply the scoring targets; independent specialist adjudication remains pending. The [full protocol](RESEARCH_PROTOCOL.md) specifies the schema and grading rule.
@@ -62,6 +66,10 @@ The first three examples compare final answers for two regional Tang types and K
 
 ### Case 1: Dali Yuanbao: a returned reference before a correct submission
 
+<img src="../paper/figures/specimens/dali-yuanbao.jpg" width="590" alt="Two faces of a green-patinated Dali Yuanbao reference coin from the Kucha area">
+
+*Dali Yuanbao reference specimen catalogued as a Kucha-area issue. Its square hole and surviving inscription can be compared with the benchmark input linked below. [Image sources and reuse terms](../paper/figures/specimens/README.md).*
+
 **Task and evidence.** `coin-id-001` asks the agent to identify the pictured coin type and write `coin_type` to the required JSON file. [Source catalogue](<https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253939.shtml>) · [original image 1](<https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301456754083555.jpg>). The full original prompt is retained in the [case data](../data/research_examples.json).
 
 **Scoring target.** **大历元宝**. Accepted strings: `大历元宝`, `大歷元寶`. A valid final file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero under the [frozen rubric](RESEARCH_PROTOCOL.md).
@@ -82,6 +90,10 @@ The first three examples compare final answers for two regional Tang types and K
 
 ### Case 2: Jianzhong Tongbao: zero credit has two meanings
 
+<img src="../paper/figures/specimens/jianzhong-tongbao.jpg" width="590" alt="Two faces of a corroded Jianzhong Tongbao reference coin from the Kucha area">
+
+*Jianzhong Tongbao reference specimen H 14.133A. The patina and wear make the characters much less legible than in the Kaiyuan example below. [Image sources and reuse terms](../paper/figures/specimens/README.md).*
+
 **Task and evidence.** `coin-id-002` asks the agent to identify the pictured coin type and write `coin_type` to the required JSON file. [Source catalogue](<https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253940.shtml>) · [original image 1](<https://www.chnmuseum.cn/zp/zpml/hb/202203/P020221026605008277020.jpg>). The full original prompt is retained in the [case data](../data/research_examples.json).
 
 **Scoring target.** **建中通宝**. Accepted strings: `建中通宝`, `建中通寶`. A valid final file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero under the [frozen rubric](RESEARCH_PROTOCOL.md).
@@ -101,6 +113,10 @@ The first three examples compare final answers for two regional Tang types and K
 **Interpretation and limit.** All seven receive zero credit, but only one leaves a submitted name to compare with the target. The six missing files cannot be converted into six visual misidentifications. The record also does not predict whether a longer or differently configured run would succeed.
 
 ### Case 3: Kaiyuan Tongbao: matching names through different executions
+
+<img src="../paper/figures/specimens/kaiyuan-tongbao.jpg" width="315" alt="The inscribed obverse of a Kaiyuan Tongbao coin photographed at the Japanese Currency Museum">
+
+*Kaiyuan Tongbao reference specimen photographed at the Japanese Currency Museum. Four characters surround the square opening. [Image sources and reuse terms](../paper/figures/specimens/README.md).*
 
 **Task and evidence.** `coin-id-003` asks the agent to identify the pictured coin type and write `coin_type` to the required JSON file. [Source catalogue](<https://www.chnmuseum.cn/zp/zpml/201812/t20181218_25401.shtml>) · [original image 1](<https://www.chnmuseum.cn/zp/zpml/201812/P020181218748787621456.jpg>). The full original prompt is retained in the [case data](../data/research_examples.json).
 
@@ -126,6 +142,10 @@ The next three examples connect the final names to their tool histories and scor
 
 ### Case 4: Tianzan Tongbao: inspect the submitted inscription
 
+<img src="../paper/figures/specimens/tianzan-tongbao-plate.jpg" width="660" alt="Historical Japanese cash coin catalogue spread with the Tianzan Tongbao illustration in the right leaf bottom row">
+
+*Historical Tianzan Tongbao illustration, bottom row of the right leaf, second from the right. The source link below identifies the evaluated photograph. [Image sources and reuse terms](../paper/figures/specimens/README.md).*
+
 **Task and evidence.** `coin-id-011` asks the agent to identify the pictured coin type and write `coin_type` to the required JSON file. [Source catalogue](<https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253866.shtml>) · [original image 1](<https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220906597281034790.jpg>). The full original prompt is retained in the [case data](../data/research_examples.json).
 
 **Scoring target.** **天赞通宝**. Accepted strings: `天赞通宝`, `天贊通寶`. A valid final file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero under the [frozen rubric](RESEARCH_PROTOCOL.md).
@@ -146,6 +166,11 @@ The next three examples connect the final names to their tool histories and scor
 
 ### Case 5: Tiande Zhongbao: accepted answers and missing artifacts
 
+<img src="../paper/figures/specimens/tiande-zhongbao-plate.jpg" width="470" alt="Historical numismatic book showing Tiande Zhongbao obverse and reverse on the right leaf">
+<img src="../paper/figures/specimens/tiande-tongbao-reference.jpg" width="145" alt="Museum photograph of a related Tiande Tongbao coin with the square opening and accession number">
+
+*First, the Tiande Zhongbao historical plate. Its obverse on the right leaf shows 重. Second, the distinct Tiande Tongbao coin from Taiwan’s National Museum of History, object 83-01147, provides a comparison for 通. [Image sources and reuse terms](../paper/figures/specimens/README.md).*
+
 **Task and evidence.** `coin-id-015` asks the agent to identify the pictured coin type and write `coin_type` to the required JSON file. [Source catalogue](<https://www.chnmuseum.cn/zp/zpml/hb/202203/t20220301_253980.shtml>) · [original image 1](<https://www.chnmuseum.cn/zp/zpml/hb/202203/P020220301496590593714.jpg>). The full original prompt is retained in the [case data](../data/research_examples.json).
 
 **Scoring target.** **天德重宝**. Accepted strings: `天德重宝`, `天德重寶`. A valid final file earns one point exactly when its normalized name matches one of these strings; otherwise it earns zero under the [frozen rubric](RESEARCH_PROTOCOL.md).
@@ -165,6 +190,10 @@ The next three examples connect the final names to their tool histories and scor
 **Interpretation and limit.** Every submitted name in this case earns credit. Network-command indicators establish attempted activity, not successful retrieval, evidence use, or a benefit from browsing. The zero-credit rows reflect missing submissions rather than submitted alternative inscriptions.
 
 ### Case 6: A Qarakhanid dirham: the limits of a finite alias list
+
+<img src="../paper/figures/specimens/qarakhanid-ali-tegin.jpg" width="620" alt="Both faces of a coin of Qarakhanid ruler Ali-Tegin with Arabic inscriptions">
+
+*A coin of the Qarakhanid ruler Ali-Tegin provides a visual comparison. The benchmark task uses the different Ashmolean specimen HCR14514 linked below. [Image sources and reuse terms](../paper/figures/specimens/README.md).*
 
 **Task and evidence.** `coin-id-022` asks the agent to identify the pictured coin type and write `coin_type` to the required JSON file. [Source catalogue](<https://hcr.ashmus.ox.ac.uk/coin/hcr14514>) · [original image 1](<https://hcr.ashmus.ox.ac.uk/images/coin/14514of.jpg>) · [original image 2](<https://hcr.ashmus.ox.ac.uk/images/coin/14514rf.jpg>). The full original prompt is retained in the [case data](../data/research_examples.json).
 
@@ -194,4 +223,4 @@ The historical v0.3 record used a continuation-defective adapter, a bare environ
 
 LLM tools assisted curation, software preparation, and drafting. Separate deterministic recomputation and review by distinct agent instances checked the frozen contract and artifacts; these checks are not expert human authentication of the pictured coins. Independent numismatic review, broader source coverage, repeated runs, and controlled comparisons are needed for stronger conclusions. A future authenticity extension would require object-level evidence and expert-supported diagnostic criteria of its own.
 
-**Authors:** Likai Wang · Dezhao Su · Jing Hu · Yunyun Wan. **Evaluation:** v0.4.0, December 4, 2026. **Manuscript revision:** v0.4.1. [Repository](https://github.com/kling01/numi-terminal-bench) · [Manuscript](../paper/main.pdf) · [Source bundle](../paper/numi-terminal-bench-source.tar.gz).
+**Authors:** Likai Wang · Dezhao Su · Jing Hu · Yunyun Wan. **Evaluation:** v0.4.0, December 4, 2026. **Illustrated manuscript:** v0.4.2. [Repository](https://github.com/kling01/numi-terminal-bench) · [Manuscript](../paper/main.pdf) · [Source bundle](../paper/numi-terminal-bench-source.tar.gz).
